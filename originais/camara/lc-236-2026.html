@@ -1,0 +1,789 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br">
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="apple-itunes-app" content="app-id=1049343067" />
+    <meta name="google-play-app" content="app-id=br.leg.camara.infolegmovel" />
+    <script>
+      (function () {
+        let initialized = false;
+        let loading = false;
+
+        function ensureBody(callback) {
+          if (document.body) {
+            callback();
+          } else {
+            setTimeout(() => ensureBody(callback), 50);
+          }
+        }
+
+        function loadScript() {
+          if (loading || window.VLibras) return;
+          loading = true;
+
+          ensureBody(() => {
+            const s = document.createElement("script");
+            s.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
+            s.onload = initVLibras;
+            document.body.appendChild(s);
+          });
+        }
+
+        function initVLibras() {
+          if (initialized || !window.VLibras) return;
+
+          ensureBody(() => {
+            if (!document.querySelector("[vw]")) {
+              const container = document.createElement("div");
+              container.innerHTML = `
+              <div vw class="enabled">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                  <div class="vw-plugin-top-wrapper"></div>
+                </div>
+              </div>
+            `;
+              document.body.appendChild(container);
+            }
+
+            (new window.VLibras.Widget(
+              "https://vlibras.gov.br/app",
+              "https://vlibras.gov.br/config/camara.json",
+            ),
+              $("body").append(
+                '<aside><div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div></aside>',
+              ));
+            initialized = true;
+
+            injectCSS();
+            if (!window.location.pathname.includes("/comissoes")) {
+              bindButton();
+            }
+          });
+        }
+
+        function injectCSS() {
+          if (document.getElementById("vlibras-style")) return;
+          const style = document.createElement("style");
+          style.id = "vlibras-style";
+          style.innerHTML = `
+          [vw-access-button] { display: none !important; }
+          div[vw] { z-index: 999999 !important; }
+        `;
+          document.head.appendChild(style);
+        }
+
+        function bindButton() {
+          const btn = document.getElementById("meu-botao-vlibras");
+          if (!btn) {
+            setTimeout(bindButton, 300);
+            return;
+          }
+
+          btn.onclick = function (e) {
+            e.preventDefault();
+            const original = document.querySelector("[vw-access-button]");
+            if (original) original.click();
+          };
+        }
+
+        // OBSERVA MUTA&#199;&#213;ES DO DOM (ESSENCIAL NO PLONE)
+        const observer = new MutationObserver(() => {
+          if (!document.querySelector("[vw]") && !initialized) {
+            loadScript();
+          }
+        });
+
+        observer.observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+
+        window.addEventListener("load", loadScript);
+      })();
+    </script>
+
+    <title>Portal da Câmara dos Deputados</title>
+  <style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/member-cachekey-46bb2e0fc9968a457e63f356c0ff3900.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/portlets-cachekey-8a45f49b338591ae0c9c8a91f261dc78.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/deprecated-cachekey-32595b622b36f2eee9478f07796d4f67.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/resourceplone.app.discussion.stylesheetsdiscussion-cachekey-5b23f388acd88bdb65020b51a5a278fb.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/elements-cachekey-57e40a70bd8192a6f63782abff5c2748.css);</style><style type="text/css" media="all">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/ploneCustom-cachekey-7fb44e17264e070fccf4e31d9f2ada1c.css);</style><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/themecamara.leg.viradadigitalcsslibsbootstrap-datetimepicker.min-cachekey-ab2d257c1b49d2d194633e2ecb4564a2.css" /><link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" /><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/++theme++camara.leg.viradadigital/css/all.min.css" /><link rel="apple-touch-icon" sizes="180x180" href="https://www.camara.leg.br/tema/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="https://www.camara.leg.br/tema/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="https://www.camara.leg.br/tema/favicon-16x16.png" /><link rel="manifest" href="https://www.camara.leg.br/tema/site.webmanifest" /><link rel="mask-icon" href="https://www.camara.leg.br/tema/safari-pinned-tab.svg" color="#009e49" /><link rel="search" href="http://www2.camara.leg.br/busca-geral" title="Buscar neste site" /><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/resourceplone.app.jquery-cachekey-3fa72abea58e1799bd3b0bc237335d45.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/styleswitcher-cachekey-9178d2d1bc80488214ac8d40a46c7bdf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/impressaoIframes-cachekey-7de901cf3c737563606c12fa53b7a321.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/GoogleAnalyticsTracker.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/kss-bbb-cachekey-df10a37e7aa4176c3b122c2e3b0ee128.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/inline_validation-cachekey-35d4d75a94cdb17b403a636871dd92cb.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsbootstrap.min-cachekey-c15df71e2ec454087fe4c4eab0ce9d3e.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment.min-cachekey-860514b918ea422f7e82fa48125015c4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment-pt-br-cachekey-0aafba4fb000126f1ed0f6701186de00.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsbootstrap-datetimepicker.min-cachekey-fac2884b384d9c99236b26d0746facc4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsjquery.maskedinput.min-cachekey-e2f8b2523378532cc132594675b6dc6f.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsacoes-tema-cachekey-a0084cf69f1785571a18f6a58a4986ac.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljscorrecoes-bootstrap-tema-cachekey-bd4c19550531506aa59d8b0aa7e8d6c5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitalvendorjquery.mmenu.all-cachekey-f0e297313e30d6b2b2c2588ef23b5ef2.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsvd_correcoes-cachekey-52a3614631388ad9e07bf35264bc73d5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsmmenu-correcoes-cachekey-8e45cc1e451978774afbfe2f5f1e95cf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsselecao-idioma-cachekey-998dbb210e1353a5d7f94011740ee16c.js"></script><meta name="msapplication-TileColor" content="#00a300" /><meta name="msapplication-TileImage" content="https://www.camara.leg.br/tema/mstile-144x144.png" /><meta name="theme-color" content="#009e49" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><link rel="canonical" href="" /><script type="text/javascript">
+          $("link[rel='canonical']").attr("href", window.location.href);
+        </script>
+
+
+
+
+
+
+
+<title>LEI COMPLEMENTAR Nº 236, DE 4 DE SETEMBRO DE 2026 - Publicação Original - Portal Câmara dos Deputados</title>
+
+<meta name="description" content="Publicação de Lei Complementar: Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira, e revoga dispositivo da Lei nº 9.430, de 27 de dezembro de 1996. " />
+
+<!-- CSS do portal-tema: necessário para o botão de compartilhamento -->
+<link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" />
+
+<!-- Coloque aqui sua referência ao CSS local -->
+<link rel="stylesheet" type="text/css" href="../../../_css/legislacao-v1.css" />
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T3NRZN7V');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Coloque aqui seu javascript -->
+<!-- script type="text/javascript" src="caminho-e-nome-do-arquivo.js"></script -->
+
+</head>
+<body>
+    <header class="l-cabecalho-portal" role="banner" id="portal-header">
+        <ul aria-label="Acesso direto" class="acesso-direto">
+          <!-- Links para saltar diretamente para &#225;reas importantes da p&#225;gina accesskey 2 = conte&#250;do e 3 = navega&#231;&#227;o -->
+          <li>
+            <a class="acesso-direto__link" href="#main-content" accesskey="2">Ir ao conteúdo</a>
+          </li>
+          <li>
+            <a class="acesso-direto__link" href="#main-nav" accesskey="3">Ir à navegação principal</a>
+          </li>
+        </ul>
+
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            Voc&#234; est&#225; usando um navegador <strong>defasado</strong>. Por favor,
+            <a href="https://browsehappy.com/">atualize seu navegador</a> para
+            melhorar sua experi&#234;ncia e sua seguran&#231;a.
+          </p>
+        <![endif]-->
+
+        <div class="nav-top">
+          <div class="container nav-top--container">
+            <a href="https://www2.camara.leg.br" class="logo-camara" accesskey="1"><span class="sr-only">Página inicial</span></a>
+
+            <div class="nav-top__palacio"></div>
+
+            <div class="nav-top__menu-superior">
+              <ul aria-label="Ferramentas de apoio" class="links-apoio">
+                <li class="links-apoio__item links-apoio__item--vlibras">
+                  <a id="meu-botao-vlibras" href="javascript:void(0);">
+                    <span>
+                      <img src="https://www.camara.leg.br/tema/assets/images/ico-vlibras-branco.png" alt="Ativar VLibras" width="28px" height="30px" />
+                    </span>
+                  </a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--acessibilidade">
+                  <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--faleconosco">
+                  <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+                </li>
+              </ul>
+
+              <ul class="orgaos-parceiros" aria-label="Órgãos parceiros">
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--congresso">
+                  <a href="http://www.congressonacional.leg.br"><span>Congresso</span></a>
+                </li>
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--senado">
+                  <a href="http://www.senado.leg.br"><span>Senado</span></a>
+                </li>
+              </ul>
+
+              <div class="lista-idiomas">
+                <button class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                  <span class="botao-idioma-topo__sigla">PT</span>
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-right l-lista-idiomas" aria-label="Idioma">
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">English</span>
+                      <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                  </li>
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">Español</span>
+                      <span class="idioma-topo__sigla">ES</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="home-camara-menu">
+    <nav class="menu-global navbar navbar-expand-lg" role="navigation" aria-label="Navegação principal" id="menuglobal">
+      <div class="container menu-global--container">
+      
+
+        <a href="https://www.camara.leg.br" class="logo-camara" accesskey="1">
+          <span class="sr-only">Página inicial</span>
+        </a>
+
+      
+        
+        <!-- icone menu -->
+        <button class="menu-global--btnmenu navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarportal" aria-controls="navbarportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="menu-global--icon"></span>
+        </button>
+
+        <!-- icone busca -->
+        <button class="menu-global--btnsearch" type="button" data-toggle="collapse" data-target="#buscaportal" aria-controls="buscaportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="fa fa-search"></span>
+        </button>
+
+        <div class="navbar-collapse hidden-sm hidden-md hidden-xs" id="navbarportal">
+          <ul title="Navegação Principal" id="main-nav" class="navbar-nav">
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-temas nav-link dropdown-toggle" id="temas">Assuntos</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="temas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/agropecuaria">Agropecuária</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/cidades-e-transportes">Cidades e transportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/ciencia-tecnologia-e-comunicacoes">Ciência, tecnologia e comunicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/consumidor">Consumidor</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/direitos-humanos">Direitos humanos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/economia">Economia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/educacao-cultura-e-esportes">Educação, cultura e esportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/meio-ambiente-e-energia">Meio ambiente e energia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/politica-e-administracao-publica">Política e administração pública</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/relacoes-exteriores">Relações exteriores</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/saude">Saúde</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/seguranca">Segurança</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/trabalho-previdencia-e-assistencia">Trabalho, previdência e assistência</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-institucional nav-link dropdown-toggle" id="institucional">Institucional</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="institucional">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/agenda">Agenda</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/servicos-ao-cidadao">Serviços</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/estruturaadm/mesa/presidencia">Presidência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/biblioteca-e-publicacoes/">Biblioteca e publicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/escola-da-camara/">Escola da Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/papel-e-estrutura/">Papel e estrutura</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/historia-e-arquivo/">História e arquivo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/visiteacamara">Visite</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-deputados nav-link dropdown-toggle" id="deputados">Deputados</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="deputados">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/quem-sao">Quem são</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/liderancas-e-bancadas-partidarias">Lideranças e bancadas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/deputados/frentes-e-grupos-parlamentares">Frentes e grupos parlamentares</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-atvlegislativa nav-link dropdown-toggle" id="atvlegislativa">Atividade Legislativa</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="atvlegislativa">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada">Propostas legislativas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/plenario">Plenário</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comissoes">Comissões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/sessoesereunioes">Sessões e reuniões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas">Estudos legislativos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/orcamento-da-uniao">Orçamento da União</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/legislacao">Legislação</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/entenda-o-processo-legislativo/">Entenda o processo legislativo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/participe">Participe</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-comunicacao nav-link dropdown-toggle" id="comunicacao">Comunicação</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="comunicacao">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/noticias">Agência Câmara de Notícias</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/radio">Rádio Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/tv">TV Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/banco-imagens">Banco de Imagens</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assessoria-de-imprensa">Assessoria de Imprensa</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comprove">Comprove uma notícia</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-transprestcontas nav-link dropdown-toggle" id="transprestcontas">Transparência e prestação de contas</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="transprestcontas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/transparencia/">Transparência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/prestacao-de-contas">Prestação de contas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://dadosabertos.camara.leg.br/">Dados abertos</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+          </ul>
+          <div class="outras-opcoes-menu-usuario hidden-md hidden-lg">
+            <ul aria-label="Ferramentas de apoio" class="links-apoio links-apoio--menu-mobile">
+              <li class="links-apoio__item links-apoio__item--acessibilidade">
+                <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+              </li>
+              <li class="links-apoio__item links-apoio__item--faleconosco">
+                <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+              </li>
+            </ul>
+          </div>
+          <div class="lista-idiomas hidden-md hidden-lg">
+            <button id="botao-idioma-topo" class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                <span class="botao-idioma-topo__sigla">PT</span>
+            </button>
+        
+            <ul class="dropdown-menu-right l-lista-idiomas " aria-label="Idioma">
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">English</span>
+                        <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                </li>
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">Español</span>
+                        <span class="idioma-topo__sigla">ES</span>            
+                    </a>
+                </li>
+            </ul>
+        </div>
+        </div>
+
+
+        <div class="collapse box-search" id="buscaportal">
+          <form role="search" accesskey="4" class="box-search__busca form-inline" action="https://www.camara.leg.br/busca-geral">
+            <label for="termo" class="sr-only box-search__label">Pesquise no Portal da Câmara</label>
+            <input class="form-control box-search__campo" type="search" name="termo" id="termo" placeholder="Buscar" aria-label="Search" />
+          </form>
+        </div>
+      </div>
+    </nav>
+  </div>
+      </header>
+
+    <div class="breadcrumbs-marcacao">
+        <div class="container">
+            <nav aria-label="Onde estou">
+                <ol class="breadcrumb portal-breadcrumbs">
+                    <li class="breadcrumb-item"><a href="//www.camara.leg.br">Início</a></li>
+                    
+	<li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa'>Atividade Legislativa</a></li>
+    <li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa/legislacao'>Legislação</a></li>
+
+                    <li class="breadcrumb-item active" aria-current="page">Esta página</li>
+                </ol>
+            </nav>
+        </div>
+        
+        <div class="container-fluid p-0">
+            <div id="menu-secoes-internas" class="menu-secoes-internass">
+                <div id="portal-mainsection">
+                    <div class="l-identificacao-landing">
+                        <div class="container">
+                            <h1 class="titulo-landing">Legislação</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="marcacao-conteudo-portal" class="conteudo-portal container nopadding-right nopadding-left">
+        <div class="coluna-centro col-md-12">
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3NRZN7V"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="portal-column-content">
+	<div id="portal-content-wrapper">
+		<div class="documentContent">
+			<div id="content">
+	
+				<h2 class="documentFirstHeading">Legislação Informatizada - LEI COMPLEMENTAR Nº 236, DE 4 DE SETEMBRO DE 2026 - Publicação Original</h2>
+
+			<div class="g-contexto-compartilhamento g-contexto-compartilhamento--extendido g-impressao">
+				<!-- Elemento propositalmente vazio, preenchido pelo JS de compartilhamento do portal -->
+			</div>
+				<div class="vejaTambem">
+			    	<p>Veja também:</p>
+			    	<ul>
+                                            <li>  	
+                                                <a href="leicomplementar-236-4-setembro-2026-799905-veto-181229-pl.html">Veto</a>
+                                            </li>
+                                    <li>
+                                        <a href="leicomplementar-236-4-setembro-2026-799905-norma-pl.html">Dados da Norma</a>
+                                    </li>
+                                </ul>
+			    </div>	
+                                
+
+					<h1>LEI COMPLEMENTAR Nº 236, DE 4 DE SETEMBRO DE 2026</h1>
+				
+				<div class="textoNorma">
+				
+						<p class="ementa">
+							Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira, e revoga dispositivo da Lei nº 9.430, de 27 de dezembro de 1996. 
+						</p>
+				
+						<div class="texto">
+							&nbsp;&nbsp;&nbsp;&nbsp;<STRONG> O PRESIDENTE DA REPÚBLICA</STRONG><BR>&nbsp;&nbsp;&nbsp;&nbsp; Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 1º&nbsp;A Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), passa a vigorar com as seguintes alterações: <BR><BR>
+<DIR>"Art. 107.&nbsp;............................................................................................................... <BR><BR>§ 1º A resolução de dúvidas acerca da legislação tributária e aduaneira e a fixação de sua interpretação e aplicação serão efetuadas por meio do processo administrativo de solução de consulta ou por pareceres jurídicos, conforme o caso, nos termos da legislação específica. <BR><BR>§ 2º A solução de consulta e os pareceres jurídicos terão efeitos vinculantes restritos, em cada caso, ao âmbito do órgão que os houver emitido. <BR><BR>§ 3º A solução da consulta produzirá efeitos exclusivamente em relação ao consulente, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor, nos termos do § 2º deste artigo." (NR)</DIR>
+<DIR>"Art. 113-A.&nbsp;As penalidades cominadas pela legislação em razão do descumprimento de obrigações tributárias principais e acessórias deverão observar o princípio da razoabilidade e guardar relação de proporcionalidade com a infração praticada pelo sujeito passivo. <BR><BR>§ 1º A multa cominada pela legislação em razão do disposto no <I>caput</I> deste artigo, exceto as multas isoladas desvinculadas de valor de crédito ou tributo, não poderá exceder os seguintes percentuais calculados sobre o valor do próprio tributo lançado ou do crédito cuja fiscalização tiver sido afetada pela desconformidade ou pelo atraso na prestação das informações pelo sujeito passivo: <BR><BR>I - 75% (setenta e cinco por cento); <BR><BR>II - 100% (cem por cento) nos casos em que se verifique a prática dolosa de fraude, sonegação ou conluio pelo sujeito passivo; e <BR><BR>III - 150% (cento e cinquenta por cento) nos casos em que se verifique a reincidência do sujeito passivo. <BR><BR>§ 2º (VETADO)."</DIR>
+<DIR>"Art. 124.&nbsp;................................................................................................................ <BR><BR>I - (VETADO); <BR>................................................................................................................................." (NR)</DIR>
+<DIR>"Art. 127-A.&nbsp;As intimações dos atos do processo poderão ser realizadas por meio de Domicílio Tributário Eletrônico (DTE), inclusive quando se tratar de intimação de procurador, nos termos das leis reguladoras do processo tributário administrativo."</DIR>
+<DIR>"Art. 138.&nbsp;A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. <BR>................................................................................................................................." (NR)</DIR>
+<DIR>"Art. 142.&nbsp;................................................................................................................ <BR><BR>§ 1º ......................................................................................................................... <BR><BR>§ 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do <I>caput</I> do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. <BR><BR>§ 3º O disposto no § 2º deste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo. <BR><BR>§ 4º (VETADO). <BR><BR>§ 5º As penalidades cominadas em razão do descumprimento de obrigações tributárias, mediante lançamento de ofício, poderão ser pagas com as seguintes reduções, na forma das legislações locais: <BR><BR>I - 50% (cinquenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa; <BR><BR>II - 40% (quarenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa; <BR><BR>III - 30% (trinta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I deste parágrafo e antes da sua inscrição em dívida ativa; <BR><BR>IV - 20% (vinte por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II deste parágrafo e antes da sua inscrição em dívida ativa. <BR><BR>§ 6º Não haverá graduação, redução ou afastamento da penalidade em relação ao devedor contumaz, assim definido em lei específica. <BR><BR>§ 7º A graduação das penalidades, na forma do § 5º deste artigo, não excluirá o dever de pagamento da obrigação tributária principal, com os devidos acréscimos legais, quando for o caso. <BR><BR>§ 8º A aplicação de penalidade será acompanhada de demonstração da conduta infratora de forma individualizada por sujeito passivo. <BR><BR>§ 9º São consideradas circunstâncias agravantes a prática dolosa de fraude, sonegação ou conluio ou a ocorrência de reincidência, podendo ser majorada a penalidade, observados os limites previstos no § 1º do art. 113-A desta Lei. <BR><BR>§ 10. Os percentuais de redução previstos no § 5º deste artigo, na forma das legislações específicas: <BR><BR>I - poderão ser majorados, quando verificada a ocorrência das seguintes circunstâncias atenuantes: </DIR>
+<DIR><EM>a) </EM>cumprimento de obrigação acessória relacionada à conduta infringida, na hipótese de lançamento da obrigação principal; <BR><EM>b) </EM>readequação às normas tributárias, entre o início do procedimento fiscal e a lavratura do auto de infração, nos termos da legislação específica; <BR><EM>c) </EM>configuração de bons antecedentes fiscais; <BR><EM>d) </EM>ausência de prejuízo ao erário, decorrente da infração; <BR><EM>e) </EM>existência de erro ou ignorância escusáveis do sujeito passivo, quanto à matéria de fato; ou <BR><EM>f) </EM>pendência de julgamento sobre a matéria tratada no lançamento, em uma das hipóteses previstas pelo art. 927 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil); <BR><BR>II - no caso dos sujeitos passivos que participem de programa de conformidade estabelecido pela legislação tributária, serão de: </DIR>
+<DIR><EM>a) </EM>60% (sessenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa; <BR><EM>b) </EM>50% (cinquenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa; <BR><EM>c) </EM>40% (quarenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I do § 5º deste artigo e antes da sua inscrição em dívida ativa; e <BR><EM>d) </EM>30% (trinta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II do § 5º deste artigo e antes da sua inscrição em dívida ativa. <BR><BR>§ 11. (VETADO)." (NR)</DIR>
+<DIR>"Art. 146.&nbsp;A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento, somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido posteriormente à sua introdução." (NR)</DIR>
+<DIR>"Art. 150.&nbsp;................................................................................................................ <BR>................................................................................................................................. <BR><BR>§ 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do <I>caput</I> do art. 173 desta Lei. <BR><BR>§ 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador." (NR)</DIR>
+<DIR>"Art. 151.&nbsp;................................................................................................................ <BR>................................................................................................................................... <BR><BR>III - as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo; <BR>..................................................................................................................................... <BR><BR>V - a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; <BR>....................................................................................................................................... <BR><BR>VII - a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica; <BR><BR>VIII - a proposta de transação aceita pela administração, nos termos da legislação específica; <BR><BR>IX - o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; <BR><BR>X - a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro. <BR><BR>§ 1º ...................................................................................................................... <BR><BR>§ 2º É vedada a exigência de caução ou garantia de depósito para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do <I>caput</I> deste artigo. <BR><BR>§ 3º Estando em curso a execução fiscal do crédito tributário, a suspensão de sua exigibilidade, nos termos do inciso VII do <I>caput</I> deste artigo, estará condicionada: <BR><BR>I - à prévia suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no <I>caput</I> deste artigo; ou <BR><BR>II - ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral." (NR)</DIR>
+<DIR>"Art. 156.&nbsp;............................................................................................................. <BR>.............................................................................................................................. <BR><BR>XII - a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado; <BR><BR>XIII - o cumprimento do acordo de mediação. <BR>..............................................................................................................................." (NR)</DIR>
+<DIR>"Art. 161.&nbsp;.............................................................................................................. <BR>................................................................................................................................ <BR><BR>§ 3º A propositura de ação judicial na qual foi concedida medida liminar ou tutela provisória interrompe a incidência da multa de mora, desde a concessão da medida judicial, até 30 (trinta) dias após a data de publicação da decisão judicial que considerar devido o tributo." (NR)</DIR>
+<DIR>"Art. 165-A.&nbsp;Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso."</DIR>
+<DIR>"Art. 168.&nbsp;................................................................................................................ <BR>................................................................................................................................... <BR><BR>§ 1º (VETADO). <BR><BR>§ 2º O disposto no <I>caput</I> deste artigo aplica-se à habilitação do indébito perante a administração tributária. <BR><BR>§ 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á da certificação do trânsito em julgado." (NR)</DIR>
+<DIR>"Art. 171-A.&nbsp;Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial. <BR><BR><I>Parágrafo único. </I>A sentença arbitral será vinculante e produzirá os mesmos efeitos que a decisão judicial."</DIR>
+<DIR>"Art. 171-B.&nbsp;Lei estabelecerá os critérios e as condições para a mediação de controvérsias tributárias e aduaneiras, a ser exercida por terceiro sem poder decisório, que, escolhido ou aceito pelas partes, as auxiliará e as estimulará na identificação ou na construção de soluções consensuais."</DIR>
+<DIR>"Art. 171-C.&nbsp;A transação, a mediação e a arbitragem especial tributária e aduaneira não caracterizam renúncia de receita para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal)."</DIR>
+<DIR>"Art. 174.&nbsp;............................................................................................................... <BR><BR>§ 1º (VETADO): <BR>................................................................................................................................. <BR><BR><BR>II - pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; <BR>.......................................................................................................................................... <BR><BR>V - pela instauração do procedimento de mediação, nos termos da legislação específica; <BR><BR>VI - pela instituição da arbitragem especial tributária e aduaneira, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; <BR><BR>VII - pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado; <BR><BR>VIII - pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, e ficará o prazo suspenso até o encerramento do processo, nos termos da legislação específica; <BR><BR>IX - pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica. <BR><BR>§ 2º (VETADO). <BR><BR>§ 3º A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo judicial ou extrajudicial para a interromper. <BR><BR>§ 4º (VETADO)." (NR)</DIR>
+<DIR>"Art. 194.&nbsp;................................................................................................................ <BR><BR>§ 1º ......................................................................................................................... <BR><BR>§ 2º A administração tributária deverá priorizar e disponibilizar métodos preventivos para possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias antes da lavratura do auto de infração, nos termos da legislação específica. <BR><BR>§ 3º A administração tributária estabelecerá programas de conformidade e outras medidas com vistas à prevenção de conflitos, que deverão assegurar o diálogo e a plena compreensão objetiva e subjetiva de divergências ou de disputas acerca da interpretação ou da aplicação da legislação tributária e aduaneira, nos termos da legislação específica, com base nos seguintes princípios: <BR><BR>I - voluntariedade de ingresso e de saída; <BR><BR>II - boa-fé e construção de uma relação de confiança mútua; <BR><BR>III - diálogo e cooperação; <BR><BR>IV - transparência, previsibilidade e segurança jurídica; <BR><BR>V - busca da conformidade tributária; <BR><BR>VI - prevenção de litígios e de imposição de penalidades; <BR><BR>VII - proporcionalidade e imparcialidade." (NR)</DIR>
+<DIR>"Art. 194-A.&nbsp;O trânsito em julgado da decisão definitiva do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial vinculará também a administração tributária. <BR><BR>§ 1º No prazo máximo de 90 (noventa) dias úteis, contado do trânsito em julgado da decisão, a Fazenda Pública, por parecer jurídico devidamente fundamentado, dará publicidade ao fato, inclusive quanto: <BR><BR>I - à aplicação da orientação adotada pelo Supremo Tribunal Federal ou Superior Tribunal de Justiça em relação aos seus créditos tributários e aduaneiros; <BR><BR>II - aos temas em que a Fazenda Pública, tanto na esfera administrativa quanto na judicial, deixará de impugnar pleitos do sujeito passivo; <BR><BR>III - aos temas em que Fazenda Pública, nas esferas administrativa e judicial, desistirá de impugnações ou recursos já formulados. <BR><BR>§ 2º A fim de observar precedentes formados em tribunais superiores em sentido favorável ao sujeito passivo, os órgãos de representação judicial das Fazendas Públicas poderão estabelecer outras hipóteses de impedimento à inscrição do crédito por eles realizada na respectiva dívida ativa. <BR><BR>§ 3º Sem prejuízo do disposto no § 2º deste artigo, os órgãos de administração tributária e os órgãos de representação judicial das Fazendas Públicas desenvolverão instrumentos de gestão para orientação periódica de seus membros e servidores acerca de precedentes, judiciais e administrativos, e da legislação tributária e aduaneira, tais como o aprimoramento e a ampliação dos sistemas internos de controle de informações, em especial com relação aos dados que refletem o contencioso tributário e aduaneiro e a efetividade das medidas adotadas para a arrecadação."</DIR>
+<DIR>"Art. 196.&nbsp;A autoridade administrativa que proceder ou presidir quaisquer diligências de fiscalização lavrará os termos necessários para que se documente o procedimento, na forma da legislação aplicável. <BR><BR>§ 1º ......................................................................................................................... <BR><BR>§ 2º O procedimento de fiscalização será precedido de emissão de documento que preveja o início da fiscalização, o qual deverá conter as seguintes informações: <BR><BR>I - a identificação da autoridade responsável por sua emissão, das autoridades encarregadas pela fiscalização, do contribuinte e de seus estabelecimentos objeto da fiscalização; <BR><BR>II - os trabalhos a serem desenvolvidos pela autoridade fazendária, com a identificação do objeto da fiscalização, o período a ser examinado e o rol de documentos fiscais do contribuinte que serão necessários; <BR><BR>III - a forma de confirmação de sua autenticidade pelo contribuinte; e <BR><BR>IV - o prazo de duração do procedimento. <BR><BR>§ 3º A realização de procedimento de fiscalização em estabelecimento ou domicílio do contribuinte deverá ser feita mediante a entrega de uma das vias do documento a que se refere o § 2º deste artigo ao contribuinte, seu representante legal ou preposto. <BR><BR>§ 4º Na hipótese de que trata o § 3º deste artigo, o acompanhamento de força policial será condicionado ao justo receio de resistência ao ato fiscalizatório, que deverá ser reduzido a termo e constará do documento a ser entregue ao contribuinte fiscalizado." (NR)</DIR>
+<DIR>"Art. 199-A.&nbsp;As Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios poderão estabelecer entre si, mediante convênio, o compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos e de sua estrutura destinada ao processo administrativo fiscal, com vistas à otimização do exercício de sua capacidade tributária."</DIR>
+<DIR>"Art. 201.&nbsp;................................................................................................................ <BR><BR>§ 1º ......................................................................................................................... <BR><BR>§ 2º O controle de legalidade da inscrição em dívida ativa consiste na análise, pela Fazenda Pública, dos requisitos de certeza, liquidez e exigibilidade, essenciais à formação do título executivo, e constitui direito do contribuinte e dever da Fazenda Pública credora, que poderá realizá-lo a qualquer tempo, de ofício ou a requerimento do interessado. <BR><BR>§ 3º O órgão responsável pela constituição do crédito deve encaminhar todas as informações necessárias para a inscrição em dívida ativa e a cobrança, administrativa ou judicial, dos créditos de natureza tributária ou não tributária, definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 90 (noventa) dias úteis a partir de sua exigibilidade, podendo ser ampliado a até 120 (cento e vinte) dias úteis para contribuintes de maior índice de conformidade, e devendo ser reduzido para 60 (sessenta) dias úteis para aqueles com histórico de baixo recolhimento espontâneo, salvo disposição de lei em sentido contrário." (NR)</DIR>
+<DIR>"Art. 202.&nbsp;................................................................................................................ <BR><BR>I - o nome do devedor e dos corresponsáveis, bem como, sempre que possível, o domicílio ou a residência daquele e destes;<BR>............................................................................................................................................ <BR><BR>§ 1º ......................................................................................................................... <BR><BR>§ 2º (VETADO)." (NR)</DIR>
+<DIR>"Art. 205.&nbsp;................................................................................................................ <BR><BR>§ 1º (VETADO). <BR><BR>§ 2º (VETADO)." (NR)</DIR>
+<DIR>
+<CENTER>"CAPÍTULO IV <BR>PROCESSO ADMINISTRATIVO FISCAL </CENTER><BR><BR>Art. 208-A.&nbsp;Este Capítulo estabelece normas gerais para regular o processo administrativo fiscal no âmbito das administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, com vistas, em especial, a assegurar aos litigantes o devido processo legal, o contraditório, a ampla defesa e o duplo grau de jurisdição. <BR><BR>§ 1º No contencioso administrativo fiscal, os entes federativos com mais de 100.000 (cem mil) habitantes residentes deverão assegurar aos contribuintes o duplo grau de jurisdição, nos termos da legislação específica. <BR><BR>§ 2º Para os fins da definição da população residente referida no § 1º deste artigo, será utilizado o último censo demográfico divulgado pelo IBGE. <BR><BR>Art. 208-B.&nbsp;O auto de infração será lavrado com base nos elementos de prova disponíveis e conterá obrigatoriamente: <BR><BR>I - a identificação do autuado; <BR><BR>II - a descrição clara dos fatos; <BR><BR>III - o dispositivo legal infringido e a penalidade aplicada; <BR><BR>IV - a subsunção dos fatos descritos ao dispositivo legal infringido; <BR><BR>V - a determinação da exigência fiscal e a intimação para cumpri-la ou impugná-la no prazo legal; <BR><BR>VI - o local, a data e a hora da lavratura; <BR><BR>VII - a assinatura do autuante, a indicação de seu cargo ou função e o número de matrícula. <BR><BR>Art. 208-C.&nbsp;O julgamento dos processos de exigência de tributos e penalidades previstos na legislação tributária e de outros que lhes são correlatos observará o seguinte: <BR><BR>I - a apresentação tempestiva de impugnação terá o efeito de instaurar o contencioso administrativo fiscal, suspendendo a exigibilidade do crédito tributário impugnado imediatamente, na forma do inciso III do <I>caput</I> do art. 151 desta Lei; <BR><BR>II - os julgamentos de primeira e segunda instâncias serão realizados conforme legislação específica; <BR><BR>III - da decisão de primeira instância caberão recurso voluntário e remessa necessária, conforme legislação específica; <BR><BR>IV - quando houver instância superior, caberá recurso especial contra decisão de segunda instância que conferir à legislação tributária e aduaneira interpretação diversa daquela que lhe tenha atribuído outro colegiado do mesmo tribunal administrativo, conforme legislação específica. <BR><BR>§ 1º Caberão embargos de declaração, que terão o efeito de interromper o prazo para a interposição de outros recursos, por qualquer das partes, contra despacho com conteúdo decisório, decisão ou acórdão para esclarecer obscuridade, suprir omissão ou eliminar contradição ou erro material, nos termos da legislação específica. <BR><BR>§ 2º Não caberá a interposição de recurso hierárquico a Secretário de Estado, a Ministro de Estado ou a qualquer outro integrante do Poder Executivo em face de decisão definitiva favorável ao sujeito passivo proferida em processo administrativo fiscal. <BR><BR>Art. 208-D.&nbsp;Será garantido às partes o direito aos seguintes recursos, defesas e incidentes, além de outros previstos na legislação específica: <BR><BR>I - apresentação de impugnação, em 20 (vinte) dias contados da ciência da lavratura do auto de infração; <BR><BR>II - interposição de recurso voluntário, em 20 (vinte) dias contados da ciência da decisão de primeira instância que lhes for desfavorável; <BR><BR>III - interposição de recurso especial, em 20 (vinte) dias contados da ciência da decisão de segunda instância que lhes for desfavorável, nas hipóteses previstas na legislação, quando houver instância superior; <BR><BR>IV - oposição de embargos de declaração, em 5 (cinco) dias contados da ciência do despacho com conteúdo decisório, da decisão ou do acórdão, em caso de obscuridade, omissão, contradição ou erro material. <BR><BR>§ 1º As pautas de julgamento de primeira e segunda instâncias e da instância superior, quando houver, deverão ser divulgadas com antecedência mínima de 10 (dez) dias. <BR><BR>§ 2º Os prazos para a apresentação de contrarrazões deverão ser os mesmos previstos nos incisos II, III e IV do <I>caput</I> deste artigo para a interposição dos respectivos recursos. <BR><BR>§ 3º Os prazos serão contados em dias úteis, excluindo-se o dia do início e incluindo-se o do vencimento. <BR><BR>§ 4º Os prazos somente se iniciam ou vencem em dia de expediente normal no órgão em que tramite o processo ou deva ser praticado o ato. <BR><BR>§ 5º Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive. <BR><BR>§ 6º As partes poderão solicitar a retirada de pauta de processos administrativos fiscais quando o julgamento do recurso estiver previsto para ocorrer no período referido no § 5º deste artigo. <BR><BR>§ 7º O contribuinte deverá mencionar os motivos de fato e de direito que amparam seu pedido na primeira oportunidade de manifestação processual perante a Fazenda Pública. <BR><BR>§ 8º As provas documentais deverão ser apresentadas no momento indicado no § 7º deste artigo. <BR><BR>§ 9º A apresentação de novas provas ou de razões de direito poderá ocorrer posteriormente ao momento processual indicado no § 7º deste artigo, desde que: <BR><BR>I - fique demonstrada a impossibilidade de sua apresentação oportuna, por motivo de força maior; <BR><BR>II - refiram-se a fato ou a direito superveniente; ou <BR><BR>III - destinem-se a contrapor fatos ou razões posteriormente trazidos aos autos. <BR><BR>Art. 208-E.&nbsp;É dever do sujeito passivo informar se a matéria impugnada no âmbito do processo administrativo fiscal foi submetida à apreciação judicial, devendo ser juntada cópia da petição, acompanhada dos documentos necessários, para que a autoridade administrativa avalie a identidade dos objetos. <BR><BR><I>Parágrafo único. </I>A propositura de ação judicial pelo sujeito passivo com o mesmo objeto de processo administrativo fiscal importará em renúncia ao poder de recorrer na esfera administrativa e desistência do recurso acaso interposto. <BR><BR>Art. 208-F.&nbsp;As decisões e os acórdãos deverão indicar com clareza os pressupostos de fato e de direito que os determinaram. <BR><BR><I>Parágrafo único. </I>As administrações tributárias deverão publicizar as decisões e os acórdãos proferidos no curso do contencioso administrativo, disponibilizando-os para consulta. <BR><BR>Art. 208-G.&nbsp;No âmbito do processo administrativo fiscal, têm efeito vinculante: <BR><BR>I - pronunciamentos do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial, inclusive: </DIR>
+<DIR><EM>a) </EM>súmulas vinculantes do Supremo Tribunal Federal, na forma do disposto no art. 103-A da Constituição Federal; <BR><EM>b) </EM>decisões transitadas em julgado proferidas pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça sob a sistemática da repercussão geral ou dos recursos repetitivos; <BR><EM>c) </EM>decisões transitadas em julgado proferidas pelo Supremo Tribunal Federal em sede de controle concentrado de constitucionalidade, na forma do disposto no § 2º do art. 102 da Constituição Federal; <BR><BR>II - resolução do Senado Federal que suspender a execução de lei ou de dispositivo legal, na forma do disposto no inciso X do <I>caput</I> do art. 52 da Constituição Federal; <BR><BR>III - decisões reiteradas e uniformes dos tribunais administrativos no âmbito dos entes federativos, consubstanciadas em súmulas. <BR><BR>§ 1º Não será lavrado auto de infração ou notificação de lançamento, negada impugnação, pedido de restituição ou recurso, nem serão inscritos em dívida ativa os créditos cuja constituição esteja fundada em matéria decidida de modo favorável ao sujeito passivo nos termos deste artigo. <BR><BR>§ 2º O tribunal administrativo deverá manter banco eletrônico de dados atualizados com informações sobre os fundamentos determinantes da decisão consolidada em súmula, de que trata o inciso III do <I>caput</I> deste artigo, e os dispositivos normativos a ela relacionados, de forma a facilitar a análise de sua aplicação a outros casos concretos. <BR><BR>Art. 208-H.&nbsp;A administração deverá anular seus próprios atos quando eivados de vício de legalidade. <BR><BR>§ 1º São nulos: <BR><BR>I - os atos e os termos lavrados por autoridade, órgão ou servidor incompetente; <BR><BR>II - (VETADO); <BR><BR>III - os lançamentos sem fundamentação legal; <BR><BR>IV - (VETADO). <BR><BR>§ 2º As intimações serão nulas quando feitas sem observância das prescrições legais, mas o comparecimento do administrado ou da Fazenda Pública supre a falta ou a irregularidade presente no ato de comunicação. <BR><BR>§ 3º A nulidade de qualquer ato somente prejudicará os atos posteriores que dele diretamente dependam ou sejam consequência. <BR><BR>§ 4º Ao declarar a nulidade, a autoridade indicará os atos por ela atingidos, ordenando as providências necessárias ao prosseguimento ou à solução do processo. <BR><BR>§ 5º Quando puder decidir o mérito a favor do sujeito passivo a quem aproveitaria a declaração de nulidade, a autoridade julgadora não a pronunciará nem mandará repetir o ato ou suprir-lhe a falta. <BR><BR>Art. 208-I.&nbsp;O trâmite e o julgamento do processo administrativo fiscal poderão ser diferenciados em função do valor do crédito tributário discutido, do indébito pleiteado pelo sujeito passivo ou do porte da pessoa jurídica, nos termos da legislação específica. <BR><BR>Art. 208-J.&nbsp;A tramitação dos processos administrativos fiscais que versem sobre uma mesma questão jurídica será sobrestada automaticamente quando o Supremo Tribunal Federal ou o Superior Tribunal de Justiça houver determinado a suspensão coletiva de processos judiciais para a resolução da mesma questão jurídica mediante precedente qualificado. <BR><BR>§ 1º Caso o processo administrativo fiscal contenha outras questões jurídicas independentes daquela de que trata o <I>caput</I>, o crédito tributário a elas correspondente poderá ser transferido para autos apartados, que não serão afetados pelo sobrestamento a que se refere este artigo. <BR><BR>§ 2º O disposto neste artigo não obsta a concessão de medida liminar ou tutela provisória, quando presentes os requisitos previstos na legislação processual civil."</DIR>
+<DIR>"Art. 211-A.&nbsp;O Distrito Federal, os Estados e os Municípios deverão, no prazo de 2 (dois) anos, atualizar a sua legislação tributária e aduaneira para adotar, no mínimo, os critérios previstos no § 5º do art. 142 desta Lei, como forma de implementar moderação sancionatória e dosimetria da penalidade."</DIR>
+<DIR>"Art. 211-B.&nbsp;A União, o Distrito Federal, os Estados e os Municípios deverão, no prazo de 2 (dois) anos, atualizar a sua legislação tributária e aduaneira para adotar, no mínimo, os critérios previstos nos arts. 208-A a 208-J desta Lei, como forma de implementar o devido processo legal, a ampla defesa, o duplo grau de jurisdição e o contraditório no âmbito do processo administrativo fiscal. <BR><BR><I>Parágrafo único. </I>A não implementação das disposições constantes do <I>caput</I> deste artigo acarretará a aplicação do disposto nos arts. 208-A a 208-J desta Lei, até que sobrevenha legislação específica, a qual deverá adotar, no mínimo, os parâmetros explicitados nos referidos artigos."</DIR>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 2º&nbsp;(VETADO). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 3º&nbsp;Esta Lei Complementar entra em vigor na data de sua publicação. </P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp; Brasília, 4 de setembro de 2026; 205º da Independência e 138º da República. </P>
+<P>LUIZ INÁCIO LULA DA SILVA <BR>Dario Carnevalli Durigan <BR>Jorge Rodrigo Araújo Messias </P>
+						</div>
+					    
+				</div>
+				
+
+                                            <br>
+                                            <div class="rodapeTexto">
+                                                <div class="texto">
+                                                    Este texto não substitui o original publicado no Diário Oficial da União - Seção 1 - Edição Extra - B de 04/09/2026
+                                                </div>
+                                            </div>
+
+					<br><br>
+					<div class="publicacoesTI">
+                                            <strong>Publicação:</strong>
+                                            <ul class="listaMarcada">
+                                                    <li>
+                                                        
+                                                        Diário Oficial da União - Seção 1 - Edição Extra - B
+                                                         - 4/9/2026, Página 3 
+                                                        
+                                                        (Publicação Original)
+                                                        
+                                                    </li>
+                                            </ul>
+					</div>
+
+
+
+			</div> <!-- content // -->
+		</div> <!-- documentContent // -->
+	</div> <!-- portal-content-wrapper // -->
+</div> <!-- portal-column-content // --> 
+
+<!-- JS do portal-tema: necessário para o botão de compartilhamento -->
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/vendor-bundle.js"></script>
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/camara-bundle.js"></script>
+
+</div></div>
+<div class="js-mmenu-container">
+      
+
+      
+      
+
+      
+
+      <footer role="contentinfo" class="rodape-portal">
+        <!-- Coloque aqui o endere&#231;o e demais informa&#231;&#245;es de assinatura -->
+        <address class="rodape-portal-info">
+          <div class="container">
+            <div class="rodape-portal-info__nome">
+              <p>
+                <strong id="legislaturaRodape">57ª Legislatura - 4ª Sessão Legislativa Ordinária</strong>
+              </p>
+            </div>
+
+            <div class="l-rodape-info">
+              <div class="l-rodape-info__local rodape-portal-info__texto">
+                <span class="rodape-info">Câmara dos Deputados - Palácio do Congresso Nacional - Praça
+                  dos Três Poderes</span>
+                <span class="rodape-info">Brasília - DF - Brasil - CEP 70160-900</span>
+                <span class="rodape-info"><span class="rodape-info__destaque">CNPJ:</span>
+                  00.530.352/0001-59</span>
+              </div>
+
+              <div class="l-rodape-info__telefones rodape-portal-info__texto">
+                <ul class="list-unstyled" aria-label="Número para contato e horário de atendimento">
+                  <li>
+                    <span class="rodape-info__destaque">Disque-Câmara:</span>
+                    <a href="tel:0800-0-619-619">0800-0-619-619</a>, das 8h às
+                    20h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento por WhatsApp:</span>
+                    <a href="https://wa.me//556132160000?text">(61) 3216-0000</a>, das 8h às 19h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento presencial:</span>
+                    das 9h às 19h
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="acesso-provedor text-right">
+              <a title="Autenticar-se no site" href="/login_form">
+                <i class="fas fa-lock" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </address>
+        <!-- Coloque aqui a lista de redes sociais da C&#226;mara -->
+        <div class="rodape-portal-links rodape-portal-links--redes-sociais">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Câmara nas redes sociais">
+              <li class="rodape-portal-links__item">
+                <a href="https://whatsapp.com/channel/0029Va2fexI3gvWgfMs6Fv31" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--whatsapp" aria-hidden="true"></span>
+                  <span class="sr-only">Whatsapp</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://t.me/CamaradosDeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--telegram" aria-hidden="true"></span>
+                  <span class="sr-only">Telegram</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.facebook.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--facebook" aria-hidden="true"></span>
+                  <span class="sr-only">Facebook</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://twitter.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--twitter" aria-hidden="true"></span>
+                  <span class="sr-only">X</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.youtube.com/channel/UC-ZkSRh-7UEuwXJQ9UMCFJA" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--youtube" aria-hidden="true"></span>
+                  <span class="sr-only">Youtube</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://tiktok.com/@camaradosdeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--tiktok" aria-hidden="true"></span>
+                  <span class="sr-only">Tiktok</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.instagram.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--instagram" aria-hidden="true"></span>
+                  <span class="sr-only">Instagram</span>
+                </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://www.threads.com/@camaradosdeputados" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--threads" aria-hidden="true"></span>
+                      <span class="sr-only">Threads</span>
+                  </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://bsky.app/profile/camara.leg.br" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--bluesky" aria-hidden="true"></span>
+                      <span class="sr-only">Bluesky</span>
+                  </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Coloque aqui a lista de links de apoio do rodap&#233; -->
+        <div class="rodape-portal-links rodape-portal-links--apoio">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Links de apoio">
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/sobre-o-portal" class="rodape-portal-links__link">Sobre o portal</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade" class="rodape-portal-links__link">Termos de uso</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/aplicativos/" class="rodape-portal-links__link">Aplicativos</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.camara.leg.br/extranet" class="rodape-portal-links__link">Extranet</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+
+      <div class="barra-carregando" style="display: none">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Carregando</h5>
+            </div>
+            <div class="modal-body">
+              <p>Por favor, aguarde.</p>
+              <div class="progress">
+                <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+                  <span class="sr-only"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>

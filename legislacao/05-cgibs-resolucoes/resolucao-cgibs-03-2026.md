@@ -1,0 +1,32 @@
+---
+id: "resolucao-cgibs-03-2026"
+titulo: "Resolução CGIBS nº 3, de 10/03/2026 — Altera a Resolução nº 1"
+categoria: "05-cgibs-resolucoes"
+fonte: "cgibs_pdf"
+url_fonte: "https://cgibs.gov.br/upload/arquivos/202603/11173011-resolucao-cgibs-n-3-de-10-de-marco-de-2026-altera-resolucao-n-1.pdf"
+arquivo_original: "originais/cgibs/11173011-resolucao-cgibs-n-3-de-10-de-marco-de-2026-altera-resolucao-n-1.pdf"
+baixado_em: "2026-11-25"
+---
+
+COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS
+CONSELHO SUPERIOR
+RESOLUÇÃO CGIBS Nº 3, DE 10 DE MARÇO DE 2026
+Altera dispositivos da Resolução CGIBS nº 1, de 23 de fevereiro de 2026.
+
+O PRESIDENTE DO CONSELHO SUPERIOR DO CGIBS.
+Faço saber que o Conselho Superior do CGIBS aprova e eu promulgo a seguinte resolução:
+
+RESOLVE
+
+Art. 1º Fica acrescentado à Resolução CGIBS n. 1, de 23 de fevereiro de 2026, o seguinte dispositivo:
+
+Art.
+4º.....................................................................................................................................
+............................................................................................................................................
+....
+
+IV – Exercer a representação judicial e a defesa de agentes públicos do CGIBS, nos termos da Lei Complementar n. 227, de 13 de janeiro de 2026.
+
+Brasília, 10 de março de 2026.
+
+Flávio César Mendes de Oliveira Presidente do Comitê Gestor do IBS

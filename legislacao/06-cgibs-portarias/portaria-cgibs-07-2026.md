@@ -1,0 +1,354 @@
+---
+id: "portaria-cgibs-07-2026"
+titulo: "Portaria CGIBS nº 7/2026"
+categoria: "06-cgibs-portarias"
+fonte: "cgibs_pdf"
+url_fonte: "https://cgibs.gov.br/upload/arquivos/202608/14171015-portaria-cgibs-n-7-2026.pdf"
+arquivo_original: "originais/cgibs/14171015-portaria-cgibs-n-7-2026.pdf"
+baixado_em: "2026-11-25"
+---
+
+PORTARIA Nº 07/2026
+Torna público o rol de servidores integrantes do regime de cooperação mútua no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
+
+O PRESIDENTE DO CONSELHO SUPERIOR DO COMITÊ GESTOR DO IMPOSTO SOBRE
+BENS E SERVIÇOS – CGIBS, no uso das atribuições que lhe são conferidas pela Lei Complementar nº 214, de 16 de janeiro de 2025, pela Lei Complementar nº 227, de 13 de janeiro de 2026, e pela Resolução CGIBS nº 4, de 8 de abril de 2026, e CONSIDERANDO a necessidade de estrutura técnica mínima e transitória para assegurar a continuidade das atividades do CGIBS, enquanto não finalizados os trâmites inerentes à cessão dos servidores na forma do art. 2º, §1º, XVI, da LC 227/2026;
+CONSIDERANDO a necessidade de publicidade do rol de integrantes indicados pelos Estados, Distrito Federal e Municípios em composição ao regime de cooperação mútua no âmbito do CGIBS para, em caráter provisório, viabilizar a atuação de servidores designados pelos entes aderentes a instrumento contratual, até que sejam ultimadas as providências indispensáveis à formalização da respectiva cessão;
+CONSIDERANDO, ainda, a transparência e a organização institucional dos trabalhos técnicos relacionados à implementação do Imposto sobre Bens e Serviços – IBS;
+
+RESOLVE:
+
+Art. 1º Fica tornado público o rol dos servidores designados para atuação no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, nos termos dos Acordos de Adesão celebrados entre o Comitê Gestor e os entes federativos aderentes, conforme relação constante do Anexo Único desta Portaria.
+
+Art. 2º O Anexo Único desta Portaria contém a relação nominal dos servidores, com a indicação:
+
+I – do nome;
+
+II – do ente federativo de origem;
+
+III – data da assinatura do Acordo de Adesão.
+
+Art. 3º A publicação de que trata esta Portaria possui caráter exclusivamente declaratório e de publicidade administrativa do regime de cooperação mútua regulado por instrumento contratual específico, não constituindo ato de alteração do vínculo funcional dos servidores relacionados no Anexo Único.
+
+Art. 4º As alterações na relação constante do Anexo Único serão divulgadas mediante nova Portaria.
+
+Art. 5º Esta Portaria entra em vigor na data de sua publicação.
+
+FLAVIO CESAR Assinado de forma digital por FLAVIO CESAR
+MENDES DE
+MENDES DE
+OLIVEIRA:390550 OLIVEIRA:39055043168
+Dados: 2026.08.14 43168 15:11:50 -04'00'
+
+Brasília, 14 de agosto de 2026.
+
+FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do IBS
+
+## ANEXO ÚNICO
+Relação de servidores atuando sob regime de cooperação mútua de seu ente de origem no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS
+
+AP
+
+DATA DA
+ASSINATURA
+29/07/2026
+
+AP
+
+29/07/2026
+
+AP
+ARAPIRACA/AL
+
+29/07/2026 29/07/2026
+
+ARAPIRACA/AL
+
+29/07/2026
+
+BIRIGUI/SP
+BLUMENAU/SC
+BRODOWSKI/SP
+
+29/07/2026 29/07/2026 29/07/2026
+
+CAMPINA GRANDE/PB
+
+29/07/2026
+
+CARLOS ALBERTO DOS SANTOS TEIXEIRA
+MAIA
+
+CAMPINAS/SP
+
+29/07/2026
+
+CÉSAR YUKIO SAITO
+LUÍS RICARDO CAMPOS LEMOS
+TIAGO SOUTO RIBEIRO
+ENIO JOSÉ VICHROSKI
+
+CAMPINAS/SP
+CAMPINAS/SP
+CAMPINAS/SP
+CAMPO ERÊ/SC
+
+29/07/2026 29/07/2026 29/07/2026 29/07/2026
+
+DANIELA SILVEIRA PONTES NACONESKI
+MÁRCIA MALACARNE
+JONAS CAPRE GONÇALVES
+
+CANOAS/RS
+CAXIAS DO SUL/RS
+CHAPECÓ/SC
+
+29/07/2026 29/07/2026 29/07/2026
+
+NOME
+ELIANE FIGUEIRA HEIDEMANN
+MARCONE SANTIAGO NABOR DE
+ARRUDA
+ROBLEDO GREGÓRIO TRINDADE
+JACKSON FEITOSA NICÁCIO
+MARIA APARECIDA BARROS PADILHA
+LUCENA
+FERNANDA ZONTA VICENTIN
+EVANDRO ASSIS MÜLLER
+CAROLINA SILVA CAMPOS
+JUBEVAN CALDAS DE SOUSA
+
+ENTE FEDERATIVO
+
+DANIEL GASPAR MATTOS
+DRIELLE DELPINO
+
+DF DF
+
+29/07/2026 29/07/2026
+
+JOÃO URBANO DIAS
+SÉRGIO AUGUSTO DIAS DANTAS
+ISABELLA DE CASTRO AGRA PEREIRA
+LUIZ HENRIQUE MARTINS ROCHA TORRES
+BRUNNA GOBBI MENDES
+LEONARDO GODOI SIA
+
+DF DF
+ILHÉUS/BA
+ILHÉUS/BA
+ITUMBIARA/GO
+JAPERI/RJ
+
+29/07/2026 29/07/2026 29/07/2026 29/07/2026 29/07/2026 29/07/2026
+
+ADENILSON DE OLIVEIRA FERREIRA
+ANTONIO ALDRIN DA SILVA MYRA
+RODRIGO HARLAN DE FREITAS TEIXEIRA
+
+JOÃO PESSOA/PB
+JOÃO PESSOA/PB
+JOÃO PESSOA/PB
+
+29/07/2026 29/07/2026 29/07/2026
+
+JULIO DE CASTILHOS/RS
+
+29/07/2026
+
+LUÍS FERNANDO STEFANELLO
+NURENBERG BATISTA DOS SANTOS
+DANIEL GASPAR LUZ CAMPOS DE SOUZA
+
+LUIS EDUARDO
+MAGALHÃES/BA
+MS
+
+29/07/2026 29/07/2026
+
+LUCIANE LIMA PERES KURZAWA
+MARCIO VALÉRIO VERBISCK
+SILVIA CRISTINA BARBOSA LEAL
+EVANDRO BORTOLOTTO ORTEGA
+LUCAS ELMO PINHEIRO FILHO
+PATRÍCIA BENTO GONÇALVES VILELA
+
+MS MS
+MS MT
+MT MT
+
+29/07/2026 29/07/2026 29/07/2026 29/07/2026 29/07/2026 29/07/2026
+
+PAULO EDUARDO GOMES DE SOUZA
+VINÍCIUS JOSÉ SIMIONI DA SILVA
+BRUNO CARVALHO DE PAULA
+
+MT MT
+PI
+
+29/07/2026 29/07/2026 29/07/2026
+
+MATHEUS CÔRTES CARDOSO DE
+ANDRADE
+
+PI
+
+29/07/2026
+
+PI
+PINHAIS/PR
+
+29/07/2026 29/07/2026
+
+PINHAIS/PR
+PORTO ALEGRE/RS
+
+29/07/2026 29/07/2026
+
+EDUARDO MOREIRA LIMA RODRIGUES
+DE CASTRO
+
+PR
+
+29/07/2026
+
+GEORGE CHRISTIAN BASÍLIO THÓ
+JOELSON ESDRALINS DE MEDEIROS
+LUIZ AUGUSTO DUTRA DA SILVA
+
+RN RN
+RN
+
+29/07/2026 29/07/2026 29/07/2026
+
+VICTOR FERRAZ ARARUNA
+
+RN
+
+29/07/2026
+
+FELIPE RIBEIRO DE SOUZA
+
+SÃO PEDRO DA ALDEIA/RJ
+
+29/07/2026
+
+CASSIANA ADRIANA DOS SANTOS PRATES
+EDINALDO ROSSI
+ROGÉRIO SOBRAL DE OLIVEIRA
+NILSON PEREIRA GROSSI
+JANECLER FOPPA
+
+SERRA/ES
+SERRA/ES
+TATUÍ/SP
+UBERABA/MG
+SINOP/MT
+
+29/07/2026 29/07/2026 29/07/2026 29/07/2026
+
+CAMILA FONTINELE DA SILVA CARUTA
+RODRIGO ALEXANDRE SANTOS DE SOUZA
+THIAGO TORRES DE ALMEIDA
+
+AC AC
+AC
+
+RICARDO CARDOSO PIRES
+EDUARDO GROSSL
+MARLON DE SOUZA MENDES
+FABRICIO DAS NEVES DAMEDA
+
+29/07/2026 14/08/2026 14/08/2026 14/08/2026
+
+ALINE ALMEIDA DO AMARAL
+ÁLVARO ANTÔNIO DA SILVA BAHIA
+
+BA BA
+
+14/08/2026 14/08/2026
+
+DANIEL LANZA ESCOLÁSTICO
+ELVIRA CANDIDA CERDEIRA SILVA
+ILAN NOGUEIRA DE OLIVEIRA SANTANA
+MARCIA LIBORIO FRAGA LIMA
+RAMON FRANCISCO DAS MERCES
+SANTOS
+SANDRA URÂNIA SILVA ANDRADE
+GLAUCIO PACHECO DOS SANTOS FARIAS
+HELIO LIMA ESTEVAO
+GUSTAVO VARGAS GOULART
+
+BA BA
+BA BA
+
+14/08/2026 14/08/2026 14/08/2026 14/08/2026
+
+BA
+
+14/08/2026
+
+BA
+BELFORD ROXO/RJ
+CAMPINAS/SP
+GUAPIMIRIM/RJ
+
+14/08/2026 14/08/2026 14/08/2026 14/08/2026
+
+ANA PAULA SOARES SIMONELLI
+CLISTENES CALHEIROS OLIVEIRA
+PRISCILLA DE SIQUEIRA GOMES
+LOUISE DE CÁSSIA FERREIRA BERTOLI
+RICARDO HENRIQUE CORRÊA ATANÁSIO
+SIMONE CRUZ NOBRE
+
+ITABORAÍ/RJ
+MACEIÓ/AL
+MS PA
+PA PA
+
+14/08/2026 14/08/2026 14/08/2026 14/08/2026 14/08/2026 14/08/2026
+
+WAGNER YUICHI CAPELLI
+KATWELLY MARTINS CAMPOS
+DOUGLAS HENRIQUE COQUEIRO TIEGS
+EMERSON BORTIZA
+FELIPE JOSÉ PESSOA CUNHA
+ALINE MARTINS DA SILVA
+
+PA
+RIO VERDE/GO
+RO RO
+RO RS
+
+14/08/2026 14/08/2026 14/08/2026 14/08/2026 14/08/2026 14/08/2026
+
+RS RS
+RS RS
+RS
+SÃO GONÇALO DO
+AMARANTE/RN
+
+14/08/2026 14/08/2026 14/08/2026 14/08/2026 14/08/2026
+
+DIEGO DE SOUZA ARAUJO
+
+SÃO JOSÉ DO RIO PRETO/SP
+
+14/08/2026
+
+MIGUEL RICCIERI AGUILERA BRABO
+
+SÃO JOSÉ DO RIO PRETO/SP
+
+14/08/2026
+
+EDSON ANDRÉ MOURA
+LEONARDO GAFFRÉE DIAS
+PAOLO MAZZONCINI MARTINEZ
+PATRICIA LENZ KOINASKI
+RICARDO NEVES PEREIRA
+DAVID FERNANDES DE OLIVEIRA
+
+14/08/2026

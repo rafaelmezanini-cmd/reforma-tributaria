@@ -1,0 +1,934 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br">
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="apple-itunes-app" content="app-id=1049343067" />
+    <meta name="google-play-app" content="app-id=br.leg.camara.infolegmovel" />
+    <script>
+      (function () {
+        let initialized = false;
+        let loading = false;
+
+        function ensureBody(callback) {
+          if (document.body) {
+            callback();
+          } else {
+            setTimeout(() => ensureBody(callback), 50);
+          }
+        }
+
+        function loadScript() {
+          if (loading || window.VLibras) return;
+          loading = true;
+
+          ensureBody(() => {
+            const s = document.createElement("script");
+            s.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
+            s.onload = initVLibras;
+            document.body.appendChild(s);
+          });
+        }
+
+        function initVLibras() {
+          if (initialized || !window.VLibras) return;
+
+          ensureBody(() => {
+            if (!document.querySelector("[vw]")) {
+              const container = document.createElement("div");
+              container.innerHTML = `
+              <div vw class="enabled">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                  <div class="vw-plugin-top-wrapper"></div>
+                </div>
+              </div>
+            `;
+              document.body.appendChild(container);
+            }
+
+            (new window.VLibras.Widget(
+              "https://vlibras.gov.br/app",
+              "https://vlibras.gov.br/config/camara.json",
+            ),
+              $("body").append(
+                '<aside><div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div></aside>',
+              ));
+            initialized = true;
+
+            injectCSS();
+            if (!window.location.pathname.includes("/comissoes")) {
+              bindButton();
+            }
+          });
+        }
+
+        function injectCSS() {
+          if (document.getElementById("vlibras-style")) return;
+          const style = document.createElement("style");
+          style.id = "vlibras-style";
+          style.innerHTML = `
+          [vw-access-button] { display: none !important; }
+          div[vw] { z-index: 999999 !important; }
+        `;
+          document.head.appendChild(style);
+        }
+
+        function bindButton() {
+          const btn = document.getElementById("meu-botao-vlibras");
+          if (!btn) {
+            setTimeout(bindButton, 300);
+            return;
+          }
+
+          btn.onclick = function (e) {
+            e.preventDefault();
+            const original = document.querySelector("[vw-access-button]");
+            if (original) original.click();
+          };
+        }
+
+        // OBSERVA MUTA&#199;&#213;ES DO DOM (ESSENCIAL NO PLONE)
+        const observer = new MutationObserver(() => {
+          if (!document.querySelector("[vw]") && !initialized) {
+            loadScript();
+          }
+        });
+
+        observer.observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+
+        window.addEventListener("load", loadScript);
+      })();
+    </script>
+
+    <title>Portal da Câmara dos Deputados</title>
+  <style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/member-cachekey-46bb2e0fc9968a457e63f356c0ff3900.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/portlets-cachekey-8a45f49b338591ae0c9c8a91f261dc78.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/deprecated-cachekey-32595b622b36f2eee9478f07796d4f67.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/resourceplone.app.discussion.stylesheetsdiscussion-cachekey-5b23f388acd88bdb65020b51a5a278fb.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/elements-cachekey-57e40a70bd8192a6f63782abff5c2748.css);</style><style type="text/css" media="all">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/ploneCustom-cachekey-7fb44e17264e070fccf4e31d9f2ada1c.css);</style><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/themecamara.leg.viradadigitalcsslibsbootstrap-datetimepicker.min-cachekey-ab2d257c1b49d2d194633e2ecb4564a2.css" /><link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" /><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/++theme++camara.leg.viradadigital/css/all.min.css" /><link rel="apple-touch-icon" sizes="180x180" href="https://www.camara.leg.br/tema/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="https://www.camara.leg.br/tema/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="https://www.camara.leg.br/tema/favicon-16x16.png" /><link rel="manifest" href="https://www.camara.leg.br/tema/site.webmanifest" /><link rel="mask-icon" href="https://www.camara.leg.br/tema/safari-pinned-tab.svg" color="#009e49" /><link rel="search" href="http://www2.camara.leg.br/busca-geral" title="Buscar neste site" /><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/resourceplone.app.jquery-cachekey-3fa72abea58e1799bd3b0bc237335d45.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/styleswitcher-cachekey-9178d2d1bc80488214ac8d40a46c7bdf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/impressaoIframes-cachekey-7de901cf3c737563606c12fa53b7a321.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/GoogleAnalyticsTracker.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/kss-bbb-cachekey-df10a37e7aa4176c3b122c2e3b0ee128.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/inline_validation-cachekey-35d4d75a94cdb17b403a636871dd92cb.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsbootstrap.min-cachekey-c15df71e2ec454087fe4c4eab0ce9d3e.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment.min-cachekey-860514b918ea422f7e82fa48125015c4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment-pt-br-cachekey-0aafba4fb000126f1ed0f6701186de00.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsbootstrap-datetimepicker.min-cachekey-fac2884b384d9c99236b26d0746facc4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsjquery.maskedinput.min-cachekey-e2f8b2523378532cc132594675b6dc6f.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsacoes-tema-cachekey-a0084cf69f1785571a18f6a58a4986ac.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljscorrecoes-bootstrap-tema-cachekey-bd4c19550531506aa59d8b0aa7e8d6c5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitalvendorjquery.mmenu.all-cachekey-f0e297313e30d6b2b2c2588ef23b5ef2.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsvd_correcoes-cachekey-52a3614631388ad9e07bf35264bc73d5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsmmenu-correcoes-cachekey-8e45cc1e451978774afbfe2f5f1e95cf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsselecao-idioma-cachekey-998dbb210e1353a5d7f94011740ee16c.js"></script><meta name="msapplication-TileColor" content="#00a300" /><meta name="msapplication-TileImage" content="https://www.camara.leg.br/tema/mstile-144x144.png" /><meta name="theme-color" content="#009e49" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><link rel="canonical" href="" /><script type="text/javascript">
+          $("link[rel='canonical']").attr("href", window.location.href);
+        </script>
+
+
+
+
+
+
+
+<title>LEI COMPLEMENTAR Nº 225, DE 8 DE JANEIRO DE 2026 - Publicação Original - Portal Câmara dos Deputados</title>
+
+<meta name="description" content="Publicação de Lei Complementar: Institui o Código de Defesa do Contribuinte." />
+
+<!-- CSS do portal-tema: necessário para o botão de compartilhamento -->
+<link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" />
+
+<!-- Coloque aqui sua referência ao CSS local -->
+<link rel="stylesheet" type="text/css" href="../../../_css/legislacao-v1.css" />
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T3NRZN7V');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Coloque aqui seu javascript -->
+<!-- script type="text/javascript" src="caminho-e-nome-do-arquivo.js"></script -->
+
+</head>
+<body>
+    <header class="l-cabecalho-portal" role="banner" id="portal-header">
+        <ul aria-label="Acesso direto" class="acesso-direto">
+          <!-- Links para saltar diretamente para &#225;reas importantes da p&#225;gina accesskey 2 = conte&#250;do e 3 = navega&#231;&#227;o -->
+          <li>
+            <a class="acesso-direto__link" href="#main-content" accesskey="2">Ir ao conteúdo</a>
+          </li>
+          <li>
+            <a class="acesso-direto__link" href="#main-nav" accesskey="3">Ir à navegação principal</a>
+          </li>
+        </ul>
+
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            Voc&#234; est&#225; usando um navegador <strong>defasado</strong>. Por favor,
+            <a href="https://browsehappy.com/">atualize seu navegador</a> para
+            melhorar sua experi&#234;ncia e sua seguran&#231;a.
+          </p>
+        <![endif]-->
+
+        <div class="nav-top">
+          <div class="container nav-top--container">
+            <a href="https://www2.camara.leg.br" class="logo-camara" accesskey="1"><span class="sr-only">Página inicial</span></a>
+
+            <div class="nav-top__palacio"></div>
+
+            <div class="nav-top__menu-superior">
+              <ul aria-label="Ferramentas de apoio" class="links-apoio">
+                <li class="links-apoio__item links-apoio__item--vlibras">
+                  <a id="meu-botao-vlibras" href="javascript:void(0);">
+                    <span>
+                      <img src="https://www.camara.leg.br/tema/assets/images/ico-vlibras-branco.png" alt="Ativar VLibras" width="28px" height="30px" />
+                    </span>
+                  </a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--acessibilidade">
+                  <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--faleconosco">
+                  <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+                </li>
+              </ul>
+
+              <ul class="orgaos-parceiros" aria-label="Órgãos parceiros">
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--congresso">
+                  <a href="http://www.congressonacional.leg.br"><span>Congresso</span></a>
+                </li>
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--senado">
+                  <a href="http://www.senado.leg.br"><span>Senado</span></a>
+                </li>
+              </ul>
+
+              <div class="lista-idiomas">
+                <button class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                  <span class="botao-idioma-topo__sigla">PT</span>
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-right l-lista-idiomas" aria-label="Idioma">
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">English</span>
+                      <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                  </li>
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">Español</span>
+                      <span class="idioma-topo__sigla">ES</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="home-camara-menu">
+    <nav class="menu-global navbar navbar-expand-lg" role="navigation" aria-label="Navegação principal" id="menuglobal">
+      <div class="container menu-global--container">
+      
+
+        <a href="https://www.camara.leg.br" class="logo-camara" accesskey="1">
+          <span class="sr-only">Página inicial</span>
+        </a>
+
+      
+        
+        <!-- icone menu -->
+        <button class="menu-global--btnmenu navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarportal" aria-controls="navbarportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="menu-global--icon"></span>
+        </button>
+
+        <!-- icone busca -->
+        <button class="menu-global--btnsearch" type="button" data-toggle="collapse" data-target="#buscaportal" aria-controls="buscaportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="fa fa-search"></span>
+        </button>
+
+        <div class="navbar-collapse hidden-sm hidden-md hidden-xs" id="navbarportal">
+          <ul title="Navegação Principal" id="main-nav" class="navbar-nav">
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-temas nav-link dropdown-toggle" id="temas">Assuntos</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="temas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/agropecuaria">Agropecuária</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/cidades-e-transportes">Cidades e transportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/ciencia-tecnologia-e-comunicacoes">Ciência, tecnologia e comunicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/consumidor">Consumidor</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/direitos-humanos">Direitos humanos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/economia">Economia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/educacao-cultura-e-esportes">Educação, cultura e esportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/meio-ambiente-e-energia">Meio ambiente e energia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/politica-e-administracao-publica">Política e administração pública</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/relacoes-exteriores">Relações exteriores</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/saude">Saúde</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/seguranca">Segurança</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/trabalho-previdencia-e-assistencia">Trabalho, previdência e assistência</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-institucional nav-link dropdown-toggle" id="institucional">Institucional</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="institucional">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/agenda">Agenda</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/servicos-ao-cidadao">Serviços</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/estruturaadm/mesa/presidencia">Presidência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/biblioteca-e-publicacoes/">Biblioteca e publicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/escola-da-camara/">Escola da Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/papel-e-estrutura/">Papel e estrutura</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/historia-e-arquivo/">História e arquivo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/visiteacamara">Visite</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-deputados nav-link dropdown-toggle" id="deputados">Deputados</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="deputados">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/quem-sao">Quem são</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/liderancas-e-bancadas-partidarias">Lideranças e bancadas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/deputados/frentes-e-grupos-parlamentares">Frentes e grupos parlamentares</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-atvlegislativa nav-link dropdown-toggle" id="atvlegislativa">Atividade Legislativa</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="atvlegislativa">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada">Propostas legislativas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/plenario">Plenário</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comissoes">Comissões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/sessoesereunioes">Sessões e reuniões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas">Estudos legislativos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/orcamento-da-uniao">Orçamento da União</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/legislacao">Legislação</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/entenda-o-processo-legislativo/">Entenda o processo legislativo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/participe">Participe</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-comunicacao nav-link dropdown-toggle" id="comunicacao">Comunicação</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="comunicacao">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/noticias">Agência Câmara de Notícias</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/radio">Rádio Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/tv">TV Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/banco-imagens">Banco de Imagens</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assessoria-de-imprensa">Assessoria de Imprensa</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comprove">Comprove uma notícia</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-transprestcontas nav-link dropdown-toggle" id="transprestcontas">Transparência e prestação de contas</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="transprestcontas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/transparencia/">Transparência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/prestacao-de-contas">Prestação de contas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://dadosabertos.camara.leg.br/">Dados abertos</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+          </ul>
+          <div class="outras-opcoes-menu-usuario hidden-md hidden-lg">
+            <ul aria-label="Ferramentas de apoio" class="links-apoio links-apoio--menu-mobile">
+              <li class="links-apoio__item links-apoio__item--acessibilidade">
+                <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+              </li>
+              <li class="links-apoio__item links-apoio__item--faleconosco">
+                <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+              </li>
+            </ul>
+          </div>
+          <div class="lista-idiomas hidden-md hidden-lg">
+            <button id="botao-idioma-topo" class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                <span class="botao-idioma-topo__sigla">PT</span>
+            </button>
+        
+            <ul class="dropdown-menu-right l-lista-idiomas " aria-label="Idioma">
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">English</span>
+                        <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                </li>
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">Español</span>
+                        <span class="idioma-topo__sigla">ES</span>            
+                    </a>
+                </li>
+            </ul>
+        </div>
+        </div>
+
+
+        <div class="collapse box-search" id="buscaportal">
+          <form role="search" accesskey="4" class="box-search__busca form-inline" action="https://www.camara.leg.br/busca-geral">
+            <label for="termo" class="sr-only box-search__label">Pesquise no Portal da Câmara</label>
+            <input class="form-control box-search__campo" type="search" name="termo" id="termo" placeholder="Buscar" aria-label="Search" />
+          </form>
+        </div>
+      </div>
+    </nav>
+  </div>
+      </header>
+
+    <div class="breadcrumbs-marcacao">
+        <div class="container">
+            <nav aria-label="Onde estou">
+                <ol class="breadcrumb portal-breadcrumbs">
+                    <li class="breadcrumb-item"><a href="//www.camara.leg.br">Início</a></li>
+                    
+	<li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa'>Atividade Legislativa</a></li>
+    <li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa/legislacao'>Legislação</a></li>
+
+                    <li class="breadcrumb-item active" aria-current="page">Esta página</li>
+                </ol>
+            </nav>
+        </div>
+        
+        <div class="container-fluid p-0">
+            <div id="menu-secoes-internas" class="menu-secoes-internass">
+                <div id="portal-mainsection">
+                    <div class="l-identificacao-landing">
+                        <div class="container">
+                            <h1 class="titulo-landing">Legislação</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="marcacao-conteudo-portal" class="conteudo-portal container nopadding-right nopadding-left">
+        <div class="coluna-centro col-md-12">
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3NRZN7V"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="portal-column-content">
+	<div id="portal-content-wrapper">
+		<div class="documentContent">
+			<div id="content">
+	
+				<h2 class="documentFirstHeading">Legislação Informatizada - LEI COMPLEMENTAR Nº 225, DE 8 DE JANEIRO DE 2026 - Publicação Original</h2>
+
+			<div class="g-contexto-compartilhamento g-contexto-compartilhamento--extendido g-impressao">
+				<!-- Elemento propositalmente vazio, preenchido pelo JS de compartilhamento do portal -->
+			</div>
+				<div class="vejaTambem">
+			    	<p>Veja também:</p>
+			    	<ul>
+                                            <li>  	
+                                                <a href="leicomplementar-225-8-janeiro-2026-798639-veto-177737-pl.html">Veto</a>
+                                            </li>
+                                        <li>
+                                            <a href="http://www.camara.gov.br/sileg/Prop_Detalhe.asp?id=2559194">Proposição Originária</a>
+                                        </li>
+                                    <li>
+                                        <a href="leicomplementar-225-8-janeiro-2026-798639-norma-pl.html">Dados da Norma</a>
+                                    </li>
+                                </ul>
+			    </div>	
+                                
+
+					<h1>LEI COMPLEMENTAR Nº 225, DE 8 DE JANEIRO DE 2026</h1>
+				
+				<div class="textoNorma">
+				
+						<p class="ementa">
+							Institui o Código de Defesa do Contribuinte.
+						</p>
+				
+						<div class="texto">
+							<STRONG>&nbsp;&nbsp;&nbsp;&nbsp; O PRESIDENTE DA REPÚBLICA</STRONG><BR>&nbsp;&nbsp;&nbsp;&nbsp; Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar: <BR><BR>
+<CENTER>CAPÍTULO I<BR>DISPOSIÇÕES PRELIMINARES </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 1º&nbsp;Esta Lei Complementar estabelece normas gerais relativas aos direitos, às garantias, aos deveres e aos procedimentos aplicáveis à relação jurídica do sujeito passivo, contribuinte ou responsável, com a administração tributária. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os direitos, as garantias, os deveres e os procedimentos previstos nesta Lei Complementar são de observância obrigatória em todo o território nacional, sem prejuízo de outros estabelecidos pela legislação tributária. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 2º&nbsp;Esta Lei Complementar aplica-se aos órgãos e às entidades da administração pública direta e indireta do Poder Executivo da União, dos Estados, do Distrito Federal e dos Municípios dotados de competência legal para cobrar e fiscalizar tributos, analisar processos administrativos tributários, interpretar a legislação tributária, elaborar normas tributárias infralegais e representar judicial e extrajudicialmente o ente em matéria tributária. <BR><BR>
+<CENTER>CAPÍTULO II <BR>DAS NORMAS FUNDAMENTAIS DA RELAÇÃO TRIBUTÁRIA </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 3º&nbsp;A administração tributária deve: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - respeitar a segurança jurídica e a boa-fé ao aplicar a legislação tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - reduzir a litigiosidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - observar as formalidades essenciais à garantia dos direitos dos contribuintes; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - facilitar e auxiliar o cumprimento das obrigações tributárias do sujeito passivo; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - adequar meios e fins que imponham menor onerosidade aos contribuintes; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - reprimir a evasão, a fraude e a inadimplência fiscais; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - presumir a boa-fé do contribuinte nos âmbitos judicial e extrajudicial, sem prejuízo da realização das diligências e auditorias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - indicar os pressupostos de fato e de direito que justifiquem seus atos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - garantir a ampla defesa e o contraditório; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - abster-se de cobrar despesas processuais, ressalvadas as previstas em lei; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XI - atuar segundo padrões éticos de probidade, decoro e boa-fé, limitando-se a buscar as informações que sejam necessárias à sua atividade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XII - impulsionar, de ofício, o processo administrativo tributário; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIII - considerar o grau de cooperação do contribuinte e os fatores que influenciem a capacidade de cumprir regularmente suas obrigações na elaboração e na aplicação da legislação tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIV - adotar medidas de transparência e participação dos contribuintes na elaboração e no contínuo aprimoramento da legislação tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XV - promover ações e campanhas de orientação dos contribuintes; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVI - adaptar as obrigações tributárias aos setores da atividade econômica, de modo a considerar as respectivas características e particularidades; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVII - informar ao contribuinte, de modo claro, preferencialmente de forma automática, a condição de inadimplência, de atraso de pagamento, de divergência ou de inconsistência, acompanhada da orientação necessária para a regularização, conforme programas de conformidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVIII - identificar os contribuintes bons pagadores e cooperativos com a aplicação da legislação tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIX - disponibilizar canal de comunicação para registro e acompanhamento de manifestações dos contribuintes, especialmente sobre a adequação e a conformidade da sua atuação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XX - possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias antes da lavratura do auto de infração, nos termos dos programas de conformidade previstos nesta Lei Complementar ou em outras hipóteses previstas em leis específicas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Para o disposto no inciso II do <I>caput</I> deste artigo, a administração tributária utilizará, preferencialmente, formas alternativas de resolução de conflitos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Para o disposto no inciso IV do <I>caput</I> deste artigo, a administração tributária utilizará formas simples e suficientes para propiciar adequado grau de certeza e segurança. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Na aplicação do disposto no inciso VI do <I>caput</I> deste artigo, a administração tributária deve adotar, preferencialmente, a utilização progressiva dos instrumentos à sua disposição para induzir à conformidade tributária. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º O disposto no inciso VIII do <I>caput</I> deste artigo deve ser observado, especialmente, nos atos que imponham deveres, ônus, sanções ou restrições ou que neguem direitos ao contribuinte. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º Na aplicação do disposto no inciso XVI do <I>caput</I> deste artigo, a administração tributária deve realizar revisões periódicas e observar o disposto no inciso XIV do <I>caput</I> deste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º Na aplicação do disposto no inciso XVII do <I>caput</I> deste artigo, quando possível, a administração tributária deve disponibilizar, nas declarações fiscais, ferramentas que facilitem o preenchimento das informações que estão sob sua disponibilidade e o compartilhamento das informações que colaborem com a conformidade do sujeito passivo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 7º O disposto no inciso XVIII do <I>caput</I> deste artigo será realizado de modo claro, imediato e, preferencialmente, automático. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 8º A autoridade administrativa que, no exercício de suas funções relacionadas à supervisão ou à aplicação de obrigações previstas nesta Lei Complementar, agir com dolo, má-fé, abuso ou excesso ficará sujeita à responsabilidade civil, penal e administrativa cabível, na forma da lei. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 4º&nbsp;São direitos do contribuinte ou responsável, nos termos da lei: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - receber comunicações e explicações claras, simples e facilmente compreensíveis sobre a legislação tributária e os procedimentos necessários ao atendimento de suas obrigações; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - ser tratado com respeito e urbanidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - receber notificação sobre a tramitação de processo administrativo em que tenha condição de interessado; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - ter vista dos autos e obter cópias de documentos neles contidos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - acessar suas informações mantidas pela administração tributária e efetuar retificação, complementação, esclarecimento ou atualização de dados incorretos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - ser intimado e impugnar atos e decisões que lhe imponham deveres, ônus, sanções ou restrições ao exercício de direitos e atividades; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - recorrer, pelo menos 1 (uma) vez, da decisão contrária ao seu pedido; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - provar suas alegações; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - eximir-se de fornecer documentos e informações aos quais a administração tributária possua acesso ou que já lhe tenham sido entregues; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - fazer-se assistir por advogado nos processos administrativos, notadamente nos procedimentos de fiscalização; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XI - ter seus processos decididos em prazo razoável; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XII - identificar os representantes da administração tributária e suas funções e atribuições nos órgãos públicos fazendários e durante procedimentos de fiscalização; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIII - ter resguardado o sigilo das informações prestadas à administração tributária, salvo na hipótese de ausência de sigilo, autorização legal ou determinação judicial; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIV - obter reparação de danos em caso de haver trânsito em julgado de sentença condenatória por crime de excesso de exação, previsto no § 1º do art. 316 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XV - receber cobrança de tributos e multas no montante legalmente devido; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVI - receber tratamento diferenciado e facilitado, em caso de hipossuficiência; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVII - ter a garantia, prestada por meio de fiança bancária ou seguro garantia, liquidada apenas após o trânsito em julgado de decisão de mérito em seu desfavor. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Os direitos dispostos neste artigo podem ser exercidos por procurador que represente o contribuinte nas esferas administrativa ou judicial, mediante apresentação de documento constitutivo da representação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º É vedada a exigência de prévio pagamento de custas, oferecimento de garantia ou apresentação de prova de quitação de obrigações tributárias, principais ou acessórias, para o exercício dos direitos previstos neste artigo, salvo se prevista em lei. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Ressalvam-se ao disposto no inciso IV do <I>caput</I> deste artigo as informações fiscais referentes a outro contribuinte ou cujo sigilo, decretado por decisão judicial ou por força de lei, seja indispensável para a fiscalização ou a cobrança do tributo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º O contribuinte será informado sobre os meios necessários para a operacionalização do direito disposto no inciso VII do <I>caput</I> deste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º O direito ao acompanhamento por advogado de que trata o inciso X do <I>caput</I> deste artigo não pode ser utilizado como impedimento à regular realização de procedimento de fiscalização. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 5º&nbsp;São deveres do contribuinte: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - agir com o cuidado e a diligência necessários ao cumprimento de suas obrigações; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - atuar com boa-fé, honestidade e cooperação na relação com a administração tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - prestar informações e apresentar documentos quando solicitado pela administração tributária, submetendo-se às implicações legais em caso de recusa; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - declarar as operações consideradas relevantes pela legislação tributária, nos termos da lei; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - guardar os documentos fiscais pelo prazo determinado pela lei; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - adimplir integral e tempestivamente suas obrigações tributárias principais e acessórias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - cumprir as decisões administrativas ou judiciais que vinculem a sua conduta; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - colaborar com o aprimoramento da legislação tributária, mediante o encaminhamento proativo de sugestões e a participação nas ocasiões oportunizadas pela administração tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - exigir a apresentação dos documentos fiscais relativos às operações de que participar, quando a lei atribuir a terceiros a obrigação de emiti-los; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - empenhar-se em aderir aos instrumentos de facilitação de pagamento e às formas alternativas de resolução de conflitos disponibilizadas pela administração tributária. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Para fins do disposto no inciso II do <I>caput</I> deste artigo, o contribuinte poderá reportar à administração tributária as condutas irregulares de outros contribuintes das quais tiver ciência durante o desenvolvimento de suas atividades. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 6º&nbsp;A administração tributária deve priorizar, conforme estabelecido em lei, a resolução cooperativa e, quando possível, coletiva das controvérsias, devendo considerar, entre outros aspectos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - os eventos informados pelo contribuinte que possam ter afetado sua capacidade de cumprimento das obrigações tributárias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - a capacidade econômica do contribuinte; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - o histórico de conformidade do contribuinte; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - o grau de recuperabilidade e a magnitude do crédito tributário; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - a maximização da previsibilidade tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - a redução do risco de litígios e inconformidades futuras; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - a melhoria do ambiente de negócios. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O disposto no <I>caput</I> deste artigo poderá ser realizado de forma preventiva ou a qualquer momento durante a tramitação do processo administrativo ou judicial. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Os atos praticados para a prevenção ou a resolução cooperativa de controvérsias junto ao contribuinte, bem como seus fundamentos, resultados e extensão, devem ser publicizados e observar os limites e as condições isonômicas previstas em lei. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 7º&nbsp;É obrigatória a disponibilização em ambiente digital e centralizado das informações relevantes para o atendimento das obrigações tributárias pelos contribuintes, de forma organizada, atualizada, transparente, acessível e amigável. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º A administração tributária deve, por ato infralegal, consolidar e sistematizar, periodicamente, sua legislação tributária, podendo fazê-lo de forma temática e com a utilização de notas explicativas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º A consolidação de que trata o § 1º deste artigo deve preservar o conteúdo normativo original dos dispositivos consolidados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A lei poderá prever a redução de multas aplicadas pela administração tributária que descumprir o disposto neste artigo. <BR><BR>
+<CENTER>CAPÍTULO III <BR>DOS CONTRIBUINTES BONS PAGADORES E COOPERATIVOS NA APLICAÇÃO DA<BR>LEGISLAÇÃO TRIBUTÁRIA E DO DEVEDOR CONTUMAZ </CENTER><BR><BR>
+<CENTER><B>Seção I </CENTER></B>
+<CENTER><B>Dos Contribuintes Bons Pagadores e Cooperativos na Aplicação da Legislação Tributária </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 8º&nbsp;A identificação dos contribuintes que sejam considerados bons pagadores e cooperativos na aplicação da legislação tributária, conforme lei ou regulamento próprio, poderá permitir: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o acesso a canais de atendimento simplificados para orientação e regularização; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - (VETADO). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 9º&nbsp;É assegurado, exclusivamente ao contribuinte, mediante solicitação, acesso a cadastros que veiculem dados relacionados às informações de que trata este Capítulo.&nbsp;<BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 10.&nbsp;Os órgãos responsáveis pela criação de cadastros poderão estabelecer convênio para compartilhamento de informações que contribuam para a sua formação. <BR><BR>
+<CENTER><B>Seção II </CENTER></B>
+<CENTER><B>Do Devedor Contumaz </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 11.&nbsp;Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O sujeito passivo será previamente notificado, no processo administrativo de que trata o art. 12 desta Lei Complementar, sobre a possibilidade de ser considerado devedor contumaz. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Para os fins do disposto no <I>caput</I> deste artigo, considera-se inadimplência: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - substancial: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD); </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea "<EM>a</EM>" deste inciso; </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A situação irregular do crédito tributário para configuração da inadimplência substancial e reiterada de que tratam os incisos I e II do § 2º deste artigo caracteriza-se pela: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - ausência de patrimônio conhecido em montante igual ou superior ao valor principal do débito; ou <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - não ocorrência de moratória, depósito do seu montante integral ou garantia idônea, parcelamento ou medida judicial que suspenda a exigibilidade do crédito tributário. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º Na ausência da lei própria referida na alínea "<EM>b</EM>" do inciso I do § 2º deste artigo, findo o prazo previsto no art. 57 desta Lei Complementar, os valores e critérios de que trata a alínea "<EM>a</EM>" do inciso I do § 2º deste artigo serão aplicáveis aos Estados, ao Distrito Federal e aos Municípios. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º Podem ser alegados pelo sujeito passivo para demonstrar a ocorrência de motivos objetivos que afastem a configuração de contumácia de que trata o inciso III do § 2º deste artigo a ocorrência de: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - circunstâncias externas que envolvam estado de calamidade reconhecido pelo poder público; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - apuração de resultado negativo no exercício financeiro corrente e no anterior, salvo indícios de fraude ou má-fé; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - no caso de execução fiscal, ausência da prática de fraude à execução, como a não ocorrência de distribuição de lucros e dividendos, de pagamento de juros sobre capital próprio, de redução do capital social ou de concessão de empréstimos ou mútuos pelo devedor. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º Para a demonstração dos motivos que afastam a configuração da contumácia, nos termos do inciso III do § 2º deste artigo, são necessárias a consistência e a veracidade das informações cadastrais e da escrituração das obrigações acessórias. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 7º Também será considerado devedor contumaz o sujeito passivo que for parte relacionada de pessoa jurídica baixada ou declarada inapta nos últimos 5 (cinco) anos com créditos tributários em situação irregular cujo montante totalize valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais), inscritos ou não em dívida ativa da União, ou que mantém a qualificação de devedora contumaz.&nbsp;<BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 8º Para os fins do disposto no § 7º deste artigo, aplica-se o conceito de partes relacionadas de que trata o art. 4º da Lei nº 14.596, de 14 de junho de 2023. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 9º Do total de créditos tributários a que se refere a alínea "<EM>a</EM>" do inciso I do § 2º deste artigo serão deduzidos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - os valores que dispensem a apresentação de garantia na forma do art. 4º da Lei nº 14.689, de 20 de setembro de 2023; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - os créditos tributários objeto de impugnação ou recurso embasado em controvérsia jurídica relevante e disseminada, conforme o art. 16 da Lei nº 13.988, de 14 de abril de 2020, ou na hipótese de afetação de julgamento de recursos repetitivos a que se refere o art. 1.036 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - os saldos dos créditos tributários em moratória, parcelados ou objeto de acordo de transação tributária que estejam adimplentes; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - os créditos tributários suspensos por medida judicial; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - os créditos tributários inscritos em dívida ativa com exigibilidade suspensa; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - as demais parcelas previstas na lei específica de que trata o art. 57 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 12.&nbsp;O processo administrativo para identificação do devedor contumaz será iniciado com a prévia notificação do sujeito passivo, de que trata o § 1º do art. 11 desta Lei Complementar, e observará, no mínimo, as seguintes garantias: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - indicação dos créditos tributários que dão causa ao enquadramento como devedor contumaz; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - fundamentação das decisões, com indicação precisa dos elementos de fato e de prova que justificam a medida; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - concessão de prazo de 30 (trinta) dias, contado a partir da data da notificação, para: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>regularizar a situação dos créditos tributários, por meio do pagamento do montante integral, do parcelamento ou da demonstração de patrimônio conhecido em valor igual ou superior aos créditos tributários que motivaram a sua notificação; ou </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>apresentar defesa com efeito suspensivo, assegurado o direito ao contraditório e à ampla defesa em face da notificação prévia de caracterização como devedor contumaz. </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Caso o sujeito passivo não regularize a sua situação nem apresente defesa no prazo previsto no inciso III do <I>caput</I> deste artigo, será declarado revel e caracterizado como devedor contumaz, aplicando-se-lhe, no que couber, as penalidades previstas no art. 13 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O enquadramento como devedor contumaz e as consequentes medidas aplicadas poderão ser reavaliadas por meio de pedido fundamentado de interessado que demonstre a cessação dos motivos que o tenha justificado, inclusive com base em caso fortuito ou de força maior. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º As confederações sindicais patronais de âmbito nacional poderão impugnar a qualificação de devedor contumaz de seus membros e representados até a prolação de decisão na primeira instância administrativa. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º A apresentação de defesa de que trata o § 3º deste artigo não torna as entidades referidas partes no processo administrativo para identificação do devedor contumaz nem lhes garante o direito à interposição de recurso. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º O efeito suspensivo de que trata a alínea "<EM>b</EM>" do inciso III do <I>caput</I> deste artigo não será assegurado no caso de o sujeito passivo incidir em qualquer das seguintes hipóteses: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - tiver sido constituído como pessoa jurídica utilizada para a prática de fraude, conluio ou sonegação fiscal, inclusive em proveito de terceiras empresas; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - tiver participado, segundo evidências, de organização constituída com o propósito de não recolher tributos ou de burlar os mecanismos de cobrança de créditos fiscais, inclusive por meio de emissão de documentos fiscais que relatem operações fictícias ou cessão de créditos inexistentes ou de terceiros; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - utilizar como insumo, produzir, comercializar ou armazenar mercadoria roubada, furtada, falsificada, adulterada ou objeto de contrabando ou descaminho; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - for fraudulentamente constituída, gerida, dirigida ou administrada por interpostas pessoas que não sejam os verdadeiros sócios ou acionistas; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - inexistir, de fato, no local em que declara ter o seu domicílio fiscal; ou <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - no caso de pessoa física, seja na condição de contribuinte ou corresponsável, deliberadamente ocultar bens, receitas ou direitos, inclusive por parte de pessoa jurídica da qual seja sócia, acionista ou administradora de forma ostensiva ou oculta. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º O sujeito passivo declarado devedor contumaz que incidir nas hipóteses do&nbsp;§ 5º deste artigo poderá ter sua inscrição baixada no cadastro de contribuintes da respectiva administração tributária, nos termos do art. 81-A da Lei nº 9.430, de 27 de dezembro de 1996. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 7º A sanção de que trata o § 6º deste artigo: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - deverá ser precedida de notificação do sujeito passivo, que terá o prazo de 30 (trinta) dias para manifestação ou regularização das pendências; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - não dispensa o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, nem dispensa a aplicação de outras medidas que visem a acelerar a tramitação de processos administrativos tributários, garantir o recebimento dos créditos tributários ou assegurar a reparação de danos econômicos, sociais ou concorrenciais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 8º O processo administrativo de que trata este artigo poderá abranger vários devedores relacionados entre si, assegurada a análise individualizada do preenchimento dos requisitos previstos nesta Seção. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 9º As disposições da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal), aplicam-se subsidiariamente ao processo de que trata este artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 13.&nbsp;Serão aplicadas ao devedor contumaz, isolada ou cumulativamente, as seguintes medidas: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - impedimento de: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>fruição de quaisquer benefícios fiscais, inclusive a concessão de remissão ou de anistia, e utilização de créditos de prejuízo fiscal ou de base de cálculo negativa da Contribuição Social sobre o Lucro Líquido (CSLL) para a quitação de tributos; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>participação em licitações promovidas pela administração pública; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>formalização de vínculos, a qualquer título, com a administração pública, como autorização, licença, habilitação, concessão de exploração ou outorga de direitos; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>d)</I></TD>
+<TD>propositura de recuperação judicial ou de prosseguimento desta, motivando a convolação da recuperação judicial em falência a pedido da Fazenda Pública correspondente; </TD></TR></TBODY></TABLE>
+<P><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - declaração de inaptidão da inscrição no cadastro de contribuintes da respectiva administração tributária enquanto perdurarem as condições que deram causa à decisão que o caracterizou como devedor contumaz; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - no âmbito federal, sujeição ao rito do contencioso administrativo previsto no parágrafo único do art. 23 da Lei nº 13.988, de 14 de abril de 2020. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O disposto na alínea "<EM>c</EM>" do inciso I do <I>caput</I> deste artigo não se aplicará aos contratos e aos vínculos, a qualquer título, vigentes antes de o sujeito passivo ser considerado devedor contumaz quando este: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - preste serviço público essencial, nos termos do art. 10 da Lei nº 7.783, de 28 de junho de 1989; ou <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - opere infraestruturas críticas, nos termos do Decreto nº 9.573, de 22 de novembro de 2018. </P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp; § 2º Nas hipóteses do § 1º deste artigo, a penalidade de que trata a alínea "<EM>c</EM>" do inciso I do <I>caput</I> deste artigo somente será aplicável em relação aos processos licitatórios ou outros tipos de vínculos com a administração pública celebrados após o sujeito passivo ser considerado devedor contumaz. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 14.&nbsp;Na hipótese de pagamento ou de negociação das dívidas pelo devedor, o procedimento será: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - encerrado, se houver pagamento integral das dívidas; ou <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - suspenso, se houver negociação integral das dívidas e regular adimplemento das parcelas devidas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Na hipótese de negociação das dívidas pelo devedor, a administração pública poderá rever a exclusão da qualificação do sujeito passivo como devedor contumaz se houver demonstração de comportamento protelatório deliberado, nos termos da legislação específica, podendo considerar, entre outros fatores: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o histórico de reparcelamentos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - o adimplemento substancial dos parcelamentos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Considera-se adimplemento substancial dos parcelamentos o pagamento superior a 75% (setenta e cinco por cento) dos créditos tributários parcelados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 15.&nbsp;O sujeito passivo deixará de ser caracterizado como devedor contumaz se: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - não houver novos créditos tributários que sustentem a condição de devedor contumaz; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - os créditos tributários tiverem sido extintos ou houver demonstração de patrimônio conhecido em valor igual ou superior aos débitos que motivaram a sua inclusão. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 16.&nbsp;Compete à Secretaria Especial da Receita Federal do Brasil (RFB) a inclusão do devedor contumaz nos cadastros por ela administrados, bem como a retirada dessa informação quando houver a descaracterização dessa condição ou, ainda, quando houver efeito suspensivo em processo administrativo ou judicial, sem prejuízo do registro ou da baixa dessa caracterização no Cadastro Informativo de créditos não quitados do setor público federal (Cadin), de que trata a Lei nº 10.522, de 19 de julho de 2002. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º As administrações tributárias e as representações judiciais da Fazenda Pública dos entes federativos informarão à RFB a inclusão e a exclusão do contribuinte da condição de devedor contumaz, para fins de registro da informação nos cadastros administrados pela RFB, garantidas a integração, a sincronização e o compartilhamento obrigatório, gratuito e tempestivo dos dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Serão objeto de divulgação nos sites da RFB e das administrações tributárias estaduais, distrital e municipais, os dados de identificação do sujeito passivo considerado devedor contumaz, após a conclusão dos procedimentos previstos nesta Seção, e a referência a eventual decisão judicial nos casos de suspensão da qualificação de devedor contumaz. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Os Estados, o Distrito Federal e os Municípios, sem prejuízo do disposto no <I>caput</I> e nos §§ 1º e 2º deste artigo, poderão estruturar cadastro de devedores contumazes distinto do utilizado pela RFB, bem como promover a sua divulgação nos sites das administrações tributárias estaduais, distrital e municipais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 17.&nbsp;O Poder Executivo de cada ente federativo disciplinará o disposto nesta Seção.<STRONG> </STRONG><BR><BR></P>
+<CENTER>CAPÍTULO IV <BR>DOS PROGRAMAS DE CONFORMIDADE TRIBUTÁRIA E ADUANEIRA </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 18.&nbsp;São instituídos os seguintes programas de conformidade tributária e aduaneira no âmbito da RFB: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - Programa de Conformidade Cooperativa Fiscal (Confia); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - Programa de Estímulo à Conformidade Tributária (Sintonia); e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - Programa Brasileiro de Operador Econômico Autorizado (Programa OEA). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Para os fins do disposto nesta Lei Complementar, entendem-se por conformidade tributária e aduaneira o cumprimento das obrigações tributárias e aduaneiras, principais e acessórias, e o fortalecimento da segurança da cadeia de suprimentos internacional. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Sem prejuízo do disposto na legislação específica de cada ente federativo, as administrações tributárias dos Estados, do Distrito Federal e dos Municípios poderão regulamentar, no que couber, os programas de conformidade de que trata este Capítulo, com vistas à sua implementação no âmbito de suas respectivas jurisdições. <BR><BR>
+<CENTER><B>Seção I </CENTER></B>
+<CENTER><B>Do Programa de Conformidade Cooperativa Fiscal (Confia) </CENTER></B><BR><BR>
+<CENTER><B>Subseção I </CENTER></B>
+<CENTER><B>Do Programa </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 19.&nbsp;O Confia é um programa de conformidade tributária de adesão voluntária, que visa incentivar o cumprimento das obrigações tributárias e aduaneiras por meio da construção de relacionamento cooperativo entre a RFB e os contribuintes participantes. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Poderão aderir ao Confia as pessoas jurídicas que: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - possuam estrutura de governança corporativa tributária, definida como o sistema adotado pelas organizações para planejar, dirigir, monitorar e incentivar o cumprimento das obrigações tributárias e aduaneiras, principais e acessórias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - possuam sistema de gestão de conformidade tributária, caracterizado pela existência de documentação relativa: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>à política fiscal aprovada pelos gestores da empresa, com a descrição do modo adotado pela organização na identificação e no gerenciamento da obrigação tributária; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>aos procedimentos preparatórios de suas obrigações tributárias acessórias; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>aos procedimentos adotados para testar e validar a eficácia operacional da estrutura de controles internos relacionada ao cumprimento das obrigações tributárias; e </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - atendam aos critérios de que trata o art. 27 desta Lei Complementar. <BR><BR>
+<CENTER><B>Subseção II </CENTER></B>
+<CENTER><B>Dos Princípios </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 20.&nbsp;O relacionamento cooperativo a que se refere o art. 19 desta Lei Complementar terá como princípios: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - a voluntariedade de ingresso e de saída do Confia; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - a boa-fé e a construção de uma relação de confiança mútua; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - o diálogo e a cooperação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - a transparência, a previsibilidade e a segurança jurídica; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - a busca da conformidade tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - a prevenção de litígios e de imposição de penalidades; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - a proporcionalidade e a imparcialidade. <BR><BR>
+<CENTER><B>Subseção III </CENTER></B>
+<CENTER><B>Dos Deveres </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 21.&nbsp;A RFB e os contribuintes que aderirem ao Confia deverão: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - disseminar a cultura da conformidade tributária; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - adequar a sua estrutura organizacional para atender ao Programa; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - cumprir o plano de trabalho pactuado entre as partes. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º No plano de trabalho a que se refere o inciso III do <I>caput</I> deste artigo, deverão constar: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - as ações e as tarefas a serem executadas; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - os objetivos a serem atingidos no período; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - a revisão, pelo contribuinte, de seus sistemas e procedimentos internos que impactem negativamente o sistema de gestão de riscos tributários ou a eficiência operacional da RFB; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - a regularização, pelo contribuinte, de inconsistências identificadas pela RFB no cumprimento de suas obrigações tributárias, principais ou acessórias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - o estabelecimento de procedimentos formais de interlocução entre a RFB e os contribuintes aderentes, com vistas à resolução de dúvidas interpretativas ou controvérsias relativas à aplicação da legislação tributária, inclusive quanto ao adequado encaminhamento da matéria para obtenção de segurança jurídica e de eficiência na relação fisco-contribuinte. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º A RFB definirá previamente o período de vigência do plano de trabalho a que se refere o inciso III do <I>caput</I> deste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 22.&nbsp;Compete à RFB, segundo o perfil dos contribuintes que aderirem ao Confia, oferecer serviços diferenciados, em especial: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - a disponibilização de canal personalizado e qualificado de comunicação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - a renovação da Certidão Negativa de Débitos relativos a Créditos Tributários Federais e à Dívida Ativa da União (CND) ou da Certidão Positiva com Efeitos de Negativa de Débitos relativos a Créditos Tributários Federais e à Dívida Ativa da União (CPEND); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - a interlocução prévia à emissão de despacho decisório acerca de pedidos de compensação, ressarcimento, restituição e reembolso de créditos tributários. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Para efeito do disposto no inciso II do <I>caput</I> deste artigo, o procedimento de renovação colaborativa da certidão observará o seguinte: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - no prazo de 30 (trinta) dias antes do vencimento da certidão, será emitido relatório de situação fiscal com as pendências eventualmente existentes em nome da pessoa jurídica que possam impedir a sua renovação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - no prazo de 10 (dez) dias, a pessoa jurídica apresentará requerimento de renovação da certidão acompanhado dos documentos que comprovam a sua regularidade fiscal; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - a análise do pedido de renovação de certidão restringir-se-á às pendências constantes do relatório emitido no prazo de que trata o inciso I deste parágrafo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Caso a data de que trata o inciso I do § 1º deste artigo não seja dia útil, o relatório será emitido no dia útil imediatamente posterior. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º O despacho que indeferir o requerimento da certidão será motivado, com a indicação clara e precisa dos fundamentos para a recusa da emissão. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 23.&nbsp;Compete aos contribuintes que aderirem ao Confia: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - divulgar e tornar acessível aos interessados e à RFB a política fiscal de que trata a alínea "<EM>a</EM>" do inciso II do parágrafo único do art. 19; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - divulgar e tornar acessíveis aos interessados e à RFB as normas e os procedimentos de que trata a alínea "<EM>b</EM>" do inciso II do parágrafo único do art. 19; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - manter os colaboradores cujas competências e atividades impactem diretamente a conformidade tributária capacitados e atualizados para cumprir adequadamente os procedimentos de que trata a alínea "<EM>b</EM>" do inciso II do parágrafo único do art. 19; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - possuir administração comprometida com a conformidade tributária e com sua disseminação na organização; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - corrigir falhas de governança tributária identificadas e incluídas no plano de trabalho; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - refletir a estrutura de governança corporativa tributária e o sistema de gestão de conformidade tributária de que tratam os incisos I e II do parágrafo único do art. 19 em estrutura tecnológica adequada. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os interessados a que se referem os incisos I e II do <I>caput</I> deste artigo incluem os acionistas, os funcionários, os terceiros diretamente interessados, os órgãos de controle e o público em geral. <BR><BR>
+<CENTER><B>Subseção IV </CENTER></B>
+<CENTER><B>Dos Processos Próprios de Trabalho </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 24.&nbsp;A RFB poderá estabelecer processos próprios, com previsão de diálogo entre as partes, para: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - revelação, de forma voluntária pela empresa ou mediante requisição da RFB, de atos, negócios ou operações com relevância fiscal, planejados ou implementados pelo contribuinte, para os quais não haja manifestação expressa da RFB, antes do início de procedimento fiscal; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - monitoramento da conformidade tributária do contribuinte. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º As inconsistências identificadas pela RFB em relação aos contribuintes habilitados e admitidos no Confia serão dirimidas na forma estabelecida nos processos referidos neste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Os contribuintes poderão confessar, no prazo de 60 (sessenta) dias, contado da data de admissão ao Confia, e, se for o caso, pagar o tributo devido e os juros de mora relativos a crédito tributário que não tenha sido constituído, sem a incidência da multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, e da multa de ofício prevista no inciso I do <I>caput</I> do art. 44 da referida Lei. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 25.&nbsp;No âmbito dos processos referidos no art. 24 desta Lei Complementar, a RFB poderá conceder prazo para que o contribuinte reconheça débitos e apresente plano de regularização em até 120 (cento e vinte) dias, contados da data da ciência do ato que formalizar o entendimento da RFB. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O débito reconhecido na forma do <I>caput</I> será consolidado e poderá ser quitado mediante pagamento de 30% (trinta por cento) de entrada e o restante em até 60 (sessenta) prestações mensais e sucessivas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O valor de cada prestação mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) de juros de mora relativamente ao mês em que o pagamento for efetuado. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º O deferimento pela RFB do plano de regularização apresentado pelo contribuinte, na forma do <I>caput</I> deste artigo, implica aceitação plena e irretratável de todas as condições estabelecidas nesta Lei Complementar e em sua regulamentação, de modo a constituir confissão irrevogável e irretratável dos créditos abrangidos, nos termos dos arts. 389 a 395 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º Não incide a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, para a regularização realizada dentro dos prazos previstos neste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 26.&nbsp;No âmbito dos processos referidos no art. 24 desta Lei Complementar, o crédito tributário correspondente à divergência de entendimentos que subsistir entre a RFB e o contribuinte será constituído por lançamento de ofício. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O procedimento para o lançamento de ofício a que se refere o <I>caput</I> deste artigo será realizado com base no conhecimento decorrente dos processos de revelação ou de monitoramento, sendo vedada a solicitação de documentos já apresentados à RFB. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º No lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do <I>caput</I> do art. 24 desta Lei Complementar, não incidirão: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - a multa de ofício prevista no inciso I do <I>caput</I> do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - a multa por descumprimento de obrigação acessória prevista no art. 43 da Lei nº 9.430, de 27 de dezembro de 1996, relacionada à divergência sobre a obrigação principal. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Após a ciência da decisão administrativa definitiva que considerar devido o tributo, no caso de lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do <I>caput</I> do art. 24 desta Lei Complementar: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, incidirá após o prazo de 30 (trinta) dias, contado da data da ciência; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - os eventuais créditos tributários não constituídos serão lançados com aplicação da multa de ofício prevista no inciso I do <I>caput</I> do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º No lançamento de ofício decorrente dos processos de monitoramento a que se refere o inciso II do <I>caput</I> do art. 24 desta Lei Complementar: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - aplica-se, de forma individual e cumulativa, 20% (vinte por cento) de redução sobre a multa de ofício prevista no inciso I do <I>caput</I> do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, nos casos em que: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>o contribuinte não tiver sido autuado anteriormente pela RFB em relação ao mesmo tema; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>o entendimento do contribuinte sobre a legislação tributária estiver fundamentado em decisões dos tribunais superiores; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>o valor correspondente à divergência não ultrapassar 10% (dez por cento) do total daquele tributo devido no ano-calendário anterior; </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - não se aplica o disposto nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º O contribuinte, enquanto estiver admitido no Confia, não estará sujeito à qualificação de devedor contumaz, conforme definido na Seção II do Capítulo III desta Lei Complementar. <BR><BR>
+<CENTER><B>Subseção V </CENTER></B>
+<CENTER><B>Da Adesão e da Exclusão </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 27.&nbsp;A adesão ao Confia será fundamentada em critérios: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - quantitativos, que abrangem o ativo patrimonial, o controle acionário, a receita bruta declarada, os débitos declarados, a massa salarial, a representatividade na arrecadação dos tributos administrados pela RFB e a participação no comércio exterior, entre outros; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - qualitativos, que abrangem o histórico de conformidade fiscal, o perfil de litígio, a estrutura de controle interno em vigor e a complexidade da estrutura e das transações realizadas, entre outros. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os critérios de adesão a que se refere este artigo serão definidos em função da capacidade operacional da RFB para prestar os serviços e garantir a concessão dos benefícios no âmbito do Confia. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 28.&nbsp;O contribuinte será excluído do Confia se: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - deixar de atender aos critérios de adesão de que trata o art. 27 desta Lei Complementar ou ao disposto nos incisos I e II do parágrafo único do art. 19 desta Lei Complementar; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - não observar os princípios de que trata o art. 20 desta Lei Complementar; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - agir com má-fé ou praticar fraude ou simulação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º As condutas previstas nos arts. 71 a 73 da Lei nº 4.502, de 30 de novembro de 1964, e no § 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, configuram hipóteses de exclusão do Confia. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º A exclusão será feita mediante comunicação ao contribuinte, da qual constarão o relato dos fatos e a data da sua ocorrência. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A exclusão, formalizada mediante a edição de ato declaratório executivo, terá como termo inicial a data da prática do ato ou da ocorrência dos fatos a que se refere o § 2º deste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º Do ato declaratório executivo a que se refere o § 3º deste artigo caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º Para contribuintes excluídos do Confia, voltarão a ser aplicados a majoração e o aumento no percentual de multas, previstos respectivamente nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º Não implicará anulação ou revogação do ato declaratório executivo de que trata o § 3º deste artigo o julgamento que tenha considerado total ou parcialmente procedente a impugnação, nos termos do Decreto nº 70.235, de 6 de março de 1972, do auto de infração para exigência de tributos lavrado em decorrência dos fatos que motivaram a exclusão do Confia. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 7º O contribuinte excluído do Confia poderá ser readmitido após 2 (dois) anos da data de publicação do ato declaratório de exclusão, desde que observados os requisitos para adesão e comprovada a adoção de medidas adequadas e suficientes para corrigir a situação que motivou a sua exclusão. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 29.&nbsp;A RFB disciplinará, em relação ao Confia: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - as formas de adesão de que trata o art. 27 desta Lei Complementar; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - as hipóteses de exclusão de que trata o art. 28 desta Lei Complementar; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - o procedimento para edição do ato declaratório executivo de exclusão de que trata o § 3º do art. 28 desta Lei Complementar. <BR><BR>
+<CENTER><B>Seção II </CENTER></B>
+<CENTER><B>Do Programa de Estímulo à Conformidade Tributária (Sintonia) </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 30.&nbsp;O Sintonia é um programa que visa estimular o cumprimento das obrigações tributárias e aduaneiras por meio da concessão de benefícios aos contribuintes classificados com base em critérios relacionados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - à regularidade cadastral; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - à regularidade no recolhimento dos tributos devidos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - ao cumprimento tempestivo das obrigações acessórias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - à exatidão das informações prestadas nas declarações e nas escriturações. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Caso identifique erro material, o contribuinte poderá requerer, justificadamente, a revisão de sua classificação, hipótese em que a RFB analisará o pedido e promoverá a alteração, quando couber. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Da revisão a que se refere o § 1º deste artigo caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A classificação obtida e a avaliação em cada critério serão de conhecimento exclusivo do contribuinte e poderão ser divulgadas mediante a sua autorização. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º O disposto no § 3º deste artigo não se aplica no caso de classificação de maior grau de conformidade, que independerá de autorização para a sua divulgação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 31.&nbsp;Observadas as demais prioridades previstas na legislação, poderá ser concedida aos contribuintes, proporcionalmente à classificação de que trata o art. 30 desta Lei Complementar, prioridade: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - na análise de pedidos de restituição, ressarcimento ou reembolso de tributos administrados pela RFB; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - na prestação de serviços de atendimento presencial ou virtual; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - na participação em seminários, capacitações e fóruns consultivos promovidos pela RFB. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Em caso de empate na ordem de classificação de que trata o art. 30 desta Lei Complementar, a prioridade recairá sobre o pedido mais antigo em relação a cada processo de trabalho. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Compete à RFB, no âmbito do Sintonia: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - (VETADO); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - divulgar os benefícios oferecidos aos contribuintes melhor classificados nos termos do art. 30 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 32.&nbsp;No Programa Sintonia, é permitida a autorregularização para os sujeitos passivos com bom histórico de pagamento tributário, mas com capacidade de pagamento reduzida momentaneamente, em relação a débitos constantes de declaração constitutiva de crédito tributário para os quais não houve pagamento até o vencimento, com gradação conforme a classificação do sujeito passivo no Programa, nos seguintes termos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - (VETADO); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - prazo de até 60 (sessenta) meses para quitação de débitos relativos às contribuições sociais previstas na alínea "<EM>a</EM>" do inciso I e no inciso II do <I>caput</I> do art. 195 da Constituição Federal; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - (VETADO). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º (VETADO). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º A capacidade de pagamento reduzida deve ser considerada em conjunto com o grau de recuperabilidade das dívidas previsto no parágrafo único do art. 14 da Lei nº 13.988, de 14 de abril de 2020. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º (VETADO). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º (VETADO). <BR><BR>
+<CENTER><B>Seção III </CENTER></B>
+<CENTER><B>Do Programa Brasileiro de Operador Econômico Autorizado (Programa OEA) </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 33.&nbsp;O Programa OEA tem como objetivo fortalecer a segurança da cadeia de suprimentos internacional e estimular o cumprimento voluntário da legislação aduaneira, por meio de medidas de facilitação do comércio que simplifiquem e agilizem as formalidades e os procedimentos de importação, exportação e trânsito aduaneiro de bens, para os intervenientes que atendam a critérios específicos definidos em ato normativo editado pela RFB. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>A RFB deverá considerar, na definição dos critérios específicos a que se refere o <I>caput</I> deste artigo, em relação ao interveniente: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o histórico de cumprimento da legislação aduaneira e correlata; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - a existência de sistema de gestão de registros que permita o controle interno de suas operações; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - a solvência financeira e a regularidade fiscal; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - a segurança da cadeia de suprimentos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - a existência de sistema de gestão de riscos de conformidade para cumprimento da legislação aduaneira em suas operações de comércio exterior; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - a caracterização como devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, caso em que será vedada a adesão ao Programa OEA. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 34.&nbsp;A adesão ao Programa OEA será voluntária e concedida ao interveniente, em caráter precário e por prazo indeterminado, mediante autorização. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 35.&nbsp;O interveniente certificado será monitorado quanto ao atendimento dos critérios de que trata o art. 33 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Durante o monitoramento, a RFB poderá estabelecer, mediante ato formal, ações corretivas destinadas ao atendimento dos critérios referidos no <I>caput</I> deste artigo, com vistas à revalidação do certificado do interveniente, observado o prazo máximo de 60 (sessenta) dias para sua implementação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 36.&nbsp;Encerrado o prazo estabelecido para a implementação das ações referidas no parágrafo único do art. 35 e constatado o não atendimento dos critérios específicos de que trata o art. 33, será instaurado processo administrativo para exclusão do interveniente do Programa OEA. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º A comunicação da abertura do processo administrativo para a exclusão a que se refere o <I>caput</I> deste artigo será efetuada, preferencialmente, por meio eletrônico, com prova de recebimento, mediante envio ao domicílio tributário eletrônico do interveniente. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Considera-se cientificado o interveniente no prazo de 15 (quinze) dias, contado da data registrada no comprovante de entrega da comunicação a que se refere o&nbsp;§ 1º deste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Após a ciência da abertura do processo de exclusão, fica vedado ao interveniente usufruir das medidas de facilitação do comércio constantes do Programa OEA referidas no art. 37 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º Caberá impugnação do procedimento de exclusão, a ser apresentada no prazo de 30 (trinta) dias, contado da data da ciência a que se refere o § 1º ou o § 2º deste artigo, o que ocorrer primeiro. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º Caso o interveniente não apresente a impugnação no prazo previsto no § 4º deste artigo, fica caracterizada a revelia e configurada a sua exclusão do Programa OEA. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º Durante a análise da impugnação a que se refere o § 4º deste artigo, poderão ser realizadas diligências e perícias necessárias à elucidação dos fatos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 7º Caso a decisão de primeira instância seja desfavorável ao interveniente, caberá interposição de recurso, sem efeito suspensivo, no prazo de 20 (vinte) dias, contado da data da ciência do interveniente. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 8º Caso o interveniente se regularize antes da data da ciência da decisão do julgamento do recurso, o processo de exclusão será arquivado por perda de objeto, afastada a aplicação do disposto no § 3º deste artigo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 9º Caso o contribuinte que integra o Programa OEA torne-se devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, deverá ser excluído deste Programa. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 10. A exclusão do Programa OEA será feita de ofício ou por solicitação do interveniente certificado. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 37.&nbsp;Compete à RFB, no âmbito do Programa OEA: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - estabelecer, mediante edição de ato normativo: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>os critérios específicos do Programa OEA de que trata o art. 33 desta Lei Complementar; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>as modalidades, os níveis de certificação e as medidas de facilitação de comércio aplicáveis a cada modalidade; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>os intervenientes em operações de comércio exterior passíveis de certificação; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>d)</I></TD>
+<TD>as condições para aplicação das medidas de facilitação às importações registradas por pessoa jurídica importadora que atue por conta e ordem ou por encomenda de operador certificado, nos termos do inciso I do <I>caput</I> do art. 80 da Medida Provisória nº 2.158-35, de 24 de agosto de 2001, e do § 1º do art. 11 da Lei nº 11.281, de 20 de fevereiro de 2006; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>e)</I></TD>
+<TD>as formas e os procedimentos de monitoramento dos operadores certificados; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>f)</I></TD>
+<TD>os procedimentos relativos à certificação e à alteração de modalidade do Programa OEA; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>g)</I></TD>
+<TD>o rito administrativo de exclusão de interveniente do Programa OEA, inclusive as competências do julgamento de que trata o art. 36 desta Lei Complementar. </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - certificar e monitorar intervenientes em operações de comércio exterior como OEA, obedecido o disposto na alínea "<EM>a</EM>" do inciso I do <I>caput</I> deste artigo; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - excluir o interveniente do Programa OEA em caso de verificação de não atendimento, a qualquer tempo, dos critérios referidos na alínea "<EM>a</EM>" do inciso I do <I>caput</I> deste artigo; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - negociar acordos de reconhecimento mútuo com outras administrações aduaneiras que tenham programas compatíveis com o Programa OEA; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - coordenar a integração de órgãos e de entidades das administrações públicas federal, estaduais e distrital no Programa OEA. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º As medidas de facilitação de que trata a alínea "<EM>b</EM>" do inciso I do <I>caput</I> deste artigo incluirão: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - menor índice de verificação no despacho aduaneiro; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - liberação mais célere de mercadorias por ocasião do despacho aduaneiro; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - pagamento diferido de tributos ou encargos devidos na operação de importação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O disposto no inciso III do <I>caput</I> deste artigo não prejudica a aplicação de penalidades e de sanções administrativas específicas ou a representação fiscal para fins penais, quando couber. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Regulamento estabelecerá o prazo para a integração dos órgãos e entidades previstos no inciso V do <I>caput</I> deste artigo ao Programa OEA. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 38.&nbsp;O pagamento diferido a que se refere o inciso III do § 1º do art. 37 desta Lei Complementar abrange os seguintes tributos, calculados de acordo com a legislação aplicável à data de ocorrência dos respectivos fatos geradores: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - Imposto de Importação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - Imposto sobre Produtos Industrializados (IPI) incidente na importação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público incidente na Importação de Produtos Estrangeiros ou Serviços (PIS/Pasep-Importação); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - Contribuição Social para o Financiamento da Seguridade Social devida pelo Importador de Bens Estrangeiros ou Serviços do Exterior (Cofins-Importação); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (Cide-Combustíveis); e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - Taxa de Utilização do Sistema Integrado de Comércio Exterior (Siscomex). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º A RFB poderá estender o diferimento referido no <I>caput</I> deste artigo aos seguintes tributos e encargos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - Adicional ao Frete para Renovação da Marinha Mercante (AFRMM); <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - Taxa de Utilização do Sistema de Controle de Arrecadação do Adicional ao Frete para Renovação da Marinha Mercante; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - direitos antidumping, medidas compensatórias e salvaguardas incidentes na importação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O pagamento a que se refere o <I>caput</I> deste artigo poderá ser efetuado até o 20º (vigésimo) dia do mês subsequente ao do registro da declaração de importação ou até o dia útil imediatamente posterior. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Caso o OEA não efetue o pagamento dos tributos diferidos até a data estabelecida no § 2º deste artigo, fica vedado o diferimento do pagamento dos tributos para todas as declarações de importação posteriores à referida data, até que seja regularizada a situação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 39.&nbsp;A RFB poderá estabelecer medidas de estímulo ao cumprimento voluntário da legislação aduaneira pelo interveniente nas operações de comércio exterior, mediante: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - solicitação de esclarecimentos acerca de informações econômico-fiscais; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - comunicação de indícios de irregularidades decorrentes de divergências ou inconsistências encontradas em suas bases de dados, passíveis de serem corrigidas mediante autorregularização. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Para fins do disposto neste artigo, considera-se autorregularização a correção, pelo interveniente, das irregularidades a que se refere o inciso II do <I>caput</I> deste artigo, observados os termos e as condições estabelecidos em ato normativo da RFB. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Fica vedada a autorregularização caso constatado o intuito doloso do interveniente. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A adoção das medidas previstas neste artigo não caracteriza o início de procedimento fiscal ou a perda de espontaneidade. <BR><BR>
+<CENTER><B>Seção IV </CENTER></B>
+<CENTER><B>Dos Selos de Conformidade </CENTER></B><BR><BR>
+<CENTER><B>Subseção I </CENTER></B>
+<CENTER><B>Das Espécies </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 40.&nbsp;São instituídos os seguintes Selos de Conformidade Tributária e Aduaneira (SCTA), a serem concedidos no âmbito dos programas previstos nesta Lei Complementar: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - Selo Confia, para os contribuintes admitidos no Confia; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - Selo Sintonia, para os contribuintes classificados no maior grau de classificação de conformidade do Sintonia; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - Selo OEA, para os intervenientes certificados no Programa OEA. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Os selos de que tratam os incisos I e II do <I>caput</I> deste artigo terão validade de 1 (um) ano e, mantidas as condições de concessão, serão renovados anualmente, por igual prazo, independentemente de solicitação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O selo de que trata o inciso III do <I>caput</I> deste artigo terá validade de até 4 (quatro) anos e será submetido ao procedimento de revalidação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º O procedimento de revalidação de que trata o § 2º deste artigo: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - consiste na renovação da autorização de que trata o art. 34 desta Lei Complementar; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - poderá ser antecipado, a critério da unidade da RFB competente e conforme resultado das atividades de monitoramento de que trata o art. 35 desta Lei Complementar. <BR><BR>
+<CENTER><B>Subseção II </CENTER></B>
+<CENTER><B>Dos Benefícios </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 41.&nbsp;Os contribuintes detentores dos selos de que tratam os incisos I e II do <I>caput</I> do art. 40 desta Lei Complementar farão jus aos seguintes benefícios: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - fruição do bônus de adimplência fiscal, correspondente ao desconto de 1% (um por cento) no pagamento à vista do valor devido da CSLL até a data de vencimento; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - vedação ao registro ou à averbação de arrolamento de bens e direitos em órgãos de registro, exceto nos casos de preparação de proposição de medida cautelar fiscal; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - preferência de contratação, como critério de desempate em processos licitatórios, respeitada a preferência das microempresas e empresas de pequeno porte prevista no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte); e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - priorização de demandas ou pedidos efetuados perante a administração tributária federal, respeitadas as demais prioridades definidas na legislação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O benefício previsto no inciso I do <I>caput</I> deste artigo somente será concedido após, no mínimo, 12 (doze) meses de detenção dos selos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O percentual previsto no inciso I do <I>caput</I> deste artigo será acrescido de 1 (um) ponto percentual para cada período adicional de 12 (doze) meses em que o contribuinte mantiver os selos referidos no <I>caput</I> deste artigo, até o limite de 3% (três por cento). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º O bônus de adimplência fiscal será limitado aos seguintes valores: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - R$ 250.000,00 (duzentos e cinquenta mil reais) anuais, no primeiro ano do benefício; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - R$ 500.000,00 (quinhentos mil reais) anuais, no segundo ano do benefício; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - R$ 1.000.000,00 (um milhão de reais) anuais, a partir do terceiro ano do benefício. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º A parcela do bônus de adimplência fiscal não aproveitada em determinado período de apuração não se estenderá a períodos posteriores. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º O bônus de adimplência fiscal não será computado na apuração de base de cálculo de quaisquer tributos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º O benefício previsto no inciso I do <I>caput</I> deste artigo não se aplica às pessoas jurídicas tributadas pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 42.&nbsp;Os contribuintes detentores dos selos de que tratam os incisos I e II do <I>caput</I> do art. 40 desta Lei Complementar receberão previamente: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - informações e orientações acerca de indício da prática de infração à legislação tributária e aduaneira; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - informação para fins de renovação das certidões de regularidade fiscal. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Na hipótese prevista no inciso I do <I>caput</I> deste artigo, os contribuintes poderão optar por regularizar sua situação fiscal, sem incidência da multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, no prazo de 60 (sessenta) dias, contado da data da ciência da inconformidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Encerrado o prazo previsto no § 1º deste artigo, as multas serão devidas desde o vencimento original do tributo, ressalvadas as disposições específicas do Confia e observada a legislação de regência. <BR><BR>
+<CENTER><B>Subseção III </CENTER></B>
+<CENTER><B>Do Cancelamento dos Selos </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 43.&nbsp;O Selo Confia será cancelado quando o contribuinte for excluído do Programa, nos termos do art. 28 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 44.&nbsp;O Selo Sintonia será cancelado de ofício nas hipóteses de: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - concessão de medida cautelar fiscal em desfavor do contribuinte; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - inadimplência de créditos tributários vencidos e na situação de devedor, após decorrido o prazo da intimação de cobrança; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - decretação de falência ou extinção, pela liquidação, da pessoa jurídica; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - situação cadastral irregular, não regularizada em 30 (trinta) dias após sua ciência; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - enquadramento do contribuinte como devedor contumaz, conforme definido no Capítulo III desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Da decisão que cancelar o Selo Sintonia caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 45.&nbsp;O Selo OEA será cancelado quando o contribuinte for excluído do Programa nos termos do art. 36 desta Lei Complementar. <BR><BR>
+<CENTER><B>Seção V </CENTER></B>
+<CENTER><B>Disposições Gerais </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 46.&nbsp;Os contribuintes admitidos no Confia farão jus aos benefícios do maior grau de classificação do Sintonia. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os contribuintes a que se refere o <I>caput</I> deste artigo terão preferência em relação aos contribuintes do Sintonia para as prioridades estabelecidas no art. 31 e nos incisos III e IV do <I>caput</I> do art. 41 desta Lei Complementar. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 47.&nbsp;Compete à RFB estabelecer as regras necessárias ao funcionamento e à aplicação do Confia, do Sintonia, do Programa OEA e dos SCTA. <BR><BR>
+<CENTER><B>CAPÍTULO V </CENTER></B>
+<CENTER><B>DISPOSIÇÕES FINAIS </CENTER></B><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 48.&nbsp;O art. 2º da Lei nº 10.522, de 19 de julho de 2002, passa a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 2º&nbsp;.................................................................................................................. <BR>................................................................................................................................ <BR><BR>VI - sejam enquadradas como devedores contumazes, na forma da legislação específica. <BR>................................................................................................................................ <BR><BR>§ 10. Os Estados, o Distrito Federal e os Municípios informarão ao Ministério da Fazenda a inclusão e a exclusão do contribuinte da condição de devedor contumaz, para fins de registro da informação no Cadin. <BR><BR>§ 11. A União adotará ações com vistas a garantir a integração, a sincronização e o compartilhamento obrigatório, gratuito e tempestivo dos dados de que trata o § 10 deste artigo." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 49.&nbsp;Os arts. 168-A e 337-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), passam a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 168-A.&nbsp;........................................................................................................... <BR>............................................................................................................................... <BR><BR>§ 5º A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. <BR><BR>§ 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado." (NR)</DIR>
+<DIR>"Art. 337-A.&nbsp;......................................................................................................... <BR>............................................................................................................................... <BR><BR>§ 5º A extinção de punibilidade de que trata o § 1º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. <BR><BR>§ 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 50.&nbsp;O art. 34 da Lei nº 9.249, de 26 de dezembro de 1995 (Legislação Tributária Federal - pessoa jurídica), passa a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 34.&nbsp;............................................................................................................... <BR>.............................................................................................................................. <BR><BR>§ 3º A extinção de punibilidade de que trata o <I>caput</I> deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. <BR><BR>§ 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 51.&nbsp;O art. 83 da Lei nº 9.430, de 27 de dezembro de 1996 (Lei do Ajuste Tributário), passa a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 83.&nbsp;.............................................................................................................. <BR>............................................................................................................................. <BR><BR>§ 5º O disposto nos §§ 1º a 4º não se aplica: <BR><BR>I - às hipóteses de vedação legal de parcelamento; e <BR><BR>II - ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. <BR><BR>§ 6º ..................................................................................................................... <BR><BR>§ 7º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no inciso II do § 5º deste artigo em relação aos atos praticados no período em que era assim considerado." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 52.&nbsp;O art. 8º da Lei nº 9.478, de 6 de agosto de 1997 (Lei do Petróleo), passa a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 8º&nbsp;.................................................................................................................<BR>.............................................................................................................................. <BR><BR>§ 1º ....................................................................................................................... <BR><BR>§ 2º No exercício da competência prevista no inciso XV do <I>caput</I> deste artigo, a ANP estabelecerá os seguintes valores mínimos de capital social a ser integralizado obrigatoriamente em moeda corrente nacional: <BR><BR>I - R$ 1.000.000,00 (um milhão de reais) para o exercício da atividade de revenda de combustíveis líquidos; <BR><BR>II - R$ 10.000.000,00 (dez milhões de reais) para o exercício da atividade de distribuição de combustíveis líquidos; <BR><BR>III - R$ 200.000.000,00 (duzentos milhões de reais) para o exercício da atividade de produção de combustíveis líquidos. <BR><BR>§ 3º A obtenção de autorização junto à ANP para o exercício das atividades referidas no § 2º deste artigo dependerá da comprovação da: <BR><BR>I - origem e licitude dos recursos financeiros utilizados para a integralização do capital social; e <BR><BR>II - identificação do titular efetivo da pessoa jurídica interessada. <BR><BR>§ 4º Considera-se titular efetivo a pessoa natural ou jurídica que, em última instância, detenha ou controle, direta ou indiretamente, a pessoa jurídica interessada, nos termos da regulamentação vigente. <BR><BR>§ 5º A ANP, em colaboração com os Estados e o Distrito Federal, poderá prever valores menores que os previstos no § 2º deste artigo, observadas: <BR><BR>I - as peculiaridades de cada região, Estado ou Distrito Federal; e <BR><BR>II - a pesquisa de custos do setor por região, Estado ou Distrito Federal." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 53.&nbsp;O art. 9º da Lei nº 10.684, de 30 de maio de 2003, passa a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 9º&nbsp;................................................................................................................ <BR>............................................................................................................................. <BR><BR>§ 3º O disposto neste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. <BR><BR>§ 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 54.&nbsp;O art. 69 da Lei nº 11.941, de 27 de maio de 2009, passa a vigorar com a seguinte redação: <BR><BR>
+<DIR>"Art. 69.&nbsp;................................................................................................................ <BR><BR>§ 1º ..................................................................................................................... <BR><BR>§ 2º A suspensão da pretensão punitiva de que trata o art. 68 desta Lei e a extinção de punibilidade de que trata este artigo não se aplicam ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. <BR><BR>§ 3º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 2º deste artigo em relação aos atos praticados no período em que era assim considerado." (NR)</DIR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 55.&nbsp;O art. 6º da Lei nº 12.865, de 9 de outubro de 2013, passa a vigorar acrescido do seguinte § 6º: <BR><BR>
+<DIR>"Art. 6º&nbsp;............................................................................................................... <BR>............................................................................................................................ <BR><BR>§ 6º Os participantes de arranjos de pagamentos, os prestadores de serviços de pagamentos e as instituições de pagamento sujeitam-se às normas e obrigações acessórias definidas em regulamento do Poder Executivo destinadas a assegurar a adequada fiscalização, acompanhamento e transparência relativa aos impostos e às contribuições relacionadas com os serviços por eles prestados." (NR)</DIR>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 56.&nbsp;Revoga-se o art. 38 da Lei nº 10.637, de 30 de dezembro de 2002 (Legislação Tributária Federal). <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 57.&nbsp;A União, os Estados, o Distrito Federal e os Municípios adaptarão suas respectivas legislações ao disposto nesta Lei Complementar, no prazo máximo de 1 (um) ano a partir de sua entrada em vigor. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 58.&nbsp;Esta Lei Complementar entra em vigor: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - 90 (noventa) dias após a data de sua publicação, quanto à instituição dos Programas Confia e Sintonia e dos selos de conformidade de que tratam os arts. 19 a 32 e 40 a 47 desta Lei Complementar, respectivamente; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - na data de sua publicação, quanto aos demais dispositivos. </P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp; Brasília, 8 de janeiro de 2026; 205º da Independência e 138º da República. </P>
+<P>LUIZ INÁCIO LULA DA SILVA <BR>Dario Carnevalli Durigan <BR>Geraldo José Rodrigues Alckmin Filho <BR>Manoel Carlos de Almeida Neto<BR>Isadora Maria Belem Rocha Cartaxo de Arruda </P>
+						</div>
+					    
+				</div>
+				
+
+                                            <br>
+                                            <div class="rodapeTexto">
+                                                <div class="texto">
+                                                    Este texto não substitui o original publicado no Diário Oficial da União - Seção 1 de 09/01/2026
+                                                </div>
+                                            </div>
+
+					<br><br>
+					<div class="publicacoesTI">
+                                            <strong>Publicação:</strong>
+                                            <ul class="listaMarcada">
+                                                    <li>
+                                                        
+                                                        Diário Oficial da União - Seção 1
+                                                         - 9/1/2026, Página 1 
+                                                        
+                                                        (Publicação Original)
+                                                        
+                                                    </li>
+                                            </ul>
+					</div>
+
+
+
+			</div> <!-- content // -->
+		</div> <!-- documentContent // -->
+	</div> <!-- portal-content-wrapper // -->
+</div> <!-- portal-column-content // --> 
+
+<!-- JS do portal-tema: necessário para o botão de compartilhamento -->
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/vendor-bundle.js"></script>
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/camara-bundle.js"></script>
+
+</div></div>
+<div class="js-mmenu-container">
+      
+
+      
+      
+
+      
+
+      <footer role="contentinfo" class="rodape-portal">
+        <!-- Coloque aqui o endere&#231;o e demais informa&#231;&#245;es de assinatura -->
+        <address class="rodape-portal-info">
+          <div class="container">
+            <div class="rodape-portal-info__nome">
+              <p>
+                <strong id="legislaturaRodape">57ª Legislatura - 4ª Sessão Legislativa Ordinária</strong>
+              </p>
+            </div>
+
+            <div class="l-rodape-info">
+              <div class="l-rodape-info__local rodape-portal-info__texto">
+                <span class="rodape-info">Câmara dos Deputados - Palácio do Congresso Nacional - Praça
+                  dos Três Poderes</span>
+                <span class="rodape-info">Brasília - DF - Brasil - CEP 70160-900</span>
+                <span class="rodape-info"><span class="rodape-info__destaque">CNPJ:</span>
+                  00.530.352/0001-59</span>
+              </div>
+
+              <div class="l-rodape-info__telefones rodape-portal-info__texto">
+                <ul class="list-unstyled" aria-label="Número para contato e horário de atendimento">
+                  <li>
+                    <span class="rodape-info__destaque">Disque-Câmara:</span>
+                    <a href="tel:0800-0-619-619">0800-0-619-619</a>, das 8h às
+                    20h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento por WhatsApp:</span>
+                    <a href="https://wa.me//556132160000?text">(61) 3216-0000</a>, das 8h às 19h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento presencial:</span>
+                    das 9h às 19h
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="acesso-provedor text-right">
+              <a title="Autenticar-se no site" href="/login_form">
+                <i class="fas fa-lock" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </address>
+        <!-- Coloque aqui a lista de redes sociais da C&#226;mara -->
+        <div class="rodape-portal-links rodape-portal-links--redes-sociais">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Câmara nas redes sociais">
+              <li class="rodape-portal-links__item">
+                <a href="https://whatsapp.com/channel/0029Va2fexI3gvWgfMs6Fv31" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--whatsapp" aria-hidden="true"></span>
+                  <span class="sr-only">Whatsapp</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://t.me/CamaradosDeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--telegram" aria-hidden="true"></span>
+                  <span class="sr-only">Telegram</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.facebook.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--facebook" aria-hidden="true"></span>
+                  <span class="sr-only">Facebook</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://twitter.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--twitter" aria-hidden="true"></span>
+                  <span class="sr-only">X</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.youtube.com/channel/UC-ZkSRh-7UEuwXJQ9UMCFJA" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--youtube" aria-hidden="true"></span>
+                  <span class="sr-only">Youtube</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://tiktok.com/@camaradosdeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--tiktok" aria-hidden="true"></span>
+                  <span class="sr-only">Tiktok</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.instagram.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--instagram" aria-hidden="true"></span>
+                  <span class="sr-only">Instagram</span>
+                </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://www.threads.com/@camaradosdeputados" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--threads" aria-hidden="true"></span>
+                      <span class="sr-only">Threads</span>
+                  </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://bsky.app/profile/camara.leg.br" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--bluesky" aria-hidden="true"></span>
+                      <span class="sr-only">Bluesky</span>
+                  </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Coloque aqui a lista de links de apoio do rodap&#233; -->
+        <div class="rodape-portal-links rodape-portal-links--apoio">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Links de apoio">
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/sobre-o-portal" class="rodape-portal-links__link">Sobre o portal</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade" class="rodape-portal-links__link">Termos de uso</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/aplicativos/" class="rodape-portal-links__link">Aplicativos</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.camara.leg.br/extranet" class="rodape-portal-links__link">Extranet</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+
+      <div class="barra-carregando" style="display: none">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Carregando</h5>
+            </div>
+            <div class="modal-body">
+              <p>Por favor, aguarde.</p>
+              <div class="progress">
+                <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+                  <span class="sr-only"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>

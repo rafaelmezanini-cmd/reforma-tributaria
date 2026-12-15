@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 501, de 20 de dezembro de 2024"
 publicacao: "Publicado(a) no DOU de 26/12/2024, seção 1, página 20"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 501, de 20 de dezembro de 2024
@@ -24,7 +24,7 @@ O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que 
 
 #### CAPÍTULO I
 
- DISPOSIÇÃO PRELIMINAR
+DISPOSIÇÃO PRELIMINAR
 
 Art. 1º Fica instituído o Programa de Reforma Tributária do Consumo - Programa RTC, com vistas à implantação da reforma tributária de que trata a Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
 
@@ -34,11 +34,11 @@ Art. 1º Fica instituído o Programa de Reforma Tributária do Consumo - Program
 
 #### CAPÍTULO II
 
- DO PROGRAMA RTC
+DO PROGRAMA RTC
 
 ##### Seção I
 
- Da estrutura
+Da estrutura
 
 Art. 2º Compõem a estrutura do Programa RTC:
 
@@ -50,7 +50,7 @@ III - o Programa para Implementação dos Sistemas Operacionais da Reforma Tribu
 
 ##### Seção II
 
- Das competências do Comitê
+Das competências do Comitê
 
 Art. 3º Compete ao Comitê do Programa RTC:
 
@@ -64,7 +64,7 @@ IV - realizar reuniões de avaliação periódicas com os membros do Programa, p
 
 ##### Seção III
 
- Das competências dos programas
+Das competências dos programas
 
 Art. 4º Compete ao Programa para Regulamentação da Reforma Tributária:
 
@@ -100,11 +100,11 @@ VII - a participação em eventos organizados por órgãos e entidades do setor 
 
 #### CAPÍTULO III
 
- DA GOVERNANÇA DO PROGRAMA RTC
+DA GOVERNANÇA DO PROGRAMA RTC
 
 ##### Seção I
 
- Da estrutura
+Da estrutura
 
 Art. 7º A estrutura de governança do Programa RTC é composta pelas seguintes instâncias internas da RFB:
 
@@ -124,7 +124,7 @@ Parágrafo único. Os servidores das instâncias internas previstas nos incisos 
 
 ##### Seção II
 
- Dos integrantes do Comitê do Programa RTC
+Dos integrantes do Comitê do Programa RTC
 
 Art. 8º O Comitê do Programa RTC, no exercício das competências previstas no art. 3º, será integrado pelos seguintes membros:
 
@@ -138,7 +138,7 @@ IV - Subsecretários da Receita Federal do Brasil.
 
 ##### Seção III
 
- Das Gerências dos Programas
+Das Gerências dos Programas
 
 Art. 9º As Gerências dos Programas a que se refere o art. 2º, caput, incisos II e III, serão exercidas por Gerente Titular e, em sua ausência, por Gerente Substituto, conforme designações constantes do Anexo Único, com as seguintes competências:
 
@@ -152,7 +152,7 @@ Parágrafo único. Os Gerentes dos Programas que se refere o caput ficam designa
 
 ##### Seção IV
 
- Das Gerências dos Processos de Trabalho
+Das Gerências dos Processos de Trabalho
 
 Art. 10. A Gerência dos Processos de Trabalho será exercida pelos Coordenadores-Gerais da Receita Federal do Brasil cujas competências estejam relacionadas ao Programa RTC.
 
@@ -172,7 +172,7 @@ VI - estruturar as equipes de projeto.
 
 ##### Seção V
 
- Das Gerências dos Projetos
+Das Gerências dos Projetos
 
 Art. 12. A Gerência dos Projetos vinculados ao Programa RTC será exercida pelos Gerentes constantes do Anexo Único, conforme temas e Coordenações-Gerais responsáveis relacionados.
 
@@ -190,7 +190,7 @@ V - participar das reuniões periódicas com o Gerente do Programa respectivo e 
 
 ##### Seção V-A
 
- Das Gerências dos Grupos de Trabalho
+Das Gerências dos Grupos de Trabalho
 
 Art. 13-A. Compete aos Coordenadores de Grupos de Trabalho:
 
@@ -206,7 +206,7 @@ V - participar das reuniões periódicas com o Gerente do Programa correspondent
 
 ##### Seção VI
 
- Do Escritório de Projetos do Programa RTC
+Do Escritório de Projetos do Programa RTC
 
 Art. 14. Compete ao Escritório de Projetos do Programa RTC:
 
@@ -228,7 +228,7 @@ VI - oferecer assessoria técnica em gestão de projetos aos Gerentes dos Projet
 
 #### CAPÍTULO IV
 
- DISPOSIÇÕES FINAIS
+DISPOSIÇÕES FINAIS
 
 Art. 15. Fica revogada a Portaria RFB nº 368, de 16 de outubro de 2023.
 

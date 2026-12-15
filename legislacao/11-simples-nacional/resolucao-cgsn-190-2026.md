@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 190, de 4 de agosto de 2026"
 publicacao: "Publicado(a) no DOU de 10/08/2026, seção 1-A, página 1"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Resolução CGSN nº 190, de 4 de agosto de 2026
@@ -636,25 +636,25 @@ Art. 2º A Subseção II da Seção II do Capítulo II do Título I, localizada 
 
 "Subseção II
 
- Do Sublimite de Receita Bruta para efeito do IBS, do ICMS e do ISS" (NR)
+Do Sublimite de Receita Bruta para efeito do IBS, do ICMS e do ISS" (NR)
 
 Art. 3º A Subseção III da Seção IV do Capítulo II do Título I, localizada imediatamente após o art. 23 da Resolução CGSN nº 140, de 2018, passa a vigorar com a seguinte redação:
 
 "Subseção III
 
- Da Ultrapassagem do Limite ou do Sublimite de que tratam os arts. 9º a 12" (NR)
+Da Ultrapassagem do Limite ou do Sublimite de que tratam os arts. 9º a 12" (NR)
 
 Art. 4º Fica inserida a Seção IV-A do Capítulo II do Título I imediatamente após o art. 40-B da Resolução CGSN nº 140, de 2018, com a seguinte redação:
 
 "Seção IV-A
 
- Da Opção pelo recolhimento do IBS e da CBS pelo regime regular de que trata a Lei Complementar nº 214, de 16 de janeiro de 2025 " (NR)
+Da Opção pelo recolhimento do IBS e da CBS pelo regime regular de que trata a Lei Complementar nº 214, de 16 de janeiro de 2025 " (NR)
 
 Art. 5º Fica inserida a Seção V-A do Capítulo II do Título I imediatamente após o art. 45-A da Resolução CGSN nº 140, de 2018, com a seguinte redação:
 
 "Seção V-A
 
- Do Split Payment e do recolhimento efetuado pelo adquirente" (NR)
+Do Split Payment e do recolhimento efetuado pelo adquirente" (NR)
 
 Art. 6º
 
@@ -4464,7 +4464,7 @@ II - a partir de 1º de janeiro de 2027, em relação às demais alterações da
 
 ADRIANA GOMES REGO
 
- Vice-Presidente do Comitê
+Vice-Presidente do Comitê
 
 ## ANEXO ÚNICO
 

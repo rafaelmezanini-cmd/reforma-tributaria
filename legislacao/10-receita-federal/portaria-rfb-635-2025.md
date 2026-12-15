@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 635, de 31 de dezembro de 2025"
 publicacao: "Publicado(a) no DOU de 31/12/2025, seção 1-A, página 3"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 635, de 31 de dezembro de 2025
@@ -24,7 +24,7 @@ A SECRETÁRIA ESPECIAL DA RECEITA FEDERAL DO BRASIL, SUBSTITUTA, no uso da atrib
 
 #### CAPÍTULO I
 
- DISPOSIÇÕES PRELIMINARES
+DISPOSIÇÕES PRELIMINARES
 
 Art. 1º Esta Portaria dispõe sobre a habilitação dos titulares de benefícios onerosos relativos ao imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação - ICMS à compensação financeira decorrente da redução do nível desses benefícios, de que trata o art. 128 do Ato das Disposições Constitucionais Transitórias - ADCT , prevista para o período entre 1º de janeiro de 2029 e 31 de dezembro de 2032.
 
@@ -96,7 +96,7 @@ II - na operação total ou parcialmente desonerada de ICMS, enquanto for possí
 
 #### CAPÍTULO II
 
- DOS BENEFÍCIOS ONEROSOS ALCANÇADOS PELO DISPOSTO NO ART. 128 DO ADCT
+DOS BENEFÍCIOS ONEROSOS ALCANÇADOS PELO DISPOSTO NO ART. 128 DO ADCT
 
 Art. 3º A Secretaria Especial da Receita Federal do Brasil realizará o exame de programas ou outros instrumentos relacionados a benefícios onerosos concedidos mediante ato ou norma dos estados ou do Distrito Federal para fins de enquadramento na hipótese de compensação prevista no art. 12, § 2º, da Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
 
@@ -148,11 +148,11 @@ V - conter exigência de cumprimento de condição prevista no ato concessivo ou
 
 #### CAPÍTULO III
 
- DA HABILITAÇÃO À COMPENSAÇÃO FINANCEIRA
+DA HABILITAÇÃO À COMPENSAÇÃO FINANCEIRA
 
 ##### Seção I
 
- Dos requerentes e requisitos
+Dos requerentes e requisitos
 
 Art. 4º Poderá requerer a habilitação à compensação financeira de que trata o art. 384 da Lei Complementar nº 214, de 16 de janeiro de 2025 , a pessoa física ou jurídica titular de benefício oneroso concedido nos termos do art. 3º.
 
@@ -194,7 +194,7 @@ Parágrafo único. Para fins de cumprimento do requisito previsto no inciso VI d
 
 ##### Seção II
 
- Do requerimento
+Do requerimento
 
 Art. 6º A habilitação à compensação financeira deverá ser requerida pelo titular do benefício oneroso entre 1º de janeiro de 2026 e 31 de dezembro de 2028 por meio de serviço digital disponível no Centro Virtual de Atendimento - e-CAC, da Secretaria Especial da Receita Federal do Brasil, observado o disposto na Instrução Normativa RFB nº 2.066, de 24 de fevereiro de 2022 .
 
@@ -252,7 +252,7 @@ II - o benefício oneroso relativo ao ICMS descrito no pedido de habilitação n
 
 ##### Seção III
 
- Da concessão
+Da concessão
 
 Art. 11. A habilitação será concedida mediante a edição de ato declaratório executivo pela Secretaria Especial da Receita Federal do Brasil.
 
@@ -264,7 +264,7 @@ III - cancelada, na hipótese de o requerente deixar de atender aos requisitos d
 
 #### CAPÍTULO IV
 
- DISPOSIÇÕES FINAIS
+DISPOSIÇÕES FINAIS
 
 Art. 12. É facultado ao interessado apresentar recurso administrativo, submetido ao rito estabelecido nos arts. 56 a 59 da Lei nº 9.784, de 29 de janeiro de 1999 , no prazo de dez dias, contado da ciência da notificação do indeferimento, da suspensão ou do cancelamento da habilitação.
 

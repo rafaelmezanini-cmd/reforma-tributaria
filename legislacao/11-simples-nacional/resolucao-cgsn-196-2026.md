@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 196, de 16 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 24/11/2026, seção 1, página 38"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Resolução CGSN nº 196, de 16 de novembro de 2026
@@ -328,7 +328,7 @@ IBS 1ª Faixa 5,50% 3,50% 15,50% 41,50% 34,00% 2ª Faixa 5,50% 3,50% 15,50% 41,5
 
 ## ANEXO II
 
- Alíquotas e Partilha do Simples Nacional - Indústria
+Alíquotas e Partilha do Simples Nacional - Indústria
 
 ## Anexo II
 
@@ -388,7 +388,7 @@ IPI IBS
 
 ## ANEXO III
 
- Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28%
+Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28%
 
 ## Anexo III
 
@@ -463,7 +463,7 @@ IBS 1ª Faixa 4,00% 3,50% 15,60% 43,40% 33,50% 2ª Faixa 4,00% 3,50% 17,10% 43,4
 
 ## ANEXO IV
 
- Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do § 1º do art. 25
+Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do § 1º do art. 25
 
 ## Anexo IV
 
@@ -554,7 +554,7 @@ IBS
 
 ## ANEXO V
 
- Alíquotas e Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25, quando o fator "r" for inferior a 28%
+Alíquotas e Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25, quando o fator "r" for inferior a 28%
 
 ## Anexo V
 
@@ -650,4 +650,4 @@ II - a partir de 1º de janeiro de 2027, em relação ao art. 2º, 3º e 7º.
 
 ADRIANA GOMES RÊGO
 
- Vice-Presidente do Comitê
+Vice-Presidente do Comitê

@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202607/20110450-resolucao-cgibs-n-12-de-17-de-julho-de-2026-diretrizes-para-elaboracao-do-orcamento-do-cgibs-2027.pdf"
 arquivo_original: "originais/cgibs/20110450-resolucao-cgibs-n-12-de-17-de-julho-de-2026-diretrizes-para-elaboracao-do-orcamento-do-cgibs-2027.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS

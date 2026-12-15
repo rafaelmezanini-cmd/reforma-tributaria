@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 674, de 17 de abril de 2026"
 publicacao: "Publicado(a) no DOU de 22/04/2026, seção 2, página 45"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 674, de 17 de abril de 2026
@@ -34,7 +34,7 @@ ROBINSON SAKIYAMA BARREIRINHAS
 
 ANEXO
 
- (Anexo Único da Portaria RFB nº 501, de 20 de dezembro de 2024)
+(Anexo Único da Portaria RFB nº 501, de 20 de dezembro de 2024)
 
 I - GERÊNCIA DOS PROGRAMAS:
 

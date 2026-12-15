@@ -5,7 +5,7 @@ categoria: "12-guias-orientativos"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202606/19141509-cgibs-guia-orientativo-para-impactos-administrativos-da-reforma-tributaria.pdf"
 arquivo_original: "originais/cgibs/19141509-cgibs-guia-orientativo-para-impactos-administrativos-da-reforma-tributaria.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 GUIA ORIENTATIVO

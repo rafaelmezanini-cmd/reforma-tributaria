@@ -9,7 +9,8 @@ epigrafe: "Portaria MF nº 3074, de 9 de outubro de 2026"
 publicacao: "Publicado(a) no DOU de 09/10/2026, seção 1-B, página 2"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+nota: "Anexo (tabela de alíquotas) substituído pela Portaria MF nº 3.543/2026 — ver portaria-mf-3543-2026.md."
+baixado_em: "2026-12-15"
 ---
 
 # Portaria MF nº 3074, de 9 de outubro de 2026
@@ -17,6 +18,8 @@ baixado_em: "2026-11-25"
 *Publicado(a) no DOU de 09/10/2026, seção 1-B, página 2*
 
 > Divulga as alíquotas da Contribuição sobre Bens e Serviços - CBS incidentes sobre operações com combustíveis, ainda que iniciadas no exterior.
+
+**Histórico:** [Alterado(a) pelo(a) Portaria MF nº 3543, de 30 de novembro de 2026]
 
 O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe confere o art. 87, parágrafo único, inciso II, da Constituição , e da competência que lhe foi delegada pelo Decreto nº 13.133, de 9 de outubro de 2026 , e tendo em vista o disposto no art. 174, caput, incisos I, II e III, alínea "b", e §§ 1º e 2º, e no art. 175 da Lei Complementar nº 214, de 16 de janeiro de 2025 , nos arts. 471 a 478 do Decreto nº 12.955, de 29 de abril de 2026 , e na Portaria Conjunta MF/CGIBS nº 14, de 2 de outubro de 2026 , resolve:
 
@@ -36,7 +39,7 @@ DARIO CARNEVALLI DURIGAN
 
 ANEXO
 
- ALÍQUOTAS ESPECÍFICAS DE COMBUSTÍVEIS (R$/UNIDADE DE MEDIDA)
+ALÍQUOTAS ESPECÍFICAS DE COMBUSTÍVEIS (R$/UNIDADE DE MEDIDA)
 
 Anexo
 

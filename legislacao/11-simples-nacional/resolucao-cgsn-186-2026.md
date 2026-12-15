@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 186, de 9 de abril de 2026"
 publicacao: "Publicado(a) no DOU de 17/04/2026, seção 1, página 63"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Resolução CGSN nº 186, de 9 de abril de 2026

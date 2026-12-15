@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202606/17170454-resolucao-cgibs-n-9-de-10-de-junho-de-2026-altera-o-regimento-procedimental-1.pdf"
 arquivo_original: "originais/cgibs/17170454-resolucao-cgibs-n-9-de-10-de-junho-de-2026-altera-o-regimento-procedimental-1.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS

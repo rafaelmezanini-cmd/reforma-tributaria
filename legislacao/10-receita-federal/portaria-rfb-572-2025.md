@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 572, de 1º de setembro de 2025"
 publicacao: "Publicado(a) no DOU de 08/09/2025, seção 2, página 47"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 572, de 1º de setembro de 2025
@@ -102,7 +102,7 @@ Art. 4º Fica inserida a Seção V-A no Capítulo III da Portaria RFB nº 501, d
 
 "Seção V-A
 
- Das Gerências dos Grupos de Trabalho" (NR)
+Das Gerências dos Grupos de Trabalho" (NR)
 
 Art. 5º
 

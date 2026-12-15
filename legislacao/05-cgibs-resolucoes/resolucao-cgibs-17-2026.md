@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202607/30184100-doc-20260730-wa0034-260730-183903.pdf"
 arquivo_original: "originais/cgibs/30184100-doc-20260730-wa0034-260730-183903.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS — CGIBS

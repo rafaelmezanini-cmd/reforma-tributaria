@@ -5,15 +5,15 @@ categoria: "08-atos-tecnicos-conjuntos"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152654"
 id_ato_receita: 152654
-epigrafe: "Ato Técnico Conjunto RFB / CGIBS nº 1, de 31 de julho de 2026"
+epigrafe: "Ato Técnico Conjunto Sufis / CGIBS nº 1, de 31 de julho de 2026"
 publicacao: "Publicado(a) no DOU de 03/08/2026, seção 1-A, página 3"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202608/01153321-am-ato-tecnico-conjunto-rfb-e-cgibs-ratificacao-nts-dfes-revisao-assinado.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
-# Ato Técnico Conjunto RFB / CGIBS nº 1, de 31 de julho de 2026
+# Ato Técnico Conjunto Sufis / CGIBS nº 1, de 31 de julho de 2026
 
 *Publicado(a) no DOU de 03/08/2026, seção 1-A, página 3*
 
@@ -81,8 +81,8 @@ Art.4º Este ato técnico conjunto entra em vigor e produz efeitos na data de su
 
 ANDREA COSTA CHAVES
 
- Subsecretária de Fiscalização
+Subsecretária de Fiscalização
 
 MIQUÉAS LIBÓRIO DE JESUS
 
- Diretor-Executivo
+Diretor-Executivo

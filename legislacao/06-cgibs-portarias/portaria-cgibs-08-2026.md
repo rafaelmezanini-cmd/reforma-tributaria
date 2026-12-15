@@ -5,7 +5,7 @@ categoria: "06-cgibs-portarias"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202608/17191458-portaria-cgibs-n-8-2026-eleicao-e-a-posse-dos-diretores-da-diretoria-executiva-do-corregedor-geral-e-do-auditor-interno-geral.pdf"
 arquivo_original: "originais/cgibs/17191458-portaria-cgibs-n-8-2026-eleicao-e-a-posse-dos-diretores-da-diretoria-executiva-do-corregedor-geral-e-do-auditor-interno-geral.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 PORTARIA Nº 08/2026

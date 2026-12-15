@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 31/07/2026, seção 1, página 25"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 4, de 30 de julho de 2026
@@ -155,8 +155,8 @@ Art. 3º Este Ato Conjunto entra em vigor na data de sua publicação no Diário
 
 ROBINSON SAKIYAMA BARREIRINHAS
 
- Secretário Especial
+Secretário Especial
 
 FLAVIO CESAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor
+Presidente do Comitê Gestor

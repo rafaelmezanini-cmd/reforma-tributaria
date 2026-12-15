@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 23/12/2025, seção 1, página 222"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 1, de 22 de dezembro de 2025
@@ -85,8 +85,8 @@ Art. 5º Este Ato Conjunto será publicado no Diário Oficial da União e entrar
 
 ROBINSON SAKIYAMA BARREIRINHAS
 
- Secretário Especial da Receita Federal do Brasil
+Secretário Especial da Receita Federal do Brasil
 
 FLÁVIO CÉSAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor do IBS
+Presidente do Comitê Gestor do IBS

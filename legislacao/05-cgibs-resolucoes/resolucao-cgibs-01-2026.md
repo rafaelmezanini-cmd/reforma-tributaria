@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202602/27102250-resoluc-a-o-csibs-n-1-de-23-de-fevereiro-de-2026-assinatura.pdf"
 arquivo_original: "originais/cgibs/27102250-resoluc-a-o-csibs-n-1-de-23-de-fevereiro-de-2026-assinatura.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS

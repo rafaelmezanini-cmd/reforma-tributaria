@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202611/17165820-resoluc-a-o-cgibs-n-20-de-17-de-novembro-de-2026.pdf"
 arquivo_original: "originais/cgibs/17165820-resoluc-a-o-cgibs-n-20-de-17-de-novembro-de-2026.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS

@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 23/09/2026, seção 1-C, página 5"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto Suara / CGIBS nº 5, de 22 de setembro de 2026
@@ -57,16 +57,16 @@ Art. 4º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de s
 
 JORDÃO NÓBRIGA DA SILVA JUNIOR
 
- Subsecretário de Arrecadação, Cadastros e Atendimento Substituto
+Subsecretário de Arrecadação, Cadastros e Atendimento Substituto
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor Executivo do Comitê Gestor do Imposto Sobre Bens e Serviços
+Diretor Executivo do Comitê Gestor do Imposto Sobre Bens e Serviços
 
 ERITON LIMA DE OLIVEIRA
 
- Coordenador-Geral de Arrecadação e Direito Creditório
+Coordenador-Geral de Arrecadação e Direito Creditório
 
 WELLINGTON ALVES DA SILVA SOBRINHO
 
- Diretor de Arrecadação e Cobrança do Comitê Gestor do Imposto Sobre Bens e Serviços
+Diretor de Arrecadação e Cobrança do Comitê Gestor do Imposto Sobre Bens e Serviços

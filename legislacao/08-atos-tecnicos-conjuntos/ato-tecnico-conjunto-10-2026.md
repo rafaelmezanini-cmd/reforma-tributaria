@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 29/10/2026, seção 1-C, página 6"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/30102301-atc-10-vf-assinado-assinado-261030-102245.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto Sufis / CGIBS nº 10, de 28 de outubro de 2026
@@ -77,16 +77,16 @@ Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de s
 
 VANDREIA MOTA ROCHA
 
- Subsecretária de Fiscalização da RFB
+Subsecretária de Fiscalização da RFB
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor-Executivo do CGIBS
+Diretor-Executivo do CGIBS
 
 JULIANO CARDOSO DE SOUZA LAPA
 
- Coordenador-Geral de Fiscalização da RFB
+Coordenador-Geral de Fiscalização da RFB
 
 LUIZ DIAS DE ALENCAR NETO
 
- Diretor de Informações Econômico-Fiscais do CGIBS
+Diretor de Informações Econômico-Fiscais do CGIBS

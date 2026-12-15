@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202607/01163901-resolucao-cgibs-n-11-de-30-de-junho-de-2026-adocao-do-marco-regulatorio-de-licitacoes.pdf"
 arquivo_original: "originais/cgibs/01163901-resolucao-cgibs-n-11-de-30-de-junho-de-2026-adocao-do-marco-regulatorio-de-licitacoes.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS

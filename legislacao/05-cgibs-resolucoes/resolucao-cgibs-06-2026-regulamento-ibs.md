@@ -5,8 +5,8 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf"
 arquivo_original: "originais/cgibs/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf"
-nota: "Alterada pela Resolução CGIBS nº 13/2026 (art. 617 — vigência). Verificar também resoluções posteriores."
-baixado_em: "2026-11-25"
+nota: "Texto original publicado pelo CGIBS (não consolidado). Alterado pela Resolução CGIBS nº 13/2026 (art. 617 — vigência) e pela Resolução CGIBS nº 23/2026 (alterações amplas, de 02/12/2026): sempre conferir esses dois arquivos."
+baixado_em: "2026-12-15"
 ---
 
 RESOLUÇÃO CGIBS Nº 6, DE 30 DE ABRIL DE 2026

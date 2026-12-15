@@ -1,6 +1,6 @@
 ---
 name: reforma-tributaria
-description: Consulta a legislação oficial da Reforma Tributária do consumo (EC 132/2023, LC 214/2025, LC 227/2026, LC 235/2026, MP 1.399/2026, Regulamento da CBS - Decreto 12.955/2026, Regulamento do IBS - Resolução CGIBS 6/2026, resoluções e portarias do Comitê Gestor, atos conjuntos RFB/CGIBS, portarias MF/RFB, resoluções CGSN). Use SEMPRE que o usuário perguntar sobre reforma tributária, IBS, CBS, Imposto Seletivo, Comitê Gestor/CGIBS, split payment, créditos, alíquotas, reduções de alíquota, regimes diferenciados ou específicos, Simples Nacional no IBS/CBS, cashback/devolução personalizada, transição 2026-2033, documentos fiscais (NF-e, NFS-e etc.) com IBS/CBS, obrigações acessórias, compensação de benefícios de ICMS ou qualquer dispositivo dessas normas. As respostas devem ser fundamentadas nos textos e citar artigo e norma.
+description: Consulta a legislação oficial da Reforma Tributária do consumo (EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, LC 235/2026, MP 1.399/2026, Regulamento da CBS - Decreto 12.955/2026 consolidado, Regulamento do IBS - Resolução CGIBS 6/2026 e alterações (Res. 13 e 23/2026), resolução do Senado com a alíquota de referência da CBS 2027, resoluções e portarias do Comitê Gestor, atos conjuntos RFB/CGIBS, portarias MF/RFB, resoluções CGSN). Use SEMPRE que o usuário perguntar sobre reforma tributária, IBS, CBS, Imposto Seletivo, Comitê Gestor/CGIBS, split payment, créditos, alíquotas, reduções de alíquota, regimes diferenciados ou específicos, Simples Nacional no IBS/CBS, cashback/devolução personalizada, transição 2026-2033, documentos fiscais (NF-e, NFS-e etc.) com IBS/CBS, obrigações acessórias, compensação de benefícios de ICMS ou qualquer dispositivo dessas normas. As respostas devem ser fundamentadas nos textos e citar artigo e norma.
 ---
 
 # Consulta à legislação da Reforma Tributária
@@ -19,19 +19,28 @@ skill, quando instalada como pacote): `INDICE.md`, `SUMARIO.md` e a pasta `legis
 3. **Responda citando** norma + dispositivo (ex.: "LC 214/2025, art. 31, § 2º, II"),
    transcrevendo o trecho decisivo quando útil.
 4. **Cruze lei e regulamento**:
-   - CBS: `legislacao/04-decretos/decreto-12955-2026.md` (consolidado).
-   - IBS: `legislacao/05-cgibs-resolucoes/resolucao-cgibs-06-2026-regulamento-ibs.md`
-     (+ Resolução CGIBS 13/2026, que alterou o art. 617 — vigência).
+   - CBS: `legislacao/04-decretos/decreto-12955-2026.md` (consolidado pela Câmara, já com os
+     Decretos 13.075, 13.133 e 13.194/2026 — conferir `texto_atualizado_pela_camara_em`).
+   - IBS: `legislacao/05-cgibs-resolucoes/resolucao-cgibs-06-2026-regulamento-ibs.md` (texto
+     original, NÃO consolidado) + alterações: Resolução CGIBS 13/2026 (art. 617 — vigência) e
+     Resolução CGIBS 23/2026 (alterações amplas de 02/12/2026). Sempre conferir as duas.
    - Os regulamentos trazem entre parênteses o artigo da LC 214 regulamentado, p.ex. "(Art. 64 da LC 214/2025)".
    - Prazos e cronograma de DF-e/obrigações acessórias: `legislacao/07-atos-conjuntos-rfb-cgibs/`
-     (AC 1/2025; AC 4/2026 alterado pelo AC 7/2026) e `legislacao/08-atos-tecnicos-conjuntos/`.
-   - Imposto Seletivo 2027: `legislacao/03-medidas-provisorias/mp-1399-2026.md` (MP em tramitação).
+     (AC 1/2025; AC 4/2026 alterado pelo AC 7/2026; AC 12/2026 = regras de emissão dos 18 DF-e;
+     AC 9 = PNCT 2027; AC 10 = remessas internacionais; AC 11 = valor de mercado de imóveis;
+     AC 13 = atualização monetária pelo IPCA) e `legislacao/08-atos-tecnicos-conjuntos/`.
+   - Alíquota de referência da CBS 2027: `legislacao/13-senado-federal/resolucao-senado-61-2026.md`.
+   - Imposto Seletivo 2027: `legislacao/03-medidas-provisorias/mp-1399-2026.md` (conteúdo
+     incorporado ao PL 6.155/2026, enviado à sanção em 11/12/2026) e
+     `legislacao/01-constituicao/ec-143-2026.md` (ADCT, arts. 126 e 126-A).
    - Simples Nacional: LC 214 (alterações à LC 123), `legislacao/11-simples-nacional/` e
      `legislacao/90-correlatas/lc-123-2006-simples-nacional.md`.
 5. **Vigência**: observe as anotações "(Redação dada pela ...)", "(Revogado pela ...)",
    "(Acrescido pela ...)" e as regras de produção de efeitos (LC 214, art. 544; ADCT, arts. 124
-   a 138; Regulamento do IBS, art. 617; artigos finais do Regulamento da CBS).
-6. **Hierarquia**: CF/ADCT > LC > MP > Decreto/Resolução CGIBS > Atos Conjuntos/Portarias/INs.
+   a 138; Regulamento do IBS, art. 617; artigos finais do Regulamento da CBS). Na CF/ADCT, o campo
+   `atualizado_ate_ec` mostra até qual emenda o texto está consolidado; emendas posteriores
+   (ex.: EC 143/2026) estão em arquivo próprio na pasta `01-constituicao`.
+6. **Hierarquia**: CF/ADCT > LC > MP > Resolução do Senado/Decreto/Resolução CGIBS > Atos Conjuntos/Portarias/INs.
 7. **Não encontrou?** Diga explicitamente que o ponto não consta nos textos do repositório
    (indicando o que foi pesquisado) e que pode haver norma posterior à data-base (`baixado_em`).
    Nunca invente artigos, alíquotas ou datas.

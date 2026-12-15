@@ -34,7 +34,7 @@ li{margin:4px 0}
 """
 
 NOMES = {
-    "01-constituicao": "Constituição e Emenda Constitucional 132/2023",
+    "01-constituicao": "Constituição, ADCT e Emendas Constitucionais (EC 132/2023 e EC 143/2026)",
     "02-leis-complementares": "Leis Complementares",
     "03-medidas-provisorias": "Medidas Provisórias",
     "04-decretos": "Decretos (Regulamento da CBS)",
@@ -46,6 +46,7 @@ NOMES = {
     "10-receita-federal": "Receita Federal",
     "11-simples-nacional": "Simples Nacional (CGSN)",
     "12-guias-orientativos": "Guias orientativos (não normativos)",
+    "13-senado-federal": "Senado Federal (alíquotas de referência)",
     "90-correlatas": "Legislação correlata",
 }
 
@@ -109,6 +110,7 @@ def main():
                 shutil.copy(os.path.join(ROOT, "originais", "camara", f), os.path.join(PAC, "pdfs", f))
         corpo_html = subprocess.run(["pandoc", "-f", "gfm", "-t", "html5", "--wrap=none"], input=corpo,
                                     capture_output=True, text=True, check=True).stdout
+        it = dict(it, titulo=meta.get("titulo") or it["titulo"])
         titulo = html.escape(it["titulo"])
         pagina = (f"<!doctype html><html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
                   f"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{titulo}</title>"

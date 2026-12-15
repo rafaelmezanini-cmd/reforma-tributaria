@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 716, de 12 de agosto de 2026"
 publicacao: "Publicado(a) no DOU de 17/08/2026, seção 1, página 35"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 716, de 12 de agosto de 2026

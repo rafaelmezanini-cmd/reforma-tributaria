@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-11-25. Total: 94 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-15. Total: 113 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -9,9 +9,10 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 
 | Norma | Arquivo | Fonte | Situação |
 |---|---|---|---|
-| Constituição Federal de 1988 — texto atualizado (até EC 141/2026) | [cf-1988-texto-atualizado.md](legislacao/01-constituicao/cf-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20141.html) |  |
-| ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até EC 136/2025) | [adct-1988-texto-atualizado.md](legislacao/01-constituicao/adct-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/constituicao-adct-de-1988_ec-136.html) |  |
+| Constituição Federal de 1988 — texto atualizado (até a EC 142) | [cf-1988-texto-atualizado.md](legislacao/01-constituicao/cf-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20142.pdf) |  |
+| ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até a EC 142) | [adct-1988-texto-atualizado.md](legislacao/01-constituicao/adct-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/Constituicao.ADCT%20de%201988_%20EC%20142.html) |  |
 | Emenda Constitucional nº 132, de 20/12/2023 — Reforma Tributária | [ec-132-2023.md](legislacao/01-constituicao/ec-132-2023.md) | [Câmara](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-norma-pl.html) | Não consta revogação expressa |
+| Emenda Constitucional nº 143, de 11/12/2026 — altera o art. 126 e acrescenta o art. 126-A ao ADCT (transição de 2027: CBS, IPI e início do Imposto Seletivo), entre outros temas | [ec-143-2026.md](legislacao/01-constituicao/ec-143-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-143-11-dezembro-2026-800475-norma-pl.html) | Não consta revogação expressa |
 
 ## Leis Complementares
 
@@ -20,6 +21,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Lei Complementar nº 214, de 16/01/2025 — Institui o IBS, a CBS e o Imposto Seletivo (texto consolidado) | [lc-214-2025.md](legislacao/02-leis-complementares/lc-214-2025.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-norma-pl.html) | Não consta revogação expressa |
 | Lei Complementar nº 227, de 13/01/2026 — Comitê Gestor do IBS, processo administrativo do IBS, distribuição da arrecadação; altera a LC 214 (texto consolidado) | [lc-227-2026.md](legislacao/02-leis-complementares/lc-227-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-norma-pl.html) | Não consta revogação expressa |
 | Lei Complementar nº 235, de 27/08/2026 — Renúncias de receita (choque no mercado de energia); altera os arts. 82 e 174 da LC 214/2025 | [lc-235-2026.md](legislacao/02-leis-complementares/lc-235-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-235-27-agosto-2026-799870-norma-pl.html) | Não consta revogação expressa |
+| Lei Complementar nº 239, de 24/11/2026 — instrumentos de gestão fiscal; altera as LCs 200, 176, 235 e 224 (inclui compensação de créditos de PIS/Cofins com débitos da CBS e limite do regime do art. 106 da LC 214) | [lc-239-2026.md](legislacao/02-leis-complementares/lc-239-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-239-24-novembro-2026-800224-norma-pl.html) | Não consta revogação expressa |
 
 ## Medidas Provisórias
 
@@ -35,6 +37,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Decreto nº 13.075, de 21/07/2026 — Altera o Regulamento da CBS (Decreto 12.955/2026) | [decreto-13075-2026.md](legislacao/04-decretos/decreto-13075-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13075-21-julho-2026-799662-norma-pe.html) | Não consta revogação expressa |
 | Decreto nº 13.133, de 09/10/2026 — Delega ao Ministro da Fazenda a divulgação das alíquotas da CBS sobre combustíveis | [decreto-13133-2026.md](legislacao/04-decretos/decreto-13133-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13133-9-outubro-2026-800049-norma-pe.html) | Não consta revogação expressa |
 | Decreto nº 13.140, de 21/10/2026 — Dispensa de CNPJ e de emissão de DF-e para nanoempreendedor e MEI (aplica o art. 25, IV, do Regulamento da CBS) | [decreto-13140-2026.md](legislacao/04-decretos/decreto-13140-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13140-21-outubro-2026-800072-norma-pe.html) | Não consta revogação expressa |
+| Decreto nº 13.194, de 02/12/2026 — Altera o Regulamento da CBS (Decreto 12.955/2026) | [decreto-13194-2026.md](legislacao/04-decretos/decreto-13194-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13194-2-dezembro-2026-800366-norma-pe.html) | Não consta revogação expressa |
 
 ## Resoluções do Comitê Gestor do IBS (inclui o Regulamento do IBS)
 
@@ -60,6 +63,10 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Resolução CGIBS nº 18, de 15/09/2026 — Ampliação da força de trabalho | [resolucao-cgibs-18-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-18-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202609/15150334-resolucao-cgibs-ampliacao-da-forca-de-trabalho.pdf) |  |
 | Resolução CGIBS nº 19, de 12/11/2026 | [resolucao-cgibs-19-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-19-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/12101846-resolucao-cgibs-n-19-de-12-de-novembro-de-2026.pdf) |  |
 | Resolução CGIBS nº 20, de 17/11/2026 | [resolucao-cgibs-20-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-20-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/17165820-resoluc-a-o-cgibs-n-20-de-17-de-novembro-de-2026.pdf) |  |
+| Resolução CGIBS nº 21, de 30/11/2026 — Altera o Regimento Interno Procedimental e institui a Comissão de Ética | [resolucao-cgibs-21-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-21-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf) |  |
+| Resolução CGIBS nº 22, de 30/11/2026 — Alterações orçamentárias e créditos suplementares (provisória) | [resolucao-cgibs-22-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-22-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf) |  |
+| Resolução CGIBS nº 23, de 02/12/2026 — Altera o Regulamento do IBS (Resolução CGIBS nº 6/2026) | [resolucao-cgibs-23-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-23-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf) |  |
+| Resolução CGIBS nº 24, de 02/12/2026 — Licitações e contratações do CGIBS | [resolucao-cgibs-24-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-24-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf) |  |
 
 ## Portarias do Comitê Gestor do IBS
 
@@ -78,6 +85,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Portaria CGIBS nº 11/2026 | [portaria-cgibs-11-2026.md](legislacao/06-cgibs-portarias/portaria-cgibs-11-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202610/05150102-portaria-cgibs-n-11-2026.pdf) |  |
 | Portaria CGIBS nº 12/2026 | [portaria-cgibs-12-2026.md](legislacao/06-cgibs-portarias/portaria-cgibs-12-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/05150204-portaria-cgibs-n-12-2026.pdf) |  |
 | Portaria CGIBS nº 13/2026 | [portaria-cgibs-13-2026.md](legislacao/06-cgibs-portarias/portaria-cgibs-13-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |  |
+| Portaria CGIBS nº 14/2026 — SIGEF | [portaria-cgibs-14-2026.md](legislacao/06-cgibs-portarias/portaria-cgibs-14-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/01174345-portaria-14-2026-sigef.pdf) |  |
 
 ## Atos Conjuntos RFB/CGIBS
 
@@ -91,6 +99,11 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 6, de 28/08/2026 — Dispensa de inscrição no cadastro com identificação única (CNPJ) | [ato-conjunto-rfb-cgibs-06-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-06-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153216) | vigente |
 | Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 — Altera o Ato Conjunto nº 4 (cronograma dos DF-e) | [ato-conjunto-rfb-cgibs-07-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-07-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154548) | vigente |
 | Ato Conjunto RFB/CGIBS nº 8, de 2026 — Dispensa temporária de CNPJ para pessoa física (até 2028) e TAC | [ato-conjunto-rfb-cgibs-08-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-08-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154689) | vigente |
+| Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026 — Programa Nacional de Conformidade Tributária (PNCT) 2027 | [ato-conjunto-rfb-cgibs-09-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-09-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154826) | vigente |
+| Ato Conjunto RFB/CGIBS nº 10, de 04/12/2026 — Postergação do pagamento da CBS e do IBS na importação por remessa internacional (RTS) | [ato-conjunto-rfb-cgibs-10-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-10-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155001) | vigente |
+| Ato Conjunto RFB/CGIBS nº 11, de 09/12/2026 — Estimativa do valor de mercado de imóveis (redutor de ajuste) | [ato-conjunto-rfb-cgibs-11-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-11-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155072) | vigente |
+| Ato Conjunto RFB/CGIBS nº 12, de 09/12/2026 — Emissão dos documentos fiscais eletrônicos (consolida as regras dos 18 DF-e) | [ato-conjunto-rfb-cgibs-12-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-12-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155101) | vigente |
+| Ato Conjunto RFB/CGIBS nº 13/2026 — Atualização monetária (IPCA) dos valores dos regulamentos da CBS e do IBS | [ato-conjunto-rfb-cgibs-13-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-13-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155113) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -108,6 +121,9 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 | [ato-tecnico-conjunto-10-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-10-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154369) | vigente |
 | Ato Técnico Conjunto Suana/CGIBS nº 11/2026 (Duimp) | [ato-tecnico-conjunto-11-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-11-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154555) | vigente |
 | Ato Técnico Conjunto Suana/CGIBS nº 12/2026 (DIR) | [ato-tecnico-conjunto-12-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-12-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154556) | vigente |
+| Ato Técnico Conjunto RFB/CGIBS nº 13/2026 (DF-e, NFS-e e DeRE) | [ato-tecnico-conjunto-13-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-13-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154819) | vigente |
+| Ato Técnico Conjunto RFB/CGIBS nº 14/2026 | [ato-tecnico-conjunto-14-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-14-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154934) | vigente |
+| Ato Técnico Conjunto RFB/CGIBS nº 15/2026 (NFS-e) | [ato-tecnico-conjunto-15-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-15-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155075) | vigente |
 
 ## Ministério da Fazenda (Portarias e Portarias Conjuntas MF/CGIBS)
 
@@ -120,6 +136,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Portaria MF nº 1.398/2026 — Altera o Regimento Interno do CARF (competência para julgar CBS e Imposto Seletivo) | [portaria-mf-1398-2026.md](legislacao/09-ministerio-da-fazenda/portaria-mf-1398-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151362) | vigente |
 | Portaria MF nº 34/2024 — Programa de Assessoramento Técnico à Implementação da Reforma (PAT-RTC) | [portaria-mf-34-2024.md](legislacao/09-ministerio-da-fazenda/portaria-mf-34-2024.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135658) | vigente |
 | Portaria MF nº 1.577/2024 — PAT-RTC 2 (segunda fase) | [portaria-mf-1577-2024.md](legislacao/09-ministerio-da-fazenda/portaria-mf-1577-2024.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140816) | vigente |
+| Portaria MF nº 3.543, de 30/11/2026 — Substitui o Anexo da Portaria MF nº 3.074/2026 (alíquotas da CBS sobre combustíveis) | [portaria-mf-3543-2026.md](legislacao/09-ministerio-da-fazenda/portaria-mf-3543-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154804) | vigente |
 
 ## Receita Federal (Portarias, INs, ADI)
 
@@ -138,6 +155,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | IN RFB nº 2.345/2026 — Adequa o Comprovante de Inscrição do CNPJ às alterações do cadastro | [in-rfb-2345-2026.md](legislacao/10-receita-federal/in-rfb-2345-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153688) | vigente |
 | ADI RFB nº 2/2026 — Aplicação do art. 173 da LC 227/2026 (prazos processuais do Decreto 70.235/1972) | [adi-rfb-02-2026.md](legislacao/10-receita-federal/adi-rfb-02-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149140) | vigente |
 | Portaria Cotec nº 342/2026 — Publicação no GitHub das Calculadoras de Tributos (Regime Regular e Simples) e DANFSe Service | [portaria-cotec-342-2026.md](legislacao/10-receita-federal/portaria-cotec-342-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154581) | vigente |
+| Instrução Normativa RFB nº 2.355/2026 — Altera a IN RFB 2.055/2021 (restituição, compensação e ressarcimento) para a CBS | [in-rfb-2355-2026.md](legislacao/10-receita-federal/in-rfb-2355-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155086) | vigente |
 
 ## Simples Nacional (CGSN) — opção pelo regime regular do IBS/CBS
 
@@ -154,6 +172,12 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Norma | Arquivo | Fonte | Situação |
 |---|---|---|---|
 | CGIBS — Guia Orientativo para Impactos Administrativos da Reforma Tributária (material orientativo, não normativo) | [guia-cgibs-impactos-administrativos.md](legislacao/12-guias-orientativos/guia-cgibs-impactos-administrativos.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202606/19141509-cgibs-guia-orientativo-para-impactos-administrativos-da-reforma-tributaria.pdf) |  |
+
+## Senado Federal (Resoluções — alíquotas de referência)
+
+| Norma | Arquivo | Fonte | Situação |
+|---|---|---|---|
+| Resolução do Senado Federal nº 61, de 10/12/2026 — Alíquota de referência da CBS para 2027 e redutor nas compras governamentais | [resolucao-senado-61-2026.md](legislacao/13-senado-federal/resolucao-senado-61-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-norma-pl.html) | Não consta revogação expressa |
 
 ## Legislação correlata
 

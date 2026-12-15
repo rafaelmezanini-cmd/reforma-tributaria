@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 3089, de 16 de outubro de 2026"
 publicacao: "Publicado(a) no DOU de 19/10/2026, seção 1, página 104"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria MF nº 3089, de 16 de outubro de 2026

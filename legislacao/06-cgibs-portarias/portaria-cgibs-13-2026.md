@@ -5,7 +5,7 @@ categoria: "06-cgibs-portarias"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf"
 arquivo_original: "originais/cgibs/23114620-portaria-cgibs-n-13-2026.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 PORTARIA CGIBS Nº 13/2026, DE 23 DE NOVEMBRO DE 2026

@@ -7,20 +7,24 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 - **Índice completo:** [`INDICE.md`](INDICE.md)
 - **Sumário estrutural** (Livros/Títulos/Capítulos/Seções → artigos): [`SUMARIO.md`](SUMARIO.md)
 - **Textos:** pasta [`legislacao/`](legislacao/) · **Originais (HTML/PDF/JSON):** pasta [`originais/`](originais/)
+- **Histórico de atualizações:** [`ATUALIZACOES.md`](ATUALIZACOES.md)
 
 ## Principais normas
 
 | Norma | Conteúdo |
 |---|---|
 | EC 132/2023 | Reforma do Sistema Tributário Nacional (arts. 153, VIII; 156-A; 156-B; 195, V da CF; arts. 124–138 do ADCT) |
+| EC 143/2026 | Altera o art. 126 e acrescenta o art. 126-A ao ADCT (2027: cobrança da CBS; IS só a partir da produção de efeitos das alíquotas fixadas em lei, com IPI mantido até lá), entre outros temas |
 | LC 214/2025 (consolidada) | Institui IBS, CBS e Imposto Seletivo |
 | LC 227/2026 (consolidada) | Comitê Gestor do IBS, processo administrativo do IBS, distribuição da arrecadação; altera a LC 214 |
 | LC 235/2026 | Altera os arts. 82 e 174 da LC 214 |
-| MP 1.399/2026 | Alíquotas do Imposto Seletivo para 2027 (em tramitação) |
-| Decreto 12.955/2026 (consolidado) | Regulamento da CBS (alterado pelos Decretos 13.075/2026 e 13.133/2026) |
-| Resolução CGIBS 6/2026 | Regulamento do IBS (art. 617 alterado pela Resolução CGIBS 13/2026) |
-| Atos Conjuntos RFB/CGIBS 1/2025 a 8/2026 | Obrigações acessórias 2026, cronograma dos DF-e, cadastro, conformidade |
-| Atos Técnicos Conjuntos 1 a 12/2026 | Notas técnicas dos DF-e, split payment, DeRE, Duimp etc. |
+| LC 239/2026 | Gestão fiscal; compensação de créditos de PIS/Cofins com débitos da CBS; limite do regime do art. 106 da LC 214 |
+| MP 1.399/2026 | Alíquotas do Imposto Seletivo para 2027 (incorporada ao PL 6.155/2026, enviado à sanção em 11/12/2026) |
+| Decreto 12.955/2026 (consolidado) | Regulamento da CBS (alterado pelos Decretos 13.075, 13.133 e 13.194/2026) |
+| Resolução CGIBS 6/2026 | Regulamento do IBS (alterado pelas Resoluções CGIBS 13/2026 e 23/2026) |
+| Resolução do Senado 61/2026 | Alíquota de referência da CBS para 2027 (10,5%) e redutor das compras governamentais |
+| Atos Conjuntos RFB/CGIBS 1/2025 a 13/2026 | Obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA |
+| Atos Técnicos Conjuntos 1 a 15/2026 | Notas técnicas dos DF-e, split payment, DeRE, Duimp, NFS-e etc. |
 | Portarias MF/CGIBS, MF, RFB; Resoluções CGSN | Metodologia de alíquotas, CBS sobre combustíveis, piloto RTC-CBS, Simples Nacional |
 
 ## Fontes
@@ -40,10 +44,14 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 Requisitos: `python3`, `pandoc`, `pdftotext` (poppler-utils), `python3-bs4`, `markdownify`.
 
 ```bash
-python3 -I scripts/atualizar.py --descobrir   # procura atos novos no CGIBS e na Receita
-python3 -I scripts/atualizar.py               # baixa e reconverte tudo
+bash scripts/rotina_diaria.sh                 # rotina diária: descoberta + atualização + pacotes
+python3 -I scripts/atualizar.py --descobrir   # procura atos novos (CGIBS, Receita, Senado, Câmara)
+python3 -I scripts/atualizar.py               # baixa tudo de novo; só regrava os textos que mudaram
 ```
 
-Novas normas: acrescente ao `scripts/catalogo.json` e rode o script. Para usar como skill no
-claude.ai, gere o pacote com `bash scripts/empacotar_skill.sh` e envie o `.zip` na área de
-Skills das configurações do claude.ai.
+Uma rotina agendada roda a atualização todo dia, pesquisa na web normas que as fontes
+automáticas não pegam e registra o resultado em `ATUALIZACOES.md`.
+
+Novas normas: acrescente ao `scripts/catalogo.json` e rode o script. Atos analisados e deixados de
+fora ficam em `scripts/ignorados.json`. Para usar como skill no claude.ai, gere o pacote com
+`bash scripts/empacotar_skill.sh` e envie o `.zip` na área de Skills das configurações do claude.ai.

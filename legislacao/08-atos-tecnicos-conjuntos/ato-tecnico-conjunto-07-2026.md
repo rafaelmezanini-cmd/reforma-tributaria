@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 01/10/2026, seção 1-A, página 1"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/01120218-nfse-e-nfsevia-atc-rfb-sufis-cgibs-diretoria-executiva-n-7-de-28-de-setembro-de-2026.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto Sufis / CGIBS nº 7, de 28 de setembro de 2026
@@ -43,16 +43,16 @@ Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de s
 
 PAULO CIRILO SANTOS MENDES
 
- Subsecretário de Fiscalização Substituto
+Subsecretário de Fiscalização Substituto
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor Executivo do Comitê Gestor do Imposto sobre Bens e Serviços
+Diretor Executivo do Comitê Gestor do Imposto sobre Bens e Serviços
 
 JULIANO CARDOSO DE SOUZA LAPA
 
- Coordenador-Geral de Fiscalização da Secretaria Especial da Receita Federal do Brasil
+Coordenador-Geral de Fiscalização da Secretaria Especial da Receita Federal do Brasil
 
 LUIZ DIAS DE ALENCAR NETO
 
- Diretor de Informações Econômico-Fiscais do Comitê Gestor do Imposto sobre Bens e Serviços
+Diretor de Informações Econômico-Fiscais do Comitê Gestor do Imposto sobre Bens e Serviços

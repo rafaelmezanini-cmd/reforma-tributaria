@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 763, de 19 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 23/11/2026, seção 1, página 100"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 763, de 19 de novembro de 2026
@@ -44,7 +44,7 @@ Art. 3º O Piloto RTC-CBS será desenvolvido em conjunto com o Serviço Federal 
 
 #### CAPÍTULO II
 
- DA PARTICIPAÇÃO E DO ACESSO AO PILOTO
+DA PARTICIPAÇÃO E DO ACESSO AO PILOTO
 
 Art. 4º Poderão participar do Piloto RTC-CBS as pessoas jurídicas inscritas no Cadastro Nacional da Pessoa Jurídica - CNPJ, independentemente de indicação por entidades representativas ou de relacionamento prévio com a Secretaria Especial da Receita Federal do Brasil.
 
@@ -72,7 +72,7 @@ Art. 7º A participação no Piloto RTC-CBS poderá ser encerrada a qualquer tem
 
 #### CAPÍTULO III
 
- DA UTILIZAÇÃO DO AMBIENTE
+DA UTILIZAÇÃO DO AMBIENTE
 
 Art. 8º A utilização do ambiente do Piloto RTC-CBS deverá observar os limites técnicos e operacionais estabelecidos pela Secretaria Especial da Receita Federal do Brasil, com vistas a preservar o desempenho, a estabilidade, a segurança e a disponibilidade dos serviços.
 

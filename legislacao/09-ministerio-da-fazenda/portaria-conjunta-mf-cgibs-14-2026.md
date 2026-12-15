@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 05/10/2026, seção 1, página 50"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/07163240-sei-mgi-64901753-portaria-conjunta.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria Conjunta MF / CGIBS nº 14, de 2 de outubro de 2026
@@ -25,7 +25,7 @@ RESOLVEM:
 
 #### CAPÍTULO I
 
- DAS DISPOSIÇÕES PRELIMINARES
+DAS DISPOSIÇÕES PRELIMINARES
 
 Art. 1º Este Ato Conjunto aprova a metodologia de cálculo da carga tributária para a fixação das alíquotas do IBS e da CBS incidentes sobre os combustíveis relacionados no art. 172 da Lei Complementar nº 214, de 16 de janeiro de 2025 , e no art. 259 dos Regulamentos do IBS e da CBS.
 
@@ -69,7 +69,7 @@ VII - exercício-base: o período de julho de 2025 a junho de 2026, para a CBS, 
 
 #### CAPÍTULO II
 
- DA CARGA TRIBUTÁRIA DE REFERÊNCIA DA CBS
+DA CARGA TRIBUTÁRIA DE REFERÊNCIA DA CBS
 
 Art. 3º As alíquotas da CBS para 2027 serão fixadas de forma a não exceder, para cada combustível, a soma da carga tributária direta e da carga tributária indireta de referência, calculadas e reajustadas nos termos deste Capítulo.
 
@@ -95,7 +95,7 @@ Art. 6º Para os anos subsequentes a 2027, as alíquotas da CBS serão fixadas d
 
 #### CAPÍTULO III
 
- DA CARGA TRIBUTÁRIA DE REFERÊNCIA DO IBS
+DA CARGA TRIBUTÁRIA DE REFERÊNCIA DO IBS
 
 Art. 7º As alíquotas do IBS serão fixadas de forma a não exceder, para cada combustível, os seguintes percentuais da soma da carga tributária direta e da carga tributária indireta de referência calculadas e reajustadas nos termos deste Capítulo:
 
@@ -137,7 +137,7 @@ Art. 11. A alíquota do IBS resultante será distribuída entre a alíquota esta
 
 #### CAPÍTULO IV
 
- DOS BIOCOMBUSTÍVEIS E DO HIDROGÊNIO DE BAIXA EMISSÃO DE CARBONO
+DOS BIOCOMBUSTÍVEIS E DO HIDROGÊNIO DE BAIXA EMISSÃO DE CARBONO
 
 Art. 12. Na fixação das alíquotas, será assegurada aos biocombustíveis e ao hidrogênio de baixa emissão de carbono tributação inferior à incidente sobre os combustíveis fósseis, de forma a garantir o diferencial competitivo estabelecido no art. 225, § 1º, inciso VIII, da Constituição Federal , observado que as alíquotas incidentes sobre os biocombustíveis não poderão ser inferiores a 40% (quarenta por cento) nem exceder a 90% (noventa por cento) da alíquota do combustível fóssil de comparação.
 
@@ -167,7 +167,7 @@ II - nos anos-calendário posteriores, atualizado conforme a sistemática de rea
 
 #### CAPÍTULO V
 
- DA APURAÇÃO E DAS FONTES DE DADOS
+DA APURAÇÃO E DAS FONTES DE DADOS
 
 Art. 15. Os cálculos para a fixação das alíquotas, com base na metodologia referida por este Ato Conjunto, serão realizados, para a CBS, pela RFB e, para o IBS, pelo CGIBS.
 
@@ -177,7 +177,7 @@ Art. 16. A União, os Estados, o Distrito Federal e os Municípios fornecerão a
 
 #### CAPÍTULO VI
 
- DO CALENDÁRIO E DAS DISPOSIÇÕES FINAIS
+DO CALENDÁRIO E DAS DISPOSIÇÕES FINAIS
 
 Art. 17. As alíquotas serão fixadas e reajustadas no ano anterior ao de sua vigência e divulgadas, preferencialmente, até 30 de setembro de cada ano, observada, para a majoração, a anterioridade prevista pelo art. 150, caput, inciso III, alínea "c", e art. 195, § 6º, da Constituição Federal .
 
@@ -185,8 +185,8 @@ Art. 18. Este Ato Conjunto entra em vigor na data de sua publicação no Diário
 
 DARIO CARNEVALLI DURIGAN
 
- Ministro de Estado da Fazenda
+Ministro de Estado da Fazenda
 
 FLAVIO CESAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor do Imposto sobre Bens e Serviços
+Presidente do Comitê Gestor do Imposto sobre Bens e Serviços

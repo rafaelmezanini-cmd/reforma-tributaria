@@ -5,7 +5,7 @@ categoria: "05-cgibs-resolucoes"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202607/31145053-resoluc-ao-cgibs-n-15-de-29-de-julho-de-2026-proposta-orc-amenta-ria-cgibs-2027.pdf"
 arquivo_original: "originais/cgibs/31145053-resoluc-ao-cgibs-n-15-de-29-de-julho-de-2026-proposta-orc-amenta-ria-cgibs-2027.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS

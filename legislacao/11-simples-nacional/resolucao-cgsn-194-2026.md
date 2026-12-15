@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 194, de 25 de setembro de 2026"
 publicacao: "Publicado(a) no DOU de 28/09/2026, seção 1-C, página 8"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Resolução CGSN nº 194, de 25 de setembro de 2026

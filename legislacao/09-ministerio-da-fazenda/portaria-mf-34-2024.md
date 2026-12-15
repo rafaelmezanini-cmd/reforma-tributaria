@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 34, de 11 de janeiro de 2024"
 publicacao: "Publicado(a) no DOU de 12/01/2024, seção 1, página 18"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria MF nº 34, de 11 de janeiro de 2024
@@ -22,7 +22,7 @@ O MINISTRO DE ESTADO DA FAZENDA substituto, no uso da atribuição que lhe confe
 
 #### CAPÍTULO I
 
- DA INSTITUIÇÃO DO PAT-RTC
+DA INSTITUIÇÃO DO PAT-RTC
 
 Art. 1º Fica instituído, no âmbito do Ministério da Fazenda, o Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo (PAT-RTC).
 
@@ -46,7 +46,7 @@ III - Grupos Técnicos.
 
 #### CAPÍTULO II
 
- DA COMISSÃO DE SISTEMATIZAÇÃO
+DA COMISSÃO DE SISTEMATIZAÇÃO
 
 Art. 2º Compete à Comissão de Sistematização, instância máxima do PAT-RTC:
 
@@ -98,7 +98,7 @@ II - um pela Frente Nacional de Prefeitas e Prefeitos.
 
 #### CAPÍTULO III
 
- DO GRUPO DE ANÁLISE JURÍDICA
+DO GRUPO DE ANÁLISE JURÍDICA
 
 Art. 4º Compete ao Grupo de Análise Jurídica:
 
@@ -136,7 +136,7 @@ II - dois pela Frente Nacional de Prefeitas e Prefeitos.
 
 #### CAPÍTULO IV
 
- DOS GRUPOS TÉCNICOS
+DOS GRUPOS TÉCNICOS
 
 Art. 6º. Ficam instituídos os seguintes Grupos Técnicos, no âmbito do PAT-RTC:
 
@@ -282,7 +282,7 @@ Art. 10. Os integrantes do Grupo de Análise Jurídica, de forma a propiciar mel
 
 #### CAPÍTULO V
 
- DISPOSIÇÕES FINAIS
+DISPOSIÇÕES FINAIS
 
 Art. 11. A participação de membros de órgãos não vinculados ao Ministério da Fazenda, nos termos desta Portaria, terá o caráter de convite.
 

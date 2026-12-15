@@ -5,7 +5,7 @@ categoria: "06-cgibs-portarias"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202606/29131357-portaria-cgibs-n-4-2026.pdf"
 arquivo_original: "originais/cgibs/29131357-portaria-cgibs-n-4-2026.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 PORTARIA Nº 04/2026

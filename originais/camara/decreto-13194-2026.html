@@ -1,0 +1,855 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br">
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="apple-itunes-app" content="app-id=1049343067" />
+    <meta name="google-play-app" content="app-id=br.leg.camara.infolegmovel" />
+    <script>
+      (function () {
+        let initialized = false;
+        let loading = false;
+
+        function ensureBody(callback) {
+          if (document.body) {
+            callback();
+          } else {
+            setTimeout(() => ensureBody(callback), 50);
+          }
+        }
+
+        function loadScript() {
+          if (loading || window.VLibras) return;
+          loading = true;
+
+          ensureBody(() => {
+            const s = document.createElement("script");
+            s.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
+            s.onload = initVLibras;
+            document.body.appendChild(s);
+          });
+        }
+
+        function initVLibras() {
+          if (initialized || !window.VLibras) return;
+
+          ensureBody(() => {
+            if (!document.querySelector("[vw]")) {
+              const container = document.createElement("div");
+              container.innerHTML = `
+              <div vw class="enabled">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                  <div class="vw-plugin-top-wrapper"></div>
+                </div>
+              </div>
+            `;
+              document.body.appendChild(container);
+            }
+
+            (new window.VLibras.Widget(
+              "https://vlibras.gov.br/app",
+              "https://vlibras.gov.br/config/camara.json",
+            ),
+              $("body").append(
+                '<aside><div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div></aside>',
+              ));
+            initialized = true;
+
+            injectCSS();
+            if (!window.location.pathname.includes("/comissoes")) {
+              bindButton();
+            }
+          });
+        }
+
+        function injectCSS() {
+          if (document.getElementById("vlibras-style")) return;
+          const style = document.createElement("style");
+          style.id = "vlibras-style";
+          style.innerHTML = `
+          [vw-access-button] { display: none !important; }
+          div[vw] { z-index: 999999 !important; }
+        `;
+          document.head.appendChild(style);
+        }
+
+        function bindButton() {
+          const btn = document.getElementById("meu-botao-vlibras");
+          if (!btn) {
+            setTimeout(bindButton, 300);
+            return;
+          }
+
+          btn.onclick = function (e) {
+            e.preventDefault();
+            const original = document.querySelector("[vw-access-button]");
+            if (original) original.click();
+          };
+        }
+
+        // OBSERVA MUTA&#199;&#213;ES DO DOM (ESSENCIAL NO PLONE)
+        const observer = new MutationObserver(() => {
+          if (!document.querySelector("[vw]") && !initialized) {
+            loadScript();
+          }
+        });
+
+        observer.observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+
+        window.addEventListener("load", loadScript);
+      })();
+    </script>
+
+    <title>Portal da Câmara dos Deputados</title>
+  <style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/member-cachekey-46bb2e0fc9968a457e63f356c0ff3900.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/portlets-cachekey-8a45f49b338591ae0c9c8a91f261dc78.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/deprecated-cachekey-32595b622b36f2eee9478f07796d4f67.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/resourceplone.app.discussion.stylesheetsdiscussion-cachekey-5b23f388acd88bdb65020b51a5a278fb.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/elements-cachekey-57e40a70bd8192a6f63782abff5c2748.css);</style><style type="text/css" media="all">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/ploneCustom-cachekey-7fb44e17264e070fccf4e31d9f2ada1c.css);</style><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/themecamara.leg.viradadigitalcsslibsbootstrap-datetimepicker.min-cachekey-ab2d257c1b49d2d194633e2ecb4564a2.css" /><link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" /><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/++theme++camara.leg.viradadigital/css/all.min.css" /><link rel="apple-touch-icon" sizes="180x180" href="https://www.camara.leg.br/tema/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="https://www.camara.leg.br/tema/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="https://www.camara.leg.br/tema/favicon-16x16.png" /><link rel="manifest" href="https://www.camara.leg.br/tema/site.webmanifest" /><link rel="mask-icon" href="https://www.camara.leg.br/tema/safari-pinned-tab.svg" color="#009e49" /><link rel="search" href="http://www2.camara.leg.br/busca-geral" title="Buscar neste site" /><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/resourceplone.app.jquery-cachekey-3fa72abea58e1799bd3b0bc237335d45.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/styleswitcher-cachekey-9178d2d1bc80488214ac8d40a46c7bdf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/impressaoIframes-cachekey-7de901cf3c737563606c12fa53b7a321.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/GoogleAnalyticsTracker.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/kss-bbb-cachekey-df10a37e7aa4176c3b122c2e3b0ee128.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/inline_validation-cachekey-35d4d75a94cdb17b403a636871dd92cb.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsbootstrap.min-cachekey-c15df71e2ec454087fe4c4eab0ce9d3e.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment.min-cachekey-860514b918ea422f7e82fa48125015c4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment-pt-br-cachekey-0aafba4fb000126f1ed0f6701186de00.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsbootstrap-datetimepicker.min-cachekey-fac2884b384d9c99236b26d0746facc4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsjquery.maskedinput.min-cachekey-e2f8b2523378532cc132594675b6dc6f.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsacoes-tema-cachekey-a0084cf69f1785571a18f6a58a4986ac.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljscorrecoes-bootstrap-tema-cachekey-bd4c19550531506aa59d8b0aa7e8d6c5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitalvendorjquery.mmenu.all-cachekey-f0e297313e30d6b2b2c2588ef23b5ef2.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsvd_correcoes-cachekey-52a3614631388ad9e07bf35264bc73d5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsmmenu-correcoes-cachekey-8e45cc1e451978774afbfe2f5f1e95cf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsselecao-idioma-cachekey-998dbb210e1353a5d7f94011740ee16c.js"></script><meta name="msapplication-TileColor" content="#00a300" /><meta name="msapplication-TileImage" content="https://www.camara.leg.br/tema/mstile-144x144.png" /><meta name="theme-color" content="#009e49" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><link rel="canonical" href="" /><script type="text/javascript">
+          $("link[rel='canonical']").attr("href", window.location.href);
+        </script>
+
+
+
+
+
+
+
+<title>DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026 - Publicação Original - Portal Câmara dos Deputados</title>
+
+<meta name="description" content="Publicação de Decreto: Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS." />
+
+<!-- CSS do portal-tema: necessário para o botão de compartilhamento -->
+<link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" />
+
+<!-- Coloque aqui sua referência ao CSS local -->
+<link rel="stylesheet" type="text/css" href="../../../_css/legislacao-v1.css" />
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T3NRZN7V');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Coloque aqui seu javascript -->
+<!-- script type="text/javascript" src="caminho-e-nome-do-arquivo.js"></script -->
+
+</head>
+<body>
+    <header class="l-cabecalho-portal" role="banner" id="portal-header">
+        <ul aria-label="Acesso direto" class="acesso-direto">
+          <!-- Links para saltar diretamente para &#225;reas importantes da p&#225;gina accesskey 2 = conte&#250;do e 3 = navega&#231;&#227;o -->
+          <li>
+            <a class="acesso-direto__link" href="#main-content" accesskey="2">Ir ao conteúdo</a>
+          </li>
+          <li>
+            <a class="acesso-direto__link" href="#main-nav" accesskey="3">Ir à navegação principal</a>
+          </li>
+        </ul>
+
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            Voc&#234; est&#225; usando um navegador <strong>defasado</strong>. Por favor,
+            <a href="https://browsehappy.com/">atualize seu navegador</a> para
+            melhorar sua experi&#234;ncia e sua seguran&#231;a.
+          </p>
+        <![endif]-->
+
+        <div class="nav-top">
+          <div class="container nav-top--container">
+            <a href="https://www2.camara.leg.br" class="logo-camara" accesskey="1"><span class="sr-only">Página inicial</span></a>
+
+            <div class="nav-top__palacio"></div>
+
+            <div class="nav-top__menu-superior">
+              <ul aria-label="Ferramentas de apoio" class="links-apoio">
+                <li class="links-apoio__item links-apoio__item--vlibras">
+                  <a id="meu-botao-vlibras" href="javascript:void(0);">
+                    <span>
+                      <img src="https://www.camara.leg.br/tema/assets/images/ico-vlibras-branco.png" alt="Ativar VLibras" width="28px" height="30px" />
+                    </span>
+                  </a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--acessibilidade">
+                  <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--faleconosco">
+                  <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+                </li>
+              </ul>
+
+              <ul class="orgaos-parceiros" aria-label="Órgãos parceiros">
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--congresso">
+                  <a href="http://www.congressonacional.leg.br"><span>Congresso</span></a>
+                </li>
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--senado">
+                  <a href="http://www.senado.leg.br"><span>Senado</span></a>
+                </li>
+              </ul>
+
+              <div class="lista-idiomas">
+                <button class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                  <span class="botao-idioma-topo__sigla">PT</span>
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-right l-lista-idiomas" aria-label="Idioma">
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">English</span>
+                      <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                  </li>
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">Español</span>
+                      <span class="idioma-topo__sigla">ES</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="home-camara-menu">
+    <nav class="menu-global navbar navbar-expand-lg" role="navigation" aria-label="Navegação principal" id="menuglobal">
+      <div class="container menu-global--container">
+      
+
+        <a href="https://www.camara.leg.br" class="logo-camara" accesskey="1">
+          <span class="sr-only">Página inicial</span>
+        </a>
+
+      
+        
+        <!-- icone menu -->
+        <button class="menu-global--btnmenu navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarportal" aria-controls="navbarportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="menu-global--icon"></span>
+        </button>
+
+        <!-- icone busca -->
+        <button class="menu-global--btnsearch" type="button" data-toggle="collapse" data-target="#buscaportal" aria-controls="buscaportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="fa fa-search"></span>
+        </button>
+
+        <div class="navbar-collapse hidden-sm hidden-md hidden-xs" id="navbarportal">
+          <ul title="Navegação Principal" id="main-nav" class="navbar-nav">
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-temas nav-link dropdown-toggle" id="temas">Assuntos</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="temas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/agropecuaria">Agropecuária</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/cidades-e-transportes">Cidades e transportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/ciencia-tecnologia-e-comunicacoes">Ciência, tecnologia e comunicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/consumidor">Consumidor</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/direitos-humanos">Direitos humanos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/economia">Economia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/educacao-cultura-e-esportes">Educação, cultura e esportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/meio-ambiente-e-energia">Meio ambiente e energia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/politica-e-administracao-publica">Política e administração pública</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/relacoes-exteriores">Relações exteriores</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/saude">Saúde</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/seguranca">Segurança</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/trabalho-previdencia-e-assistencia">Trabalho, previdência e assistência</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-institucional nav-link dropdown-toggle" id="institucional">Institucional</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="institucional">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/agenda">Agenda</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/servicos-ao-cidadao">Serviços</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/estruturaadm/mesa/presidencia">Presidência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/biblioteca-e-publicacoes/">Biblioteca e publicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/escola-da-camara/">Escola da Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/papel-e-estrutura/">Papel e estrutura</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/historia-e-arquivo/">História e arquivo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/visiteacamara">Visite</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-deputados nav-link dropdown-toggle" id="deputados">Deputados</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="deputados">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/quem-sao">Quem são</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/liderancas-e-bancadas-partidarias">Lideranças e bancadas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/deputados/frentes-e-grupos-parlamentares">Frentes e grupos parlamentares</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-atvlegislativa nav-link dropdown-toggle" id="atvlegislativa">Atividade Legislativa</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="atvlegislativa">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada">Propostas legislativas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/plenario">Plenário</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comissoes">Comissões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/sessoesereunioes">Sessões e reuniões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas">Estudos legislativos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/orcamento-da-uniao">Orçamento da União</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/legislacao">Legislação</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/entenda-o-processo-legislativo/">Entenda o processo legislativo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/participe">Participe</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-comunicacao nav-link dropdown-toggle" id="comunicacao">Comunicação</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="comunicacao">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/noticias">Agência Câmara de Notícias</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/radio">Rádio Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/tv">TV Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/banco-imagens">Banco de Imagens</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assessoria-de-imprensa">Assessoria de Imprensa</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comprove">Comprove uma notícia</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-transprestcontas nav-link dropdown-toggle" id="transprestcontas">Transparência e prestação de contas</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="transprestcontas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/transparencia/">Transparência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/prestacao-de-contas">Prestação de contas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://dadosabertos.camara.leg.br/">Dados abertos</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+          </ul>
+          <div class="outras-opcoes-menu-usuario hidden-md hidden-lg">
+            <ul aria-label="Ferramentas de apoio" class="links-apoio links-apoio--menu-mobile">
+              <li class="links-apoio__item links-apoio__item--acessibilidade">
+                <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+              </li>
+              <li class="links-apoio__item links-apoio__item--faleconosco">
+                <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+              </li>
+            </ul>
+          </div>
+          <div class="lista-idiomas hidden-md hidden-lg">
+            <button id="botao-idioma-topo" class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                <span class="botao-idioma-topo__sigla">PT</span>
+            </button>
+        
+            <ul class="dropdown-menu-right l-lista-idiomas " aria-label="Idioma">
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">English</span>
+                        <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                </li>
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">Español</span>
+                        <span class="idioma-topo__sigla">ES</span>            
+                    </a>
+                </li>
+            </ul>
+        </div>
+        </div>
+
+
+        <div class="collapse box-search" id="buscaportal">
+          <form role="search" accesskey="4" class="box-search__busca form-inline" action="https://www.camara.leg.br/busca-geral">
+            <label for="termo" class="sr-only box-search__label">Pesquise no Portal da Câmara</label>
+            <input class="form-control box-search__campo" type="search" name="termo" id="termo" placeholder="Buscar" aria-label="Search" />
+          </form>
+        </div>
+      </div>
+    </nav>
+  </div>
+      </header>
+
+    <div class="breadcrumbs-marcacao">
+        <div class="container">
+            <nav aria-label="Onde estou">
+                <ol class="breadcrumb portal-breadcrumbs">
+                    <li class="breadcrumb-item"><a href="//www.camara.leg.br">Início</a></li>
+                    
+	<li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa'>Atividade Legislativa</a></li>
+    <li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa/legislacao'>Legislação</a></li>
+
+                    <li class="breadcrumb-item active" aria-current="page">Esta página</li>
+                </ol>
+            </nav>
+        </div>
+        
+        <div class="container-fluid p-0">
+            <div id="menu-secoes-internas" class="menu-secoes-internass">
+                <div id="portal-mainsection">
+                    <div class="l-identificacao-landing">
+                        <div class="container">
+                            <h1 class="titulo-landing">Legislação</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="marcacao-conteudo-portal" class="conteudo-portal container nopadding-right nopadding-left">
+        <div class="coluna-centro col-md-12">
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3NRZN7V"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="portal-column-content">
+	<div id="portal-content-wrapper">
+		<div class="documentContent">
+			<div id="content">
+	
+				<h2 class="documentFirstHeading">Legislação Informatizada - DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026 - Publicação Original</h2>
+
+			<div class="g-contexto-compartilhamento g-contexto-compartilhamento--extendido g-impressao">
+				<!-- Elemento propositalmente vazio, preenchido pelo JS de compartilhamento do portal -->
+			</div>
+				<div class="vejaTambem">
+			    	<p>Veja também:</p>
+			    	<ul>
+                                    <li>
+                                        <a href="decreto-13194-2-dezembro-2026-800366-norma-pe.html">Dados da Norma</a>
+                                    </li>
+                                </ul>
+			    </div>	
+                                
+
+					<h1>DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026</h1>
+				
+				<div class="textoNorma">
+				
+						<p class="ementa">
+							Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS.
+						</p>
+				
+						<div class="texto">
+							<P><STRONG>&nbsp;&nbsp;&nbsp;&nbsp; O PRESIDENTE DA REPÚBLICA</STRONG>, no uso da atribuição que lhe confere o art. 84, <I>caput</I>, inciso IV, da Constituição, e tendo em vista o disposto na Lei Complementar nº 214, de 16 de janeiro de 2025, </P>
+<P><STRONG>&nbsp;&nbsp;&nbsp;&nbsp; DECRETA: </STRONG><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 1º&nbsp;O Decreto nº 12.955, de 29 de abril de 2026, passa a vigorar com as seguintes alterações: <BR></P>
+<DIR>"Art. 5º&nbsp;........................................................................................... <BR>......................................................................................................... <BR><BR>§ 1º ................................................................................................. <BR><BR>I - brinde - o bem ou serviço que, não constituindo objeto das atividades do fornecedor, é fornecido gratuitamente a consumidor final, com finalidade promocional ou publicitária ou de outra estratégia comercial; e<BR>........................................................................................................." (NR)</DIR>
+<DIR>"Art. 6º&nbsp;............................................................................................ <BR>.......................................................................................................... <BR><BR>§ 6º Na hipótese do inciso I do § 2º, o destaque da CBS no documento fiscal de doação não descaracteriza a condição de consumidor final do doador e não gera crédito na apuração do donatário." (NR)</DIR>
+<DIR>"Art. 11.&nbsp;.............................................................................................. <BR>.............................................................................................................. <BR><BR>§ 5º ..................................................................................................... <BR><BR>I - ......................................................................................................... </DIR>
+<DIR><EM>a) </EM>......................................................................................................... <BR>1. a base de cálculo corresponderá ao valor de cada parcela paga, observado o disposto no § 5º-A; e <BR>.............................................................................................................. <BR><BR>§ 5º-A. Para fins do disposto no inciso I, alínea "<EM>a</EM>", item 1, do § 5º: <BR><BR>I - deverão ser excluídos da base de cálculo os valores previstos no art. 13, § 2º; e <BR><BR>II - em relação aos montantes dos tributos de que trata o art. 13, § 2º, incisos I, II, V e VI, cuja incidência não ocorra no momento do pagamento antecipado, a exclusão a que se refere o inciso I deste parágrafo poderá ser efetuada com base em valores estimados. <BR><BR>§ 5º-B. Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento. <BR><BR>§ 5º-C. Fica dispensada a emissão do documento fiscal relativo à parcela do débito do pagamento antecipado, observado o seguinte: <BR><BR>I - os fornecimentos correspondentes ocorram dentro do prazo de cinco dias, contado da data do pagamento; <BR><BR>II - sejam emitidos os documentos fiscais relativos aos fornecimentos de que trata o inciso I; e <BR><BR>III - o débito será lançado apenas no período de apuração em que ocorrerem os fornecimentos de que trata o inciso I. (Art. 10, § 7º, da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>§ 5º-D. Caso um ou mais fornecimentos a que se refere o pagamento antecipado não ocorram dentro do prazo previsto no inciso I do § 5º-C, deverá ser emitido o documento fiscal relativo à parte do pagamento correspondente a esses fornecimentos, hipótese em que a antecipação de que trata o inciso I, alínea "<EM>a</EM>", do § 5º, constará como débito no período de apuração do respectivo pagamento. <BR><BR>§ 5º-E. Fica autorizada a emissão do documento fiscal relativo ao pagamento antecipado antes da ocorrência do pagamento. <BR>......................................................................................................... <BR><BR>§ 8º A data de previsão de entrega ou de disponibilização informada em documento fiscal será considerada como a do fornecimento do bem material, salvo comprovação em contrário. <BR><BR>§ 9º Na falta da informação da data de previsão de entrega ou de disponibilização, considera-se ocorrido o fornecimento do bem material, salvo prova em contrário, na data de sua saída do estabelecimento ou, na ausência dessa, na data de emissão do respectivo documento fiscal. <BR><BR>§ 10. A data de previsão de entrega ou de disponibilização de que trata o § 8º: <BR><BR>I - deve limitar-se ao período de até noventa dias, contado da data de emissão do documento fiscal; e <BR><BR>II - poderá ser prorrogada, desde que a prorrogação ocorra até a data prevista antes da alteração, observado o período máximo de que trata o inciso I." (NR)</DIR>
+<DIR>"Art. 22.&nbsp;....................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 3º Nas etapas precedentes aos fornecimentos a que se referem os incisos I e II do § 1º, serão mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário neste Regulamento." (NR)</DIR>
+<DIR>"Art. 25.&nbsp;........................................................................................................ <BR>........................................................................................................................ <BR><BR>§ 10. Os FII e os Fiagro de que tratam os incisos I e II do § 7º poderão optar a qualquer momento, de forma irretratável, pelo regime regular da CBS nos termos estabelecidos em ato conjunto da RFB e do CGIBS. <BR>........................................................................................................................ <BR><BR>§ 15. Nos casos em que o regulamento do fundo de investimento previr diferentes classes de cotas, com direitos e obrigações distintos e patrimônio segregado para cada classe, nos termos do art. 1.368-D, <I>caput</I>, inciso III, da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, e observada a regulamentação da Comissão de Valores Mobiliários, cada classe de cotas será considerada um fundo de investimento para fins de aplicação das regras de tributação previstas na legislação." (NR)</DIR>
+<DIR>"Art. 26.&nbsp;......................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 1º ................................................................................................................. <BR><BR>I - nas hipóteses dos incisos I e II do <I>caput</I>, será imputada aos valores dos débitos não extintos da CBS incidente sobre as operações ocorridas no período de apuração na ordem cronológica do documento fiscal, com base no momento da recepção dos documentos fiscais pelo sistema informatizado de apuração da CBS, mantido pela RFB, e do IBS, mantido pelo CGIBS, segundo o horário de Brasília; <BR>........................................................................................................................... <BR><BR>§ 1º-A. Na hipótese do art. 312-B, a extinção dos débitos de que trata o <I>caput</I> deste artigo será vinculada à respectiva operação. <BR><BR>§ 2º ................................................................................................................... <BR>........................................................................................................................... <BR><BR>III - a ordenação será realizada com base no momento da recepção dos documentos fiscais pelo sistema informatizado de apuração da CBS, mantido pela RFB, e do IBS, mantido pelo CGIBS, segundo o horário de Brasília; <BR>............................................................................................................................. <BR><BR>V - no mesmo período de apuração, os débitos que tenham data de vencimento anterior serão extintos antes daqueles sujeitos à data de vencimento posterior, observada, entre os débitos sujeitos à mesma data de vencimento, a ordem cronológica de que trata o inciso I do § 1º. <BR>............................................................................................................................ <BR><BR>§ 4º Na extinção parcial de débito vencido da CBS, observar-se-á o seguinte: <BR><BR>I - os valores extintos serão imputados de forma proporcional entre o principal e os acréscimos legais cabíveis, nos termos do art. 27, § 2º; e <BR><BR>II - na hipótese dos incisos III e IV do <I>caput</I> deste artigo, o crédito apropriado pelo adquirente corresponderá ao valor integral do recolhimento efetuado, nos termos dos art. 28 a art. 35 e do art. 36, independentemente da proporcionalidade de que trata o inciso I deste parágrafo." (NR)</DIR>
+<DIR>"Art. 39.&nbsp;......................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 2º O pedido de ressarcimento poderá ser cancelado, hipótese em que o valor nominal remanescente do saldo a recuperar poderá, quando cabível, ser utilizado para compensação nos termos do art. 53. <BR>........................................................................................................." (NR)</DIR>
+<DIR>"Art. 41.&nbsp;....................................................................................................... <BR>....................................................................................................................... <BR><BR>§ 5º É vedado ao contribuinte do Simples Nacional ou ao contribuinte que venha a fazer a opção por esse regime retirar-se do regime regular da CBS e do IBS, caso tenha recebido ressarcimento de créditos de qualquer um desses tributos no ano-calendário corrente ou anterior, nos termos do art. 39. <BR>............................................................................................................." (NR)</DIR>
+<DIR>"Art. 45.&nbsp;......................................................................................................... <BR><BR><I>Parágrafo único. </I>A aferição do último dia útil a que se refere o <I>caput</I> será efetuada conforme o calendário vigente no local do domicílio do estabelecimento matriz, considerados os feriados nacionais, estaduais, distritais e municipais, bem como os dias sem expediente bancário." (NR)</DIR>
+<DIR>"Art. 47.&nbsp;.........................................................................................................<BR>......................................................................................................................... <BR><BR>§ 7º No caso de operações sujeitas à alíquota zero, serão mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário neste Regulamento. (Art. 52 da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR>............................................................................................................." (NR)</DIR><BR><BR>
+<DIR>
+<CENTER><B>"Seção XIV-A </CENTER></B>
+<CENTER><B>Da correção de erros por substituição de documento fiscal </CENTER></B><BR><BR>Art. 61-A.&nbsp;Ato conjunto da RFB e do CGIBS poderá prever hipóteses de substituição do documento fiscal, após o fornecimento, em virtude de erro no preenchimento ou na emissão. <BR><BR>§ 1º A substituição a que se refere o <I>caput</I> implicará o desfazimento dos efeitos do documento fiscal substituído na apuração do fornecedor e do adquirente nos termos previstos em ato conjunto da RFB e do CGIBS, observado o seguinte: <BR><BR>I - na hipótese em que o documento fiscal substituto altere o adquirente constante no documento substituído, o desfazimento dos efeitos deste observará as regras do cancelamento previstas no art. 57; e <BR><BR>II - na hipótese em que o documento fiscal substituto não altere o adquirente: </DIR>
+<DIR><EM>a) </EM>o valor da parcela extinta da contribuição destacada no documento fiscal substituído será aproveitado para extinção da contribuição destacada no documento substituto até o limite deste, preservadas a data e a modalidade de extinção originais; e <BR><EM>b) </EM>o crédito apropriado pelo adquirente em decorrência da extinção aproveitada na forma da alínea "<EM>a</EM>" será mantido e vinculado ao documento fiscal substituto, preservadas a data da apropriação e as demais características originais. <BR><BR>§ 2º Na hipótese de a substituição resultar em redução do valor do débito do fornecedor: <BR><BR>I - nas operações que tenham gerado crédito ao adquirente, o desfazimento dos efeitos do documento substituído fica condicionado ao aceite do adquirente, nos termos de ato conjunto da RFB e do CGIBS; e <BR><BR>II - nas operações que não tenham gerado crédito, o desfazimento dos efeitos do documento substituído fica condicionado ao cumprimento do requisito estabelecido pelo art. 38, <I>caput</I>, inciso II, cuja verificação pela fiscalização poderá ocorrer em momento posterior. <BR><BR>§ 3º Caso o documento fiscal substituído sirva de instrumento de pagamento da fatura emitida em contraprestação ao fornecimento, consideram-se atendidas as exigências previstas no § 2º." (NR)</DIR>
+<DIR>"Art. 63.&nbsp;......................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 2º ................................................................................................................<BR>......................................................................................................................... <BR><BR>II - veículo, equipamento de informática e aparelho de comunicação fornecidos a empregado para utilização em atividades vinculadas a suas funções perante o contribuinte, desde que: <BR>......................................................................................................................... <BR><BR>III - serviços de transporte, de telefonia e de conexão de dados custeados para empregados para utilização em atividades vinculadas a suas funções perante o contribuinte, desde que: <BR>................................................................................................................." (NR)</DIR>
+<DIR>"Art. 99.&nbsp;................................................................................................ <BR><BR>I - cuja receita bruta decorrente de exportação para o exterior, nos três anoscalendário imediatamente anteriores ao da aquisição, tenha sido superior a 30% (trinta por cento) de sua receita bruta total de venda de bens e serviços no mesmo período, após excluídos os tributos incidentes sobre a venda; e<BR>..........................................................................................................." (NR)</DIR>
+<DIR>"Art. 105.&nbsp;....................................................................................................... <BR>......................................................................................................................... <BR><BR>§ 3º ................................................................................................................ <BR>........................................................................................................................ <BR><BR>IV - os fundos de investimento de que trata o art. 25, <I>caput</I>, inciso V, contribuintes ou não; <BR>...................................................................................................................." (NR)</DIR>
+<DIR>"Art. 115.&nbsp;........................................................................................................ <BR>......................................................................................................................... <BR><BR>§ 2º Ato conjunto da RFB e do CGIBS poderá estabelecer hipóteses de dispensa da exigência de documento fiscal para os não contribuintes e para os casos de pagamento antecipado.<BR>.......................................................................................................................... <BR><BR>§ 4º A obrigatoriedade de emissão de documento fiscal de que tratam os incisos I, III, VII e VIII do <I>caput</I> deste artigo abrange a hipótese de pagamento antecipado de que trata o art. 11, § 5º. <BR><BR>§ 5º Fica dispensada a emissão de que trata o § 4º caso: <BR><BR>I - seja emitido o documento fiscal relativo ao fornecimento; e <BR><BR>II - todos os bens e serviços a que se refere o pagamento antecipado estejam abrangidos por imunidade ou isenção." (NR)</DIR>
+<DIR>"Art. 118.&nbsp;......................................................................................................... <BR><BR>I - assinatura eletrônica qualificada do emitente ou pela assinatura eletrônica qualificada do ente federativo, com base nas informações prestadas pelo emitente, nos termos da legislação aplicável e de ato conjunto da RFB e do CGIBS; e <BR>.......................................................................................................................... <BR><BR>§ 1º ................................................................................................................. <BR><BR>§ 2º Admite-se assinatura eletrônica avançada ou qualificada: <BR><BR>I - nas interações entre contribuintes e administrações tributárias, tais como as que decorrem do envio da Declaração de Prestação de Serviços para a emissão da NFS-e ou do pedido de emissão de documento fiscal pelo regime especial da Nota Fiscal Fácil - NFF; e <BR><BR>II - nas emissões de documentos fiscais cujos emitentes sejam pessoas físicas ou MEI." (NR)</DIR>
+<DIR>"Art. 123.&nbsp;......................................................................................................... <BR><BR>I - não for emitido o documento fiscal exigido para a operação; ou <BR><BR>II - houver a emissão em contingência sem a posterior transmissão, na forma prevista na Seção VI deste Capítulo." (NR)</DIR><BR><BR>
+<DIR>
+<CENTER><B>"Seção VII-A </CENTER></B>
+<CENTER><B>Dos eventos da Declaração de Regimes Específicos - DeRE </CENTER></B><BR><BR>Art. 145-A.&nbsp;A emissão da DeRE dar-se-á mediante o envio de eventos gerados pelo contribuinte, observado o disposto na documentação técnica, classificados em: <BR><BR>I - eventos de tabela do contribuinte; <BR><BR>II - eventos periódicos mensais; e <BR><BR>III - eventos periódicos transacionais. <BR><BR><I>Parágrafo único. </I>Os efeitos previstos no art. 112, § 2º, em relação aos débitos de CBS registrados na DeRE ocorrerão, conforme disposição específica prevista no Título VI deste Livro, mediante o envio: <BR><BR>I - dos eventos periódicos transacionais, no momento de sua transmissão; ou <BR><BR>II - dos eventos periódicos mensais, no momento da transmissão do evento de fechamento mensal." (NR)</DIR>
+<DIR>"Art. 197.&nbsp;......................................................................................................<BR>......................................................................................................................... <BR><BR><I>Parágrafo único. ...............................................................................................</I> <BR><BR>I - o inciso I do <I>caput</I> se aplica aos bens relacionados na Tabela I do Anexo V; e <BR><BR>II - o inciso II do <I>caput</I> se aplica aos bens relacionados na Tabela II do Anexo V." (NR)</DIR>
+<DIR>"Art. 238.&nbsp;Para fins deste Regulamento, considera-se produtor rural: <BR><BR>I - a pessoa física ou jurídica que explore, em área própria, arrendada, cedida ou em regime de parceria ou integração, exclusivamente as seguintes atividades:<BR>.......................................................................................................................... <BR><BR>II - integrado, o produtor agrossilvipastoril, pessoa física ou jurídica, que, individualmente ou de forma associativa, com ou sem a cooperação laboral de empregados, vincula-se ao integrador por meio de contrato de integração vertical, recebendo bens ou serviços para a produção e para o fornecimento de matéria-prima, bens intermediários ou bens de consumo final; e (Art. 164, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>III - a pessoa física ou jurídica que realiza atividade de aquicultura ou de pesca.<BR>....................................................................................................................." (NR)</DIR>
+<DIR>"Art. 266.&nbsp;...................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 2º Para fins do ressarcimento de que trata o inciso II, alínea "<EM>b</EM>", do <I>caput</I>, a distribuidora de combustível deverá protocolar requerimento, que será decidido pela RFB." (NR)</DIR>
+<DIR>"Art. 269.&nbsp;......................................................................................................... <BR>........................................................................................................................... <BR><BR>III - operações com títulos e valores mobiliários, incluídas aquisição, negociação, liquidação, custódia, escrituração, corretagem, distribuição e outras formas de intermediação, bem como as atividades de assessor de investimento e de consultor de valores mobiliários; <BR>........................................................................................................................" (NR)</DIR>
+<DIR>"Art. 270.&nbsp;......................................................................................................... <BR>........................................................................................................................... <BR><BR>§ 2º-A Sem prejuízo do disposto no art. 7º, a sujeição dos fornecedores referidos nos § 1º e § 2º ao regime específico previsto neste Capítulo aplica-se somente às atividades por eles realizadas que correspondam aos serviços financeiros previstos no art. 269, afastando-se o enquadramento para as demais operações, desde que essas não se caracterizem como intermediação financeira ou fornecimento de outro serviço a terceiros, nos termos dos § 3º e § 4º. <BR>......................................................................................................................" (NR)</DIR>
+<DIR>"Art. 271.&nbsp;.................................................................................................... <BR>...................................................................................................................... <BR><BR>§ 3º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I." (NR)</DIR>
+<DIR>"Art. 274.&nbsp;....................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 3º A aferição da base de cálculo na forma do inciso II do § 1º e do § 2º aplica-se, inclusive, aos fornecimentos referidos no art. 145-A, parágrafo único, inciso I, em relação aos quais este Regulamento preveja deduções de base de cálculo." (NR)</DIR>
+<DIR>"Art. 275.&nbsp;No fornecimento de serviços financeiros previstos no art. 269, nas hipóteses em que seja aplicável o art. 145-A, parágrafo único, inciso II, a mensuração individualizada da CBS incidente sobre a operação considerará os valores equivalentes ao crédito a que o adquirente ou o destinatário do regime regular teria direito na aquisição dos referidos serviços, para fins de: <BR>...........................................................................................................................&nbsp;<BR><BR>IV - compras governamentais de que trata o Título VIII do Livro I; <BR><BR>V - aquisições por fundos garantidores e executores de políticas públicas, salvo pelo FGTS; e <BR><BR>VI - outras hipóteses previstas em ato conjunto da RFB e do CGIBS. <BR><BR><I>Parágrafo único. </I>A regra de mensuração individualizada, para fins do disposto nos incisos II a VI do <I>caput</I> deste artigo, não se aplica aos fornecimentos dos seguintes serviços financeiros, nos casos em que seja aplicável o disposto no art. 145-A , parágrafo único, inciso II, hipótese em que serão observadas:&nbsp;<BR><BR>I - para o arrendamento mercantil, as regras de distribuição previstas no art. 113, <I>caput</I>, inciso II, alínea "<EM>b</EM>", da Lei Complementar nº 227, de 13 de janeiro de 2026; <BR><BR>II - para seguros de pessoas sem cobertura por sobrevivência e seguros de ramos elementares, as regras de distribuição previstas no art. 113, <I>caput</I>, inciso II, alínea "<EM>j</EM>", da Lei Complementar nº 227, de 13 de janeiro de 2026; e <BR><BR>III - para previdência complementar e seguros de pessoas com cobertura por sobrevivência, as regras de distribuição previstas no art. 113, <I>caput</I>, inciso II, alínea "<EM>k</EM>", da Lei Complementar nº 227, de 13 de janeiro de 2026." (NR)</DIR>
+<DIR>"Art. 279.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 1º A apuração da CBS no regime específico de serviços financeiros não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços, salvo nas hipóteses de dedução de base de cálculo. <BR><BR>§ 2º Os documentos fiscais relativos aos bens e serviços adquiridos que permitam deduções de base de cálculo deverão ser registrados em evento mensal na DeRE, no período de apuração correspondente à data de emissão do documento fiscal, inclusive nas hipóteses em que a dedução seja aproveitada, total ou parcialmente, em período de aferição subsequente. <BR><BR>§ 3º Em caso de creditamento indevido decorrente da inobservância do disposto neste artigo: <BR><BR>I - serão aplicáveis os acréscimos previstos no art. 27, § 2º a § 4º, nos termos do art. 44, § 2º, inciso I; e <BR><BR>II - não caracteriza fato superveniente a efetivação da dedução em período de aferição subsequente nem a retificação ou a complementação das informações registradas na DeRE." (NR)</DIR>
+<DIR>"Art. 285.&nbsp;Os créditos da CBS na aquisição de serviços financeiros, nas hipóteses previstas neste Capítulo, serão apropriados com base nas informações prestadas em eventos periódicos transacionais na DeRE e ficarão sujeitos ao disposto nos art. 47 a art. 61. (Art. 190 da Lei Complementar nº 214, de 16 de janeiro de 2025)" (NR)</DIR>
+<DIR>"Art. 286.&nbsp;.......................................................................................................<BR>......................................................................................................................... <BR><BR>§ 8º Não são consideradas receitas dos serviços de que trata o <I>caput</I> deste artigo, vedada a dedução das respectivas despesas financeiras de captação para aferição da base de cálculo, as auferidas em operações de crédito realizadas entre a cooperativa que exercer a opção de que trata o art. 391 e o associado:<BR>.......................................................................................................................... <BR><BR>§ 11. Para os serviços remunerados por tarifa ou comissão de que trata o art. 269, <I>caput</I>, incisos I a III, observar-se-á o seguinte: <BR><BR>I - considera-se base de cálculo o valor da remuneração subtraídas as deduções permitidas nesta Seção, desde que comprovadas por documento fiscal idôneo emitido pelo assessor de investimento, pelo consultor de valores mobiliários e pelos correspondentes registrados no Banco Central do Brasil; <BR><BR>II - na hipótese em que o serviço for fornecido para contribuinte do regime regular da CBS, a dedução de que trata o inciso I fica condicionada à individualização das operações nos eventos transacionais da DeRE do fornecedor de serviços financeiros; e <BR><BR>III - aplica-se o disposto no art. 145-A, parágrafo único, inciso I. <BR><BR>§ 12. Ressalvado o disposto no inciso II do § 11, relativamente aos serviços de que trata o <I>caput</I> deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II." (NR)</DIR>
+<DIR>"Art. 287.&nbsp;......................................................................................................... <BR>......................................................................................................................... <BR><BR>§ 7º Nas operações de securitização em que haja instituição de regime fiduciário sobre os direitos creditórios e sobre os bens e direitos que sejam objeto de garantia pactuada em favor do pagamento de títulos e valores mobiliários representativos de operações de securitização, o desconto aplicado na liquidação, as despesas financeiras de captação, as despesas de securitização e as perdas referidas no § 2º serão considerados na apuração da base de cálculo somente no momento e na proporção em que houver transferência de qualquer desses elementos ou de seus saldos para o patrimônio próprio da securitizadora. <BR><BR>§ 8º Nas hipóteses de serviços remunerados por tarifas e comissões relacionadas às operações de securitização, incluída a cobrança de valores por parte da securitizadora a título de distribuição, estruturação, administração dos patrimônios separados ou quaisquer outros valores previstos no termo de securitização, ainda que a cobrança seja realizada diretamente contra o cedente ou contra terceiros envolvidos na operação: <BR><BR>I - considera-se base de cálculo o valor da remuneração, sem qualquer dedução; <BR><BR>II - aplica-se o disposto no art. 145-A, parágrafo único, inciso I; e <BR><BR>III - o cedente dos direitos creditórios poderá se apropriar do crédito correspondente à CBS paga pela securitizadora, nos termos do art. 292." (NR)</DIR>
+<DIR>"Art. 288.&nbsp;Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção e sejam tomadores de operações de crédito de que trata o art. 269, <I>caput</I>, inciso I, poderão apropriar créditos da CBS pela mesma alíquota devida sobre essas operações de crédito, aplicada sobre as despesas financeiras relativas a essas operações efetivamente pagas, pelo regime de caixa e calculadas a partir das seguintes deduções sobre o valor de cada parcela, sem CBS e IBS inclusos, após a data de seu pagamento: (Art. 194 da Lei Complementar nº 214, de 16 de janeiro de 2025)<BR>........................................................................................................................ <BR><BR><I>Parágrafo único. </I>Nas hipóteses em que os valores das parcelas forem fixados em contrato com CBS e IBS inclusos, o valor resultante das deduções previstas nos incisos I e II do <I>caput</I> deverá ser dividido por um inteiro acrescido do percentual correspondente à soma das alíquotas da CBS e do IBS para obtenção da base de cálculo do crédito da CBS a ser apropriado pelo tomador, sendo o crédito da CBS determinado pela seguinte fórmula: </DIR>
+<DIR>Cred CBS = [(Parcela - Principal - Juros Selic) / (1 + aliq CBS + aliq IBS)] x aliq CBS <BR>Considerando-se: <BR>Cred CBS - crédito de CBS a ser apropriado pelo tomador da operação de crédito; <BR>Parcela - valor da parcela da operação, com CBS e IBS inclusos; <BR>Principal - valor do principal a que se refere o inciso I do <I>caput</I>; <BR>Juros Selic - montante correspondente à aplicação da taxa Selic sobre o principal a que se refere o inciso II do <I>caput</I>;<BR>Aliq CBS - alíquota da CBS aplicável às operações de crédito, expressa em percentual; e <BR>Aliq IBS - alíquota do IBS aplicável às operações de crédito, expressa em percentual." (NR)</DIR>
+<DIR>"Art. 289.&nbsp;........................................................................................................ <BR>.......................................................................................................................... <BR><BR>§ 3º Para fins do disposto no § 2º, será considerado fundo de investimento exclusivo aquele que cumprir as regras previstas na regulamentação da Comissão de Valores Mobiliários." (NR)</DIR>
+<DIR>"Art. 290.&nbsp;O tomador dos serviços de cessão de recebíveis, antecipação, desconto, securitização e faturização (<EM>factoring</EM>) de que trata o art. 269, <I>caput</I>, incisos I, IV e V, que seja contribuinte no regime regular e não esteja sujeito ao regime específico desta Seção poderá apropriar créditos nessas operações, em relação à parcela do deságio aplicado, sem CBS e IBS inclusos, no momento da liquidação antecipada do recebível, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação. (Art. 196 da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>§ 1º ................................................................................................................. <BR><BR>§ 2º Nas hipóteses em que o valor da parcela do deságio aplicado for fixado em contrato com CBS e IBS inclusos, o valor da diferença de que trata o <I>caput</I> deverá ser dividido por um inteiro acrescido do percentual correspondente à soma das alíquotas da CBS e do IBS para obtenção da base de cálculo do crédito da CBS a ser apropriado pelo tomador, sendo o crédito da CBS determinado pela seguinte fórmula: </DIR>
+<DIR>Cred CBS = [(Deságio - Curva DI futura) / (1 + aliq CBS + aliq IBS)] x aliq CBS <BR>Considerando-se: <BR>Cred CBS - crédito de CBS a ser apropriado pelo tomador dos serviços de que trata o <I>caput</I>; <BR>Deságio - valor da parcela do deságio aplicado, com CBS e IBS inclusos; <BR>Curva DI futura - valor correspondente ao deságio que seria aplicável conforme a curva de juros futuros da taxa DI, observado o disposto no § 1º; <BR>Aliq CBS - alíquota da CBS aplicável às operações de que trata o <I>caput</I>, expressa em percentual; e <BR>Aliq IBS - alíquota do IBS aplicável às operações de que trata o <I>caput</I>, expressa em percentual. <BR><BR>§ 3º Na hipótese do art. 287, § 7º, o cedente dos direitos creditórios que seja contribuinte no regime regular poderá apropriar créditos da CBS com base nos valores dos tributos pagos pela securitizadora. <BR><BR>§ 4º A taxa de DI futuro a ser utilizada nos termos do § 1º corresponderá ao preço de fechamento divulgado para o dia útil imediatamente anterior à liquidação antecipada do recebível por entidade administradora do mercado de bolsa em que esses contratos são negociados." (NR)</DIR>
+<DIR>"Art. 291.&nbsp;Nas hipóteses do creditamento de que tratam os art. 288 a art. 290, caso o contribuinte sujeito ao regime específico: <BR><BR>I - tenha débito de CBS declarado nos termos do art. 145-A, parágrafo único, inciso II, à medida que o débito for extinto, os créditos serão apropriados pelo adquirente em ordem cronológica das informações prestadas nos eventos periódicos transacionais da DeRE, observado o disposto no parágrafo único deste artigo; ou <BR><BR>II - não tenha débito de CBS declarado nos termos do art. 145-A, parágrafo único, inciso II, em razão de sua base de cálculo ser zero ou negativa, o crédito da CBS será integralmente apropriado pelo adquirente na data de vencimento prevista no art. 45. <BR>.................................................................................................................... <BR><BR><I>Parágrafo único. </I>Na hipótese do inciso I do <I>caput</I>, se a totalidade de créditos da CBS a serem apropriados pelos adquirentes de serviços financeiros for: <BR><BR>I - igual ou inferior ao débito registrado, os créditos da CBS serão apropriados na mesma medida do débito extinto; ou <BR><BR>II - superior ao débito registrado, os créditos da CBS serão apropriados na mesma proporção do débito extinto em relação ao total do débito." (NR)</DIR>
+<DIR>"Art. 295.&nbsp;........................................................................................................ <BR>.......................................................................................................................... <BR><BR>§ 4º Relativamente aos serviços de que trata esta Seção, aplica-se o disposto no art. 145-A, parágrafo único, inciso I." (NR)</DIR>
+<DIR>"Art. 297.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 5º Relativamente aos serviços de que trata esta Seção: <BR><BR>I - em relação à base de cálculo de que trata o inciso I do <I>caput</I> deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II; e <BR><BR>II - em relação à base de cálculo de que trata o inciso II do <I>caput</I> deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I." (NR)</DIR>
+<DIR>"Art. 299.&nbsp;......................................................................................................... <BR><BR>§ 1º A administradora do consórcio poderá deduzir da base de cálculo os valores referentes às despesas incorridas com serviços de intermediação de que trata o art. 269, <I>caput</I>, inciso XV, mediante comprovação por documento fiscal idôneo e desde que a dedução seja individualizável por operação. <BR>......................................................................................................................... <BR><BR>§ 6º Relativamente aos serviços de que trata esta Seção, aplica-se o disposto no art. 145-A, parágrafo único, inciso I." (NR)</DIR>
+<DIR>"Art. 303.&nbsp;......................................................................................................... <BR><BR><I>Parágrafo único. </I>Relativamente aos serviços de gestão e administração de recursos, inclusive de fundos de investimento, aplica-se o disposto no art. 145-A, parágrafo único, inciso I." (NR)</DIR>
+<DIR>"Art. 309.&nbsp;......................................................................................................... <BR><BR>§ 1º As operações relacionadas aos fundos garantidores e executores de que trata o <I>caput</I> incluem os serviços de administração e operacionalização prestados ao fundo e às operações de crédito destinadas ao atendimento de sua finalidade. <BR>........................................................................................................................." (NR)</DIR>
+<DIR>"Art. 310.&nbsp;.......................................................................................................<BR>......................................................................................................................... <BR><BR>§ 7º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I, observados os seguintes prazos em relação ao envio dos eventos periódicos transacionais: <BR><BR>I - fornecimentos ocorridos do dia primeiro ao dia cinco de cada mês, até o dia dez do mesmo mês; <BR><BR>II - fornecimentos ocorridos do dia seis ao dia dez de cada mês, até o dia quinze do mesmo mês; <BR><BR>III - fornecimentos ocorridos do dia onze ao dia quinze de cada mês, até o dia vinte do mesmo mês; <BR><BR>IV - fornecimentos ocorridos do dia dezesseis ao dia vinte de cada mês, até o dia vinte e cinco do mesmo mês; <BR><BR>V - fornecimentos ocorridos do dia vinte e um ao dia vinte e cinco de cada mês, até o quinto dia, contado a partir do dia vinte e cinco do mesmo mês; e <BR><BR>VI - fornecimentos ocorridos do dia vinte e seis ao último dia de cada mês, até o dia cinco do mês subsequente. <BR><BR>§ 8º Ato conjunto da RFB e do CGIBS disciplinará os procedimentos a serem adotados na hipótese de impossibilidade técnica de recepção e processamento dos eventos nos prazos previstos no § 7º." (NR)</DIR>
+<DIR>"Art. 312.&nbsp;........................................................................................................... <BR><BR>§ 1º A CBS incide sobre os rendimentos auferidos em decorrência da aplicação de recursos disponíveis em contas de pagamento, conforme a regulamentação do Banco Central do Brasil e do Conselho Monetário Nacional, deduzidos os valores de rendimentos pagos em favor dos titulares dessas contas. <BR><BR>§ 2º Relativamente aos serviços de que trata o § 1º, aplica-se o disposto no art. 145-A, parágrafo único, inciso II." (NR)</DIR>
+<DIR>"Art. 312-A.&nbsp;O vencimento dos débitos de CBS relativos aos fornecimentos de serviços de arranjos de pagamento de que trata o art. 311 será: (Art. 218-A da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>I - relativamente aos fornecimentos em que o fornecedor atue na condição de instituidor do arranjo de pagamento: </DIR>
+<DIR><EM>a) </EM>o primeiro dia útil após o dia vinte do mês de ocorrência do fornecimento, para os fornecimentos ocorridos do primeiro ao décimo dia; e <BR><EM>b) </EM>o primeiro dia útil após o dia vinte do mês subsequente ao da ocorrência do fornecimento, para os fornecimentos ocorridos a partir do décimo primeiro dia; <BR><BR>II - relativamente aos fornecimentos em que o fornecedor atue na condição de emissor do instrumento de pagamento: </DIR>
+<DIR><EM>a) </EM>o segundo dia útil após o dia vinte do mês de ocorrência do fornecimento, para os fornecimentos ocorridos do primeiro ao décimo quinto dia; e <BR><EM>b) </EM>o segundo dia útil após o dia vinte do mês subsequente ao da ocorrência do fornecimento, para os fornecimentos ocorridos a partir do décimo sexto dia; e <BR><BR>III - relativamente aos fornecimentos em que o fornecedor atue na condição de credenciadora que não mantenha relação contratual direta com o credenciado: </DIR>
+<DIR><EM>a) </EM>o terceiro dia útil após o dia vinte do mês de ocorrência do fornecimento, para os fornecimentos ocorridos do primeiro ao décimo quinto dia; e <BR><EM>b) </EM>o terceiro dia útil após o dia vinte do mês subsequente ao da ocorrência do fornecimento, para os fornecimentos ocorridos a partir do décimo sexto dia. <BR><BR>§ 1º As datas de vencimento previstas neste artigo não se aplicam aos débitos de CBS relativos aos serviços prestados na condição de credenciadora ou de subcredenciadora que mantenha relação contratual direta com o credenciado, aos quais se aplica o prazo previsto no art. 45. <BR><BR>§ 2º A aferição de dia útil a que se refere este artigo será efetuada conforme o calendário vigente no local do domicílio do estabelecimento matriz, considerados os feriados nacionais, estaduais, distritais e municipais, bem como os dias sem expediente bancário." (NR)</DIR>
+<DIR>"Art. 312-B.&nbsp;O instituidor do arranjo de pagamento e os participantes que iniciem o fluxo financeiro para outro participante poderão efetuar antecipadamente o pagamento de seus próprios débitos de CBS relativos à operação de fornecimento de serviços de arranjos de pagamento de que trata o art. 311, antes do respectivo prazo de recolhimento previsto no art. 312-A. <BR><BR>§ 1º O pagamento de que trata o <I>caput</I> deste artigo será vinculado à operação indicada pelo fornecedor, observado o disposto no art. 36, § 3º. <BR><BR>§ 2º O disposto no § 1º deste artigo não se aplica ao pagamento efetuado na data de vencimento prevista no art. 312-A ou após essa data." (NR)</DIR>
+<DIR>"Art. 314.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 6º O tomador dos serviços de liquidação antecipada de recebíveis de arranjos de pagamento que for contribuinte da CBS sujeito ao regime regular poderá creditar-se da CBS nessas operações, em relação à parcela do desconto aplicado, sem CBS e IBS inclusos, no momento da liquidação antecipada, pelo regime de caixa, que for superior à curva de juros futuros da taxa DI, pelo prazo da antecipação. <BR>........................................................................................................................... <BR><BR>§ 9º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. <BR><BR>§ 10. A taxa de DI futuro a ser utilizada nos termos dos § 1º e § 6º corresponderá ao preço de fechamento divulgado para o dia útil imediatamente anterior à liquidação antecipada do recebível por entidade administradora do mercado de bolsa em que esses contratos são negociados. <BR><BR>§ 11. Na hipótese de creditamento de que trata o § 6º: <BR><BR>I - aplicam-se as mesmas regras previstas no art. 291; <BR><BR>II - será utilizada a taxa de juros correspondente ao contrato de DI futuro cujo vencimento seja o mais próximo da data de vencimento do recebível, aplicando-se, no caso de haver dois vencimentos equidistantes, a maior taxa de juros entre as duas; e <BR><BR>III - nas hipóteses em que o valor da parcela do desconto aplicado for fixado em contrato com CBS e IBS inclusos, o valor da diferença de que trata o § 6º deverá ser dividido por um inteiro acrescido do percentual correspondente à soma das alíquotas da CBS e do IBS para obtenção da base de cálculo do crédito da CBS a ser apropriado pelo tomador, sendo o crédito da CBS determinado pela seguinte fórmula: </DIR>
+<DIR>Cred CBS = [(Desconto - Curva DI futura) / (1 + aliq CBS + aliq IBS)] x aliq CBS <BR>Considerando-se: <BR>Cred CBS - crédito de CBS a ser apropriado pelo tomador dos serviços de liquidação antecipada de recebíveis de arranjos de pagamento; <BR>Desconto - valor da parcela do desconto aplicado, com CBS e IBS inclusos; <BR>Curva DI futura - valor correspondente ao desconto que seria aplicável conforme a curva de juros futuros da taxa DI, observado o disposto no inciso II; <BR>Aliq CBS - alíquota da CBS aplicável às operações de liquidação antecipada de recebíveis de arranjos de pagamento, expressa em percentual; e <BR>Aliq IBS - alíquota do IBS aplicável às operações de liquidação antecipada de recebíveis de arranjos de pagamento, expressa em percentual." (NR)</DIR>
+<DIR>"Art. 315.&nbsp;As operações de administração de programas de fidelização de que trata o art. 269, <I>caput</I>, inciso IX, ficam sujeitas à incidência da CBS de acordo com o regime específico disposto nesta Seção. (Art. 219-A da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR>....................................................................................................................... <BR><BR>§ 1º O regime específico aplica-se exclusivamente aos programas de fidelização, próprios ou de coalizão, nos quais haja a emissão onerosa de pontos. <BR><BR>§ 2º Na hipótese de emissão e utilização de pontos concedidos de forma não onerosa pelo próprio fornecedor, aplicar-se-á o disposto no art. 13, § 3º." (NR)</DIR>
+<DIR>"Art. 315-A.&nbsp;Para fins desta Seção, considera-se: <BR><BR>I - ponto - unidade de valor mensurável, independentemente da nomenclatura ou forma de apresentação utilizada, ou qualquer outro direito obtido para fruição de benefícios futuros, tais como aquisição de bens ou serviços ou recebimento de descontos, por participante em decorrência da adesão e participação em programas de fidelização; <BR><BR>II - programa próprio - programa de fidelização em que o emissor concede pontos, vinculando-os à aquisição de bens ou serviços ou à fruição de descontos ou quaisquer outros benefícios perante o próprio emissor, sem participação de terceiros; <BR><BR>III - programa de coalizão - programa de fidelização em que dois ou mais fornecedores integram sistema comum de acúmulo e resgate de pontos, possibilitando o uso cruzado de pontos em diferentes empresas; <BR><BR>IV - parceiro de acúmulo - fornecedor que adquire pontos da empresa administradora e os concede aos participantes do programa de fidelização, com base no valor gasto ou em ações específicas, conforme regras contratuais definidas no programa de coalizão; <BR><BR>V - parceiro de resgate - fornecedor que aceita pontos como forma total ou parcial de contraprestação por bens ou serviços ou quaisquer outros benefícios fornecidos; <BR><BR>VI - participante - aquele cadastrado no programa de fidelização que recebe ou adquire pontos, podendo posteriormente resgatá-los em troca de bens ou serviços ou quaisquer outros benefícios de acordo com as regras específicas do programa; <BR><BR>VII - pontos onerosos - pontos atribuídos mediante pagamento pelo participante ou por pessoa jurídica parceira, seja por meio da aquisição direta dos pontos ou indiretamente, por meio de assinaturas, tarifas, taxas ou outras contraprestações ou condições, inclusive para renovação ou reativação de pontos expirados; e <BR><BR>VIII - pontos não onerosos - pontos que são atribuídos como benefício gratuito, vinculado a promoções, bonificações, ou a uma transação principal, como a aquisição de um bem ou serviço." (NR)</DIR>
+<DIR>"Art. 315-B.&nbsp;A base de cálculo da CBS corresponderá, em cada período de aferição, em regime de caixa, ao valor total dos pontos emitidos de modo oneroso, deduzidos os valores: (Art. 219-A, <I>caput</I>, inciso I, da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>I - pagos aos parceiros de resgate pelos pontos utilizados, ainda que emitidos de modo não oneroso; e <BR><BR>II - ressarcidos em decorrência da não utilização dos pontos que já tenham sido computados como receita. <BR><BR>§ 1º Pontos não onerosos não ensejam as deduções de base de cálculo previstas no <I>caput</I> quando ressarcidos em decorrência de sua não utilização. <BR><BR>§ 2º A transferência ou troca de pontos entre administradoras de programas distintos será considerada: <BR><BR>I - resgate, nos termos do inciso I do <I>caput</I>, para a pessoa jurídica que transfere os pontos; e <BR><BR>II - emissão para a pessoa jurídica que receber os pontos. <BR><BR>§ 3º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II. <BR><BR>§ 4º O adquirente dos pontos não terá direito a crédito de CBS. (Art. 219-A, <I>caput</I>, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025)" (NR)</DIR>
+<DIR>"Art. 315-C.&nbsp;Os fornecedores responsáveis por programas de coalizão deverão manter, pelo prazo decadencial, controles individualizados por parceiro de acúmulo, por parceiro de resgate e por participante, ou por outra administradora, contendo, por período de aferição: <BR><BR>I - quantidade e valor de pontos emitidos de modo oneroso; <BR><BR>II - quantidade de pontos emitidos de modo não oneroso; <BR><BR>III - quantidade e valor de pontos onerosos cancelados; <BR><BR>IV - quantidade de pontos não onerosos cancelados; <BR><BR>V - quantidade e valor de pontos resgatados que foram emitidos de modo oneroso; <BR><BR>VI - quantidade de pontos resgatados que foram emitidos de modo não oneroso; <BR><BR>VII - quantidade e valor dos pontos onerosos ressarcidos e não utilizados, computados como receita; <BR><BR>VIII - quantidade e valor dos pontos expirados que foram emitidos de modo oneroso, não englobados nos incisos I a VII; e <BR><BR>IX - quantidade de pontos expirados que foram emitidos de modo não oneroso." (NR)</DIR>
+<DIR>"Art. 315-D.&nbsp;Nos programas próprios, em que os pontos sejam utilizados como contraprestação no fornecimento de bens ou serviços pelo próprio emissor dos pontos, o emissor deverá manter controle individualizado, por cliente, dos pontos emitidos, onerosos e não onerosos, resgatados e expirados, por período de aferição."(NR) </DIR>
+<DIR>"Art. 316.&nbsp;As atividades próprias das entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais de que trata o art. 269, <I>caput</I>, inciso X, ficam sujeitas à incidência da CBS sobre o valor da operação de fornecimento de serviços. <BR>....................................................................................................................... <BR><BR>§ 1º Relativamente às atividades de que trata o <I>caput</I> deste artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso I. <BR><BR>§ 2º Nos casos em que as entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais realizarem outras atividades previstas no art. 269, <I>caput</I>, incisos I a XVII, tais fornecimentos ficam sujeitos à incidência da CBS nos termos da Seção correspondente deste Capítulo."(NR) </DIR>
+<DIR>"Art. 319.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 5º ................................................................................................................... <BR><BR>I - o valor total das receitas financeiras auferidas em períodos em que os correspondentes ativos financeiros ficaram registrados como garantidores de provisões técnicas nos termos definidos em ato conjunto da RFB e do CGIBS será integralmente tributado no período de aferição em que houver a sua liquidação ou resgate, observado o disposto no referido ato conjunto;<BR>.......................................................................................................................... <BR><BR>III - consideram-se somente as receitas financeiras auferidas a partir de 1º de janeiro de 2027, até que ocorra a liquidação ou resgate do título. <BR><BR>§ 6º ................................................................................................................. <BR>......................................................................................................................... <BR><BR>IV - as despesas com indenizações relativas a seguros de uso ou consumo pessoal ou que, por outra razão identificável no momento da celebração do contrato, não permitam a apropriação de créditos, nos termos do § 1º, não são consideradas referentes a segurados contribuintes da CBS sujeitos ao regime regular, sendo passíveis de dedução da base de cálculo. <BR><BR>§ 7º Nas hipóteses em que o adquirente do seguro for contribuinte do regime regular da CBS e fizer jus à apropriação de créditos, nos termos do § 1º, a dedução de que trata o inciso II, alínea "<EM>c</EM>", do <I>caput</I>, fica condicionada à individualização do destinatário na DeRE enviada pela seguradora. <BR><BR>§ 8º Na impossibilidade de individualização de que trata o § 7º em conformidade com as previsões contratuais, a seguradora poderá apropriar créditos de CBS na proporção da parcela da aquisição de serviço de intermediação não deduzida da sua base de cálculo. <BR>.......................................................................................................................... <BR><BR>§ 11. Relativamente aos serviços de que trata este artigo, aplica-se: <BR><BR>I - o disposto no art. 145-A, parágrafo único, inciso I, quando o segurado for contribuinte do regime regular e fizer jus à apropriação de créditos nos termos do § 1º deste artigo; e <BR><BR>II - o disposto no art. 145-A, parágrafo único, inciso II, nos demais casos." (NR)</DIR>
+<DIR>"Art. 320.&nbsp;......................................................................................................... <BR>........................................................................................................................... <BR><BR>§ 7º Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II." (NR)</DIR>
+<DIR>"Art. 323.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 13. Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II." (NR)</DIR>
+<DIR>"Art. 324.&nbsp;As sociedades seguradoras, resseguradoras, entidades abertas e fechadas de previdência complementar e sociedades de capitalização deverão apresentar, mediante o registro de eventos periódicos transacionais na DeRE, no mínimo, as seguintes informações: (Art. 227 da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR>.......................................................................................................................... <BR><BR>§ 3º Ato conjunto da RFB e do CGIBS poderá dispensar a apresentação das informações de que trata o <I>caput</I>." (NR)</DIR>
+<DIR>"Art. 325.&nbsp;......................................................................................................... <BR>......................................................................................................................... <BR><BR>§ 4º ............................................................................................................... <BR><BR>I - seguros de pessoas com cobertura por sobrevivência; <BR><BR>II - previdência complementar; e <BR><BR>III - seguros de ramos elementares, de pessoas sem cobertura por sobrevivência e capitalização que forem considerados de uso ou consumo pessoal. <BR><BR>§ 5º Os serviços de estipulante de seguros, resseguros, previdência complementar e capitalização ficam sujeitos às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro." (NR)</DIR><BR><BR>
+<DIR>
+<CENTER><B>"Seção XIII-A </CENTER></B>
+<CENTER><B>Das operações de proteção patrimonial mutualista </CENTER></B><BR><BR>Art. 327-A.&nbsp;As operações de proteção patrimonial mutualista de que trata o art. 269, <I>caput</I>, inciso XVII, ficam sujeitas à incidência da CBS, em regime específico, à alíquota prevista no art. 479, de acordo com o disposto nesta Seção. <BR><BR><I>Parágrafo único. </I>A intermediação de proteção patrimonial mutualista fica sujeita às regras previstas nas normas gerais de incidência de que trata o Título I deste Livro." (NR)</DIR>
+<DIR>"Art. 327-B.&nbsp;A base de cálculo da CBS no regime específico desta Seção é composta: <BR><BR>I - pela totalidade das receitas advindas das operações de proteção patrimonial mutualista; e (Art. 185 da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>II - por quaisquer outros valores que, independentemente de sua denominação, forma de cobrança, destinatário formal ou regularidade perante a legislação ou regulamentação aplicáveis, constituam, em substância, contraprestação pela operação de proteção patrimonial mutualista. <BR><BR><I>Parágrafo único. </I>Não constituem receitas das operações: <BR><BR>I - as contribuições destinadas a arcar com o custo do rateio do período de referência; <BR><BR>II - as contribuições de estabilização do rateio, inclusive os valores que, na forma da regulamentação aplicável, componham o patrimônio líquido do grupo de proteção patrimonial mutualista; <BR><BR>III - os rendimentos auferidos em aplicações financeiras das reservas técnicas do grupo de proteção patrimonial mutualista; e <BR><BR>IV - os valores provenientes de alienações de salvados, quando atribuídos ao grupo de proteção patrimonial mutualista." (NR)</DIR>
+<DIR>"Art. 327-C.&nbsp;O contribuinte da CBS é a administradora de operações de proteção patrimonial mutualista. <BR><BR><I>Parágrafo único. </I>Na hipótese do art. 327-B, <I>caput</I>, inciso II, é contribuinte da CBS a pessoa jurídica que auferir, em nome próprio, os valores que constituam, em substância, contraprestação pela operação de proteção patrimonial mutualista, inclusive a associação de proteção patrimonial mutualista." (NR)</DIR>
+<DIR>"Art. 327-D.&nbsp;Nas operações de que trata esta Seção aplica-se o disposto no art. 145-A, parágrafo único, inciso I." (NR)</DIR>
+<DIR>"Art. 329.&nbsp;....................................................................................................... <BR>......................................................................................................................... <BR><BR>§ 2º Tratando-se de deduções que correspondam à aquisição de bens ou serviços, será apropriado o crédito no período de apuração subsequente ao da utilização como dedução, na proporção das deduções revertidas nos termos do § 1º. <BR>........................................................................................................................... <BR><BR>§ 7º Nas operações de que trata o art. 269, <I>caput</I>, inciso XI, não serão consideradas na composição da receita total as receitas correspondentes a segurados que sejam contribuintes do regime regular e façam jus à apropriação de créditos nos termos do art. 319, § 1º." (NR)</DIR>
+<DIR>"Art. 330.&nbsp;......................................................................................................... <BR>........................................................................................................................... <BR><BR><I>Parágrafo único. </I>Relativamente aos serviços de que trata este Capítulo, aplica-se: <BR><BR>I - o disposto no art. 145-A, parágrafo único, inciso I, para os contribuintes de que trata o inciso II do <I>caput</I> deste artigo; e <BR><BR>II - o disposto no art. 145-A, parágrafo único, inciso II, para os demais casos." (NR)</DIR>
+<DIR>"Art. 334.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 1º A apuração da CBS no regime específico de que trata o <I>caput</I> não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços, salvo nas hipóteses de dedução de base de cálculo, nos termos previstos neste artigo. <BR><BR>§ 2º Os documentos fiscais relativos aos bens e serviços adquiridos que permitam deduções de base de cálculo deverão ser registrados em evento mensal na DeRE, no período de apuração correspondente à data de emissão do documento fiscal, inclusive nas hipóteses em que a dedução seja aproveitada, total ou parcialmente, em período de aferição subsequente. <BR><BR>§ 3º Em caso de creditamento indevido decorrente da inobservância do disposto no <I>caput</I> ou no § 2º: <BR><BR>I - serão aplicáveis os acréscimos previstos no art. 27, § 2º a § 4º, nos termos do art. 44, § 2º, inciso I; e <BR><BR>II - não caracteriza fato superveniente a efetivação da dedução em período de aferição subsequente nem a retificação ou a complementação das informações registradas na DeRE." (NR)</DIR>
+<DIR>"Art. 351.&nbsp;.........................................................................................................<BR>.......................................................................................................................... <BR><BR>§ 1º A apuração da CBS no regime específico de concursos de prognósticos não implica estorno, parcial ou integral, dos créditos relativos às aquisições de bens e serviços, salvo nas hipóteses de dedução de base de cálculo, nos termos previstos neste artigo. <BR><BR>§ 2º Os documentos fiscais relativos aos bens e serviços adquiridos que permitam deduções de base de cálculo deverão ser registrados em evento mensal na DeRE, no período de apuração correspondente à data de emissão do documento fiscal, inclusive nas hipóteses em que a dedução seja aproveitada, total ou parcialmente, em período de aferição subsequente. <BR><BR>§ 3º Em caso de creditamento indevido decorrente da inobservância do disposto no <I>caput</I> ou no § 2º: <BR><BR>I - serão aplicáveis os acréscimos previstos no art. 27, § 2º a § 4º, nos termos do art. 44, § 2º, inciso I; e <BR><BR>II - não caracteriza fato superveniente a efetivação da dedução em período de aferição subsequente nem a retificação ou a complementação das informações registradas na DeRE." (NR)</DIR>
+<DIR>"Art. 355.&nbsp;......................................................................................................... <BR>........................................................................................................................... <BR><BR><I>Parágrafo único. </I>Relativamente aos serviços de que trata este artigo, aplica-se o disposto no art. 145-A, parágrafo único, inciso II." (NR)</DIR>
+<DIR>"Art. 360.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 3º ................................................................................................................... <BR><BR>I - nas operações de permuta entre bens imóveis, exceto sobre a torna, que será tributada nos termos do § 4º;<BR>........................................................................................................................... <BR><BR>§ 4º Nas operações de permuta entre bens imóveis com torna, a parcela da alienação imobiliária correspondente: <BR><BR>I - à torna recebida em dinheiro ou em bens ou serviços, exceto bens imóveis, será tributada conforme o regime específico de bens imóveis previsto neste Capítulo; e <BR><BR>II - à torna paga mediante fornecimento de bens ou serviços, exceto bens imóveis, constitui operação autônoma, sujeita às regras de incidência da CBS aplicáveis ao fornecimento. <BR>............................................................................................................................. <BR><BR>§ 12-A. Para fins do disposto no inciso IV do <I>caput</I>, compreende-se como administração de bem imóvel a prestação de serviço de: <BR><BR>I - gestão predial; <BR><BR>II - gestão de condomínio edilício pelo próprio condomínio, na hipótese do art. 25, § 4º, ou por terceiro; e <BR><BR>III - gestão de locações ou de outras formas de cessão ou permissão de uso a qualquer título. <BR><BR>§ 13. Para fins do inciso V do <I>caput</I>, considera-se serviço de construção civil a execução, por administração, empreitada ou subempreitada, de: <BR><BR>I - obras de edificações e de infraestruturas e quaisquer outras obras de engenharia civil, hidráulica ou elétrica, incluindo as seguintes atividades, desde que vinculadas fisicamente à execução das referidas obras: </DIR>
+<DIR><EM>a) </EM>preparação do terreno, montagem do canteiro da obra, escavação, movimentação de terras, fundação, terraplanagem, escoramento, pavimentação e drenagem; e <BR><EM>b) </EM>instalação e montagem, no local da obra, de bens que se incorporam ao imóvel de forma permanente; e <BR><BR>II - ampliação, demolição, reparação e reforma das edificações e das infraestruturas a que se refere o inciso I. <BR><BR>§ 14. Não se considera serviço de construção civil para os fins do § 13: <BR><BR>I - o fornecimento isolado de bens materiais empregados na obra, ainda que entregues no local do imóvel, sem a prestação conjunta do serviço de construção civil pelo mesmo fornecedor; e <BR><BR>II - o fornecimento de bens materiais em conjunto com serviço de construção civil, ainda que entregues no local do imóvel, que não forem incorporados definitivamente ao imóvel. <BR><BR>§ 15. Para fins dos § 13 e § 14, consideram-se incorporados definitivamente ao imóvel aqueles bens materiais que: <BR><BR>I - sejam consumidos ou exauridos integralmente no curso de execução da obra; ou <BR><BR>II - não sejam passíveis de separação sem prejuízo à funcionalidade ou integridade da construção." (NR)</DIR>
+<DIR>"Art. 363.&nbsp;.........................................................................................................<BR>.......................................................................................................................... <BR><BR>§ 4º Para fins do disposto no inciso V do <I>caput</I>, considera-se ocorrido o fato gerador: <BR><BR>I - na hipótese de fornecimento para administração pública direta, autarquias e fundações públicas, no momento previsto no art. 11, § 2º; ou <BR><BR>II - nas demais hipóteses, no momento previsto no art. 11, § 3º. <BR><BR>§ 5º Aplica-se o disposto no art. 11, § 5º, ao pagamento, integral ou parcial, anterior ao fornecimento, inclusive às arras ou sinal, ainda que vigente a condição suspensiva de que trata o inciso III do § 1º deste artigo. <BR><BR>§ 6º O mero recebimento de valores a título de garantia contratual sob a modalidade de caução não está sujeito à incidência da CBS. <BR><BR>§ 7º Na hipótese do § 6º, considera-se ocorrido o fato gerador apenas no momento e na proporção em que os valores da caução forem revertidos em favor do caucionado." (NR)</DIR>
+<DIR>"Art. 373.&nbsp;......................................................................................................... <BR><BR>I - o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de seu valor de mercado; ou <BR>.......................................................................................................................... <BR><BR><I>Parágrafo único. </I>No caso de incorporação imobiliária e parcelamento de solo, ainda que identificado o valor de mercado de cada imóvel resultante da divisão, o valor do redutor de ajuste poderá ser alocado na proporção de sua área, observado o disposto no art. 374." (NR)</DIR>
+<DIR>"Art. 375.&nbsp;......................................................................................................... <BR>.......................................................................................................................... <BR><BR>§ 4º-A. O disposto no inciso II do <I>caput</I> também se aplica ao parcelamento do solo em fase de execução de obras em 31 de dezembro de 2026.<BR>......................................................................................................................... <BR><BR>§ 11. Deverá ser utilizado valor estimado para cálculo do redutor de ajuste atribuído às unidades resultantes do processo de incorporação ou parcelamento do solo, quando, no início das vendas: <BR><BR>I - houver contrapartidas de ordem urbanística e ambiental: </DIR>
+<DIR><EM>a) </EM>com previsão de entrega em data futura; ou <BR><EM>b) </EM>cujo pagamento ainda não tiver ocorrido; ou <BR><BR>II - o valor de aquisição do imóvel sobre o qual está sendo realizado o empreendimento imobiliário corresponder a percentual do valor de venda das unidades imobiliárias resultantes do processo de incorporação ou parcelamento do solo. <BR><BR>§ 12. A composição do redutor de ajuste aplicável ao empreendimento imobiliário se torna definitiva na primeira alienação de unidade imobiliária ocorrida a partir de 1º de janeiro de 2027, admitida a correção pelo IPCA de que trata o art. 370, parágrafo único<EM>.</EM> <BR>.............................................................................................................." (NR)</DIR>
+<DIR>"Art. 375-A.&nbsp;Nas hipóteses previstas no art. 375, § 11, o contribuinte deverá recalcular a CBS incidente na alienação das unidades resultantes, nos termos de ato conjunto da RFB e do CGIBS, nas seguintes ocasiões: <BR><BR>I - até o último dia útil do mês seguinte ao da conclusão da obra, caracterizada pela emissão do "habite-se", do termo de verificação de obra ou de documento equivalente, com relação às estimativas previstas no art. 375, § 11, incisos I e II; e <BR><BR>II - anualmente, até o último dia útil do mês de dezembro de cada exercício, a partir do ano seguinte ao recálculo previsto no inciso I, com relação à estimativa prevista no art. 375, § 11, inciso II. <BR><BR>§ 1º No recálculo previsto no inciso I do <I>caput</I>: <BR><BR>I - a diferença de tributo deverá ser recolhida até o último dia útil do mês seguinte ao do recálculo: </DIR>
+<DIR><EM>a) </EM>caso os valores estimados sejam superiores aos efetivamente incorridos, com relação às contrapartidas de ordem urbanística e ambiental; ou <BR><EM>b) </EM>caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja superior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II; e <BR><BR>II - os valores recolhidos a maior poderão ser apropriados como crédito de CBS ou restituídos: </DIR>
+<DIR><EM>a) </EM>caso o valor estimado seja inferior ao efetivamente incorrido, com relação às contrapartidas de ordem urbanística e ambiental; ou <BR><EM>b) </EM>caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja inferior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II. <BR><BR>§ 2º O recálculo previsto no inciso II do <I>caput</I> deste artigo aplica-se à CBS incidente sobre as parcelas da alienação das unidades imobiliárias pagas após a data de conclusão da obra, até a apuração do valor efetivamente incorrido na aquisição do imóvel de que trata o art. 375, § 11, inciso II, observando-se o seguinte: <BR><BR>I - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja superior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II, sobre essas parcelas, a diferença de tributo deverá ser recolhida até o último dia útil de janeiro do ano seguinte ao do recálculo anual; ou <BR><BR>II - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja inferior ao decorrente da aplicação do percentual de que trata o art. 375, § 11, inciso II, sobre essas parcelas, o valor recolhido a maior poderá ser apropriado como crédito de CBS ou restituído. <BR><BR>§ 3º Para fins do disposto nos § 1º e § 2º, deverão ser atualizados pelo IPCA até o mês anterior ao do recálculo: <BR><BR>I - os valores das estimativas previstas no art. 375, § 11, a partir do mês seguinte ao da formação do redutor de ajuste do qual fazem parte; <BR><BR>II - os gastos com bens e serviços incorridos na execução das contrapartidas, a partir do mês subsequente ao da realização do gasto; e <BR><BR>III - os valores decorrentes da aplicação dos percentuais do valor de venda das unidades imobiliárias, a partir do mês subsequente ao da alienação de cada unidade. <BR><BR>§ 4º O pagamento das diferenças de tributo previstas no inciso I do § 1º e no inciso I do § 2º deste artigo após a data do vencimento será efetuado com os acréscimos de que trata o art. 27, § 2º. <BR><BR>§ 5º A produção de efeitos do disposto no inciso II do § 1º e no inciso II do § 2º deste artigo fica condicionada ao cumprimento do requisito estabelecido pelo art. 38, <I>caput</I>, inciso II, cuja verificação pelas administrações tributárias poderá ocorrer em momento posterior. <BR><BR>§ 6º Ficam asseguradas a apropriação e a utilização dos créditos relativos aos gastos incorridos com bens e serviços adquiridos para a realização das contrapartidas ocorridos após o recálculo de que trata o inciso I do <I>caput</I> deste artigo, nos termos dos art. 47 a art. 64. <BR><BR>§ 7º O disposto neste artigo não afeta o redutor de ajuste aplicado às unidades imobiliárias resultantes do empreendimento." (NR)</DIR>
+<DIR>"Art. 380.&nbsp;....................................................................................................... <BR>......................................................................................................................... <BR><BR>§ 7º Nas operações de incorporação imobiliária e de parcelamento do solo, a CBS devida em cada pagamento será calculada mediante aplicação da alíquota vigente na data do ato de alienação, nos termos do art. 363, <I>caput</I>, inciso I, e § 1º." (NR)</DIR>
+<DIR>"Art. 382.&nbsp;........................................................................................................ <BR>.......................................................................................................................... <BR><BR>§ 1º-A. A pessoa física que não mais preencher os requisitos para enquadramento como contribuinte da CBS, previstos no <I>caput</I>, retornará à condição de não contribuinte no ano-calendário seguinte. <BR>........................................................................................................................." (NR)</DIR>
+<DIR>"Art. 391.&nbsp;........................................................................................................<BR>.......................................................................................................................... <BR><BR>§ 4º Não se aplica a anulação de crédito de que trata o inciso II do § 2º quando a operação for beneficiada com alíquota zero com fundamento em outro dispositivo." (NR)</DIR>
+<DIR>"Art. 393.&nbsp;......................................................................................................... <BR><BR>§ 1º A opção de que trata o <I>caput</I> será formalizada no período compreendido entre o primeiro dia de setembro e o último dia do mês de novembro do ano anterior e produzirá efeitos a partir do primeiro dia do ano-calendário seguinte ao da opção, ressalvado o disposto no § 3º. <BR>........................................................................................................................." (NR)</DIR>
+<DIR>"Art. 435.&nbsp;......................................................................................................... <BR><BR>I - a inscrição específica ativa em cadastro da Superintendência da Zona Franca de Manaus - Suframa, para a pessoa jurídica que desenvolva atividade comercial, de fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e <BR><BR>II - a inscrição específica ativa em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa, com base nos respectivos processos produtivos básicos, para pessoa jurídica que desenvolva atividade industrial incentivada. <BR>...................................................................................................................... <BR><BR>§ 6º ............................................................................................................. <BR>...................................................................................................................... <BR><BR>II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser adequados à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS; e<BR>..................................................................................................................... <BR><BR>§ 7º ............................................................................................................. <BR>...................................................................................................................... <BR><BR>VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação, hipótese em que as autoridades fiscais deverão exigir o tributo que deixou de ser recolhido no período correspondente. (Art. 327-A, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025) <BR><BR>§ 8º A Suframa disponibilizará, anualmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período." (NR)</DIR>
+<DIR>"Art. 438.&nbsp;......................................................................................................... <BR><BR>I - a inscrição específica ativa em cadastro da Suframa, para a pessoa jurídica que desenvolva atividade comercial, fornecimento de serviços ou industrial não alcançada pelo disposto no inciso II; e <BR><BR>II - a inscrição específica ativa em cadastro da Suframa e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa para desenvolvimento de atividade de industrialização de produtos em cuja composição final haja preponderância de matérias-primas de origem regional, provenientes dos segmentos animal, vegetal, mineral, exceto os minérios do Capítulo 26 da NCM/SH, ou agrossilvopastoril, nos termos de resolução do Conselho de Administração da Suframa, observada a legislação ambiental pertinente, para pessoa jurídica que desenvolva atividade industrial incentivada. <BR>......................................................................................................................... <BR><BR>§ 7º ................................................................................................................ <BR>........................................................................................................................ <BR><BR>II - os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa, os quais deverão ser adequados à legislação vigente, nos prazos e termos definidos em ato conjunto da RFB, da Suframa e do CGIBS. <BR><BR>§ 8º ................................................................................................................. <BR>.......................................................................................................................... <BR><BR>VI - for constatado o descumprimento do processo produtivo básico ou de outros compromissos assumidos pelo sujeito passivo por ocasião da aprovação do projeto técnico-econômico e dos investimentos em pesquisa, desenvolvimento e inovação, hipótese em que as autoridades fiscais deverão exigir o tributo que deixou de ser recolhido no período correspondente. <BR><BR>§ 9º A Suframa disponibilizará, anualmente, às administrações tributárias federal, estadual e municipal dos bens incentivados os pareceres de acompanhamento dos projetos técnico-econômicos, ou documentos com efeito equivalente, elaborados no período." (NR)</DIR>
+<DIR>"Art. 518.&nbsp;......................................................................................................... <BR><BR>§ 1º ................................................................................................................... <BR><BR>I - tem como objetivo o incentivo à produção de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; e <BR>........................................................................................................................ <BR><BR>§ 2º ................................................................................................................. <BR><BR>I - de veículos equipados com motor elétrico que tenha capacidade de tracionar o veículo somente com energia elétrica, permitida a associação com motor de combustão interna que utilize biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; <BR><BR>II - de veículos tracionados por motor de combustão interna que utilizem biocombustíveis isolada ou cumulativamente com combustíveis derivados de petróleo; <BR><BR>III - de partes, peças, componentes, conjuntos e subconjuntos - acabados e semiacabados - e pneumáticos, destinados aos veículos de que trata o inciso I; e <BR><BR>IV - de partes, peças, componentes, conjuntos e subconjuntos - acabados e semiacabados - e pneumáticos, destinados aos veículos de que trata o inciso II. <BR><BR>§ 2º-A. A pessoa jurídica titular de projeto para a produção dos: <BR><BR>I - veículos de que trata o inciso II do § 2º deverá iniciar a produção, no estabelecimento incentivado, dos veículos de que trata o inciso I do § 2º até 1º de janeiro de 2028; e <BR><BR>II - produtos de que trata o inciso IV do § 2º deverá iniciar a produção, no estabelecimento incentivado, dos produtos de que trata o inciso III do § 2º até 1º de janeiro de 2028. <BR><BR>§ 3º A pessoa jurídi/a habilitada à fruição do benefício de que trata o <I>caput</I> deverá: <BR>.................................................................................................................." (NR)</DIR>
+<DIR>"Art. 519.&nbsp;.................................................................................................. <BR><BR><I>Parágrafo único. </I>O Ministério do Desenvolvimento, Indústria, Comércio e Serviços encaminhará à RFB, anualmente, os resultados das auditorias relativas ao cumprimento dos requisitos referidos no art. 518, § 3º, inciso II." (NR)</DIR>
+<DIR>"Art. 523.&nbsp;......................................................................................................... <BR>........................................................................................................................... <BR><BR>§ 2º Consideram-se débitos próprios do estabelecimento habilitado e localizado na região incentivada os débitos da pessoa jurídica em relação a impostos e contribuições federais e seus acréscimos legais ocorridos no mês, multiplicados pela fração correspondente à razão entre o valor total da venda dos produtos incentivados fabricados no estabelecimento habilitado e o valor total da venda dos produtos fabricados por todos os estabelecimentos da pessoa jurídica nos três meses anteriores ao fato gerador dos impostos ou das contribuições federais. <BR><BR>§ 3º O valor total da venda dos produtos referido no § 2º corresponde ao total das notas fiscais eletrônicas emitidas na venda de veículos e de suas partes, peças, componentes, conjuntos e subconjuntos - acabados e semiacabados - e pneumáticos, excluídas as vendas canceladas, as vendas devolvidas, os impostos e as contribuições incidentes sobre a operação de venda e os descontos incondicionais concedidos." (NR)</DIR>
+<DIR>"Art. 528.&nbsp;.........................................................................................................<BR>.......................................................................................................................... <BR><BR>§ 2º .................................................................................................................. <BR><BR>I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na Zona Franca de Manaus, conforme projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa; ou <BR>.......................................................................................................................... <BR><BR>§ 3º O importador deverá declarar a CBS suspensa na importação, com os acréscimos legais cabíveis, contados da data da emissão do documento fiscal que acobertou a importação, na forma do art. 27, § 2º, por meio do registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais e aos bens de uso ou consumo pessoal, quando: <BR><BR>I - da remessa dos bens materiais para fora da Zona Franca de Manaus antes da conversão em isenção de que trata o § 2º, inclusive nos casos de revenda, transferência, locação, comodato, doação, arrendamento ou outra forma de alienação ou de cessão; ou <BR><BR>II - ocorrer qualquer situação em que a suspensão de que trata o <I>caput</I> não seja convertida na isenção de que trata o § 2º ou na hipótese de utilização dos bens como uso ou consumo pessoal, antes da referida conversão. <BR><BR>§ 4º ......................................................................................................... <BR>.................................................................................................................. <BR><BR>V - demonstração ou exposição em feiras e eventos; <BR><BR>VI - industrialização por encomenda; <BR><BR>VII - calibração, certificação, teste ou ensaio técnico em laboratório ou instituição credenciada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia - Inmetro ou por organismo de avaliação da conformidade reconhecido; e <BR><BR>VIII - treinamento de pessoal do importador no manuseio, operação ou manutenção do bem, quando realizado nas instalações do fabricante ou em centro de treinamento autorizado.<BR>.................................................................................................................." (NR)</DIR>
+<DIR>"Art. 536.&nbsp;.........................................................................................................<BR>.......................................................................................................................... <BR><BR>§ 2º ................................................................................................................. <BR><BR>I - quando os bens importados forem consumidos ou incorporados em processo produtivo do importador na respectiva Área de Livre Comércio, conforme projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa; ou <BR>......................................................................................................................... <BR><BR>§ 3º O importador deverá declarar a CBS suspensa na importação, com os acréscimos legais cabíveis, contados da data da emissão do documento fiscal que acobertou a importação, na forma do art. 27, § 2º, por meio do registro de evento fiscal no referido documento, permitida, ao contribuinte sujeito ao regime regular da CBS, a apropriação e a utilização de créditos na forma dos art. 47 a art. 61 em relação aos valores efetivamente pagos, exceto em relação aos acréscimos legais e aos bens de uso ou consumo pessoal, quando: <BR><BR>I - da remessa dos bens materiais para fora da Área de Livre Comércio antes da conversão em isenção de que trata o § 2º, inclusive nos casos de revenda, transferência, locação, comodato, doação, arrendamento ou outra forma de alienação ou de cessão; ou <BR><BR>II - ocorrer qualquer situação em que a suspensão de que trata o <I>caput</I> deste artigo não seja convertida na isenção de que trata o § 2º ou na hipótese de utilização dos bens como uso ou consumo pessoal, antes da referida conversão. <BR><BR>§ 4º ......................................................................................................... <BR>.................................................................................................................. <BR><BR>V - demonstração ou exposição em feiras e eventos; <BR><BR>VI - industrialização por encomenda; <BR><BR>VII - calibração, certificação, teste ou ensaio técnico em laboratório ou instituição credenciada pelo Inmetro ou por organismo de avaliação da conformidade reconhecido; e <BR><BR>VIII - treinamento de pessoal do importador no manuseio, operação ou manutenção do bem, quando realizado nas instalações do fabricante ou em centro de treinamento autorizado.<BR>..................................................................................................................." (NR)</DIR>
+<DIR>"Art. 606.&nbsp;....................................................................................................... <BR>........................................................................................................................ <BR><BR>§ 3º O contribuinte deverá manter memória de cálculo que demonstre, de forma individualizada por item do estoque de abertura, a apuração do crédito presumido, bem como a documentação comprobatória correspondente. <BR><BR>§ 4º A memória de cálculo e a documentação correspondente de que trata o § 3º deverão ser mantidas pelo prazo mínimo de cinco anos, a contar do primeiro período de utilização do crédito presumido, nos termos da legislação vigente." (NR)</DIR>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 2º&nbsp;Ficam revogados os seguintes dispositivos do Decreto nº 12.955, de 29 de abril de 2026: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o parágrafo único do art. 279; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - o inciso III do <I>caput</I> do art. 291; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - o § 5º do art. 310; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - os incisos I e II do <I>caput</I> do art. 315; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - o parágrafo único do art. 316; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - o § 4º do art. 319; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - os § 5º e § 6º do art. 323; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - o inciso II do § 1º do art. 329; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - o parágrafo único do art. 334; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - o parágrafo único do art. 351; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XI - os incisos I e II do § 12 do art. 375; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XII - o inciso I do § 3º do art. 518. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 3º&nbsp;Este Decreto entra em vigor e produz efeitos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - em 1º de janeiro de 2027, quanto às alterações promovidas nos art. 528 a art. 536 do Decreto nº 12.955, de 29 de abril de 2026; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - na data de sua publicação, quanto aos demais dispositivos. </P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp; Brasília, 2 de dezembro de 2026; 205º da Independência e 138º da República. </P>
+<P>LUIZ INÁCIO LULA DA SILVA <BR>Dario Carnevalli Durigan </P>
+						</div>
+					    
+				</div>
+				
+
+                                            <br>
+                                            <div class="rodapeTexto">
+                                                <div class="texto">
+                                                    Este texto não substitui o original publicado no Diário Oficial da União - Seção 1 - Edição Extra - A de 02/12/2026
+                                                </div>
+                                            </div>
+
+					<br><br>
+					<div class="publicacoesTI">
+                                            <strong>Publicação:</strong>
+                                            <ul class="listaMarcada">
+                                                    <li>
+                                                        
+                                                        Diário Oficial da União - Seção 1 - Edição Extra - A
+                                                         - 2/12/2026, Página 1 
+                                                        
+                                                        (Publicação Original)
+                                                        
+                                                    </li>
+                                            </ul>
+					</div>
+
+
+
+			</div> <!-- content // -->
+		</div> <!-- documentContent // -->
+	</div> <!-- portal-content-wrapper // -->
+</div> <!-- portal-column-content // --> 
+
+<!-- JS do portal-tema: necessário para o botão de compartilhamento -->
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/vendor-bundle.js"></script>
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/camara-bundle.js"></script>
+
+</div></div>
+<div class="js-mmenu-container">
+      
+
+      
+      
+
+      
+
+      <footer role="contentinfo" class="rodape-portal">
+        <!-- Coloque aqui o endere&#231;o e demais informa&#231;&#245;es de assinatura -->
+        <address class="rodape-portal-info">
+          <div class="container">
+            <div class="rodape-portal-info__nome">
+              <p>
+                <strong id="legislaturaRodape">57ª Legislatura - 4ª Sessão Legislativa Ordinária</strong>
+              </p>
+            </div>
+
+            <div class="l-rodape-info">
+              <div class="l-rodape-info__local rodape-portal-info__texto">
+                <span class="rodape-info">Câmara dos Deputados - Palácio do Congresso Nacional - Praça
+                  dos Três Poderes</span>
+                <span class="rodape-info">Brasília - DF - Brasil - CEP 70160-900</span>
+                <span class="rodape-info"><span class="rodape-info__destaque">CNPJ:</span>
+                  00.530.352/0001-59</span>
+              </div>
+
+              <div class="l-rodape-info__telefones rodape-portal-info__texto">
+                <ul class="list-unstyled" aria-label="Número para contato e horário de atendimento">
+                  <li>
+                    <span class="rodape-info__destaque">Disque-Câmara:</span>
+                    <a href="tel:0800-0-619-619">0800-0-619-619</a>, das 8h às
+                    20h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento por WhatsApp:</span>
+                    <a href="https://wa.me//556132160000?text">(61) 3216-0000</a>, das 8h às 19h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento presencial:</span>
+                    das 9h às 19h
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="acesso-provedor text-right">
+              <a title="Autenticar-se no site" href="/login_form">
+                <i class="fas fa-lock" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </address>
+        <!-- Coloque aqui a lista de redes sociais da C&#226;mara -->
+        <div class="rodape-portal-links rodape-portal-links--redes-sociais">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Câmara nas redes sociais">
+              <li class="rodape-portal-links__item">
+                <a href="https://whatsapp.com/channel/0029Va2fexI3gvWgfMs6Fv31" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--whatsapp" aria-hidden="true"></span>
+                  <span class="sr-only">Whatsapp</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://t.me/CamaradosDeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--telegram" aria-hidden="true"></span>
+                  <span class="sr-only">Telegram</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.facebook.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--facebook" aria-hidden="true"></span>
+                  <span class="sr-only">Facebook</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://twitter.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--twitter" aria-hidden="true"></span>
+                  <span class="sr-only">X</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.youtube.com/channel/UC-ZkSRh-7UEuwXJQ9UMCFJA" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--youtube" aria-hidden="true"></span>
+                  <span class="sr-only">Youtube</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://tiktok.com/@camaradosdeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--tiktok" aria-hidden="true"></span>
+                  <span class="sr-only">Tiktok</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.instagram.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--instagram" aria-hidden="true"></span>
+                  <span class="sr-only">Instagram</span>
+                </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://www.threads.com/@camaradosdeputados" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--threads" aria-hidden="true"></span>
+                      <span class="sr-only">Threads</span>
+                  </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://bsky.app/profile/camara.leg.br" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--bluesky" aria-hidden="true"></span>
+                      <span class="sr-only">Bluesky</span>
+                  </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Coloque aqui a lista de links de apoio do rodap&#233; -->
+        <div class="rodape-portal-links rodape-portal-links--apoio">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Links de apoio">
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/sobre-o-portal" class="rodape-portal-links__link">Sobre o portal</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade" class="rodape-portal-links__link">Termos de uso</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/aplicativos/" class="rodape-portal-links__link">Aplicativos</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.camara.leg.br/extranet" class="rodape-portal-links__link">Extranet</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+
+      <div class="barra-carregando" style="display: none">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Carregando</h5>
+            </div>
+            <div class="modal-body">
+              <p>Por favor, aguarde.</p>
+              <div class="progress">
+                <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+                  <span class="sr-only"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>

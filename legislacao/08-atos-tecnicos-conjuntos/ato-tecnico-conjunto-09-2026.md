@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 26/10/2026, seção 1, página 35"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/26090508-20261019-atc-rfb-cgibs-nba-9-2026-assinado-29-as-261026-090221.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto RFB / CGIBS nº 9, de 20 de outubro de 2026
@@ -23,7 +23,7 @@ A SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL, representada pela Secretári
 
 #### CAPÍTULO I
 
- DISPOSIÇÕES PRELIMINARES
+DISPOSIÇÕES PRELIMINARES
 
 Art. 1º Este Ato Técnico Conjunto disciplina a organização e o funcionamento dos trabalhos de cooperação entre a Secretaria Especial da Receita Federal do Brasil - RFB e a Diretoria Executiva do Comitê Gestor do Imposto sobre Bens e Serviços - DIREX, destinados à implementação da reforma tributária sobre o consumo, instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
 
@@ -53,11 +53,11 @@ IV - compartilhamento e intercâmbio de modelos, códigos e padrões utilizados 
 
 #### CAPÍTULO II
 
- DOS TRABALHOS CONJUNTOS
+DOS TRABALHOS CONJUNTOS
 
 ##### Seção I
 
- Da organização
+Da organização
 
 Art. 4º Os trabalhos conjuntos serão organizados nas seguintes instâncias:
 
@@ -79,7 +79,7 @@ III - Grupos de Trabalho Interinstitucionais - GTI estruturais, normativos, oper
 
 ##### Seção II
 
- Das Coordenações Normativa e Operacional
+Das Coordenações Normativa e Operacional
 
 Art. 5º Compete à Coordenação Normativa:
 
@@ -115,7 +115,7 @@ Parágrafo único. As deliberações serão aprovadas pelo voto favorável de, n
 
 ##### Seção III
 
- Dos GTI
+Dos GTI
 
 Art. 8º Ficam instituídos os seguintes GTI:
 
@@ -215,7 +215,7 @@ Parágrafo único. As deliberações dos GTI serão aprovadas pelo voto favoráv
 
 #### CAPÍTULO III
 
- DISPOSIÇÕES FINAIS
+DISPOSIÇÕES FINAIS
 
 Art. 13. As instâncias a que se refere o art. 4º serão compostas pelos representantes constantes dos seguintes Anexos:
 
@@ -233,15 +233,15 @@ Art. 17. Este Ato Técnico Conjunto entra em vigor na data de sua publicação n
 
 ADRIANA GOMES RÊGO
 
- Secretária Especial Adjunta da Receita Federal do Brasil
+Secretária Especial Adjunta da Receita Federal do Brasil
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor Executivo do Comitê Gestor do Imposto sobre Bens e Serviços
+Diretor Executivo do Comitê Gestor do Imposto sobre Bens e Serviços
 
 ## ANEXO I
 
- MEMBROS TITULARES E SUPLENTES DAS INSTÂNCIAS DE TRABALHO
+MEMBROS TITULARES E SUPLENTES DAS INSTÂNCIAS DE TRABALHO
 
 ## Anexo I
 
@@ -1692,7 +1692,7 @@ Secretaria Especial da Receita Federal do Brasil - RFB Diretoria Executiva do Co
 
 ## ANEXO II
 
- MEMBROS PARTICIPANTES DOS GTI
+MEMBROS PARTICIPANTES DOS GTI
 
 ## Anexo II
 

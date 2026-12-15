@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 727, de 3 de setembro de 2026"
 publicacao: "Publicado(a) no DOU de 09/09/2026, seção 1-A, página 1"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 727, de 3 de setembro de 2026

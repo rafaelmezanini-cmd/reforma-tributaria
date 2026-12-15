@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 19/11/2026, seção 1-C, página 36"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 8, de 13 de novembro de 2026
@@ -33,8 +33,8 @@ Art. 3º Este Ato Conjunto entra em vigor na data de sua publicação no Diário
 
 ROBINSON SAKIYAMA BARREIRINHAS
 
- Secretário Especial da Receita Federal do Brasil
+Secretário Especial da Receita Federal do Brasil
 
 FLAVIO CESAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor do Imposto sobre Bens e Serviços
+Presidente do Comitê Gestor do Imposto sobre Bens e Serviços

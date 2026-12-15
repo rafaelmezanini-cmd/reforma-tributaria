@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 08/09/2026, seção 1, página 68"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202609/08090150-minuta-ato-tecnico-conjunto-nba-4-split-assinado-assinado-assinado-1.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto Suara / CGIBS nº 4, de 28 de agosto de 2026
@@ -33,16 +33,16 @@ Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de s
 
 GUSTAVO ANDRADE MANRIQUE
 
- Subsecretário de Arrecadação, Cadastros e Atendimento da RFB
+Subsecretário de Arrecadação, Cadastros e Atendimento da RFB
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor-Executivo do CGIBS
+Diretor-Executivo do CGIBS
 
 ERITON LIMA DE OLIVEIRA
 
- Coordenador-Geral de Arrecadação e Direito Creditório da RFB
+Coordenador-Geral de Arrecadação e Direito Creditório da RFB
 
 WELLINGTON ALVES DA SILVA SOBRINHO
 
- Diretor de Arrecadação e Cobrança do CGIBS
+Diretor de Arrecadação e Cobrança do CGIBS

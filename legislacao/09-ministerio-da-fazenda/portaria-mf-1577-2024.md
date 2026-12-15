@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 1577, de 1º de outubro de 2024"
 publicacao: "Publicado(a) no DOU de 02/10/2024, seção 1, página 84"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria MF nº 1577, de 1º de outubro de 2024
@@ -22,7 +22,7 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe confere o inciso
 
 #### CAPÍTULO I
 
- DA INSTITUIÇÃO DO PAT-RTC 2
+DA INSTITUIÇÃO DO PAT-RTC 2
 
 Art. 1º Fica instituída, no âmbito do Ministério da Fazenda, a segunda fase do Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo (PAT-RTC 2).
 
@@ -44,7 +44,7 @@ III - Grupos Técnicos.
 
 #### CAPÍTULO II
 
- DA COMISSÃO DE SISTEMATIZAÇÃO
+DA COMISSÃO DE SISTEMATIZAÇÃO
 
 Art. 2º Compete à Comissão de Sistematização, instância máxima do PAT-RTC 2:
 
@@ -66,7 +66,7 @@ Art. 3º A Comissão de Sistematização do PAT-RTC 2 será composta pelos mesmo
 
 #### CAPÍTULO III
 
- DO GRUPO DE ANÁLISE JURÍDICA
+DO GRUPO DE ANÁLISE JURÍDICA
 
 Art. 4º Compete ao Grupo de Análise Jurídica:
 
@@ -82,7 +82,7 @@ Art. 5º O Grupo de Análise Jurídica do PAT-RTC 2 será composto pelos mesmos 
 
 #### CAPÍTULO IV
 
- DO GRUPO TÉCNICO
+DO GRUPO TÉCNICO
 
 Art. 6º Fica instituído, no âmbito do PAT-RTC 2, o Grupo Técnico destinado à facilitação do desenvolvimento do sistema de recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na liquidação financeira da transação (GT 20 - Split Payment).
 
@@ -116,7 +116,7 @@ V - também poderá convidar para participar representantes de outros órgãos e
 
 #### CAPÍTULO V
 
- DA EQUIPE DE QUANTIFICAÇÃO
+DA EQUIPE DE QUANTIFICAÇÃO
 
 Art. 7º As instâncias do PAT-RTC 2 contarão com o apoio de uma Equipe de Quantificação, de caráter consultivo.
 
@@ -132,7 +132,7 @@ Art. 8º A Equipe de Quantificação do PAT-RTC 2 será composta pelos mesmos re
 
 #### CAPÍTULO VI
 
- DAS DISPOSIÇÕES FINAIS
+DAS DISPOSIÇÕES FINAIS
 
 Art. 9º A participação de membros de órgãos não vinculados ao Ministério da Fazenda, nos termos desta Portaria, terá o caráter de convite.
 

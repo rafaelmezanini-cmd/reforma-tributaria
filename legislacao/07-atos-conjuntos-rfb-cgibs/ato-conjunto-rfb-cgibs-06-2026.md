@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 29/08/2026, seção 1-B, página 1"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 6, de 28 de agosto de 2026
@@ -35,8 +35,8 @@ Art. 3º Este Ato Conjunto entra em vigor na data de sua publicação no Diário
 
 ROBINSON SAKIYAMA BARREIRINHAS
 
- Secretário Especial da Receita Federal do Brasil
+Secretário Especial da Receita Federal do Brasil
 
 FLAVIO CESAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor do Imposto sobre Bens e Serviços
+Presidente do Comitê Gestor do Imposto sobre Bens e Serviços

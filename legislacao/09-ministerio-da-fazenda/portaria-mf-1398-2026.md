@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 1398, de 20 de maio de 2026"
 publicacao: "Publicado(a) no DOU de 22/05/2026, seção 1, página 44"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria MF nº 1398, de 20 de maio de 2026
@@ -56,7 +56,7 @@ IV - propor e coordenar a execução de políticas de governança pública, em e
 
 "Seção III
 
- Da Coordenação de Assuntos Administrativos"
+Da Coordenação de Assuntos Administrativos"
 
 "Art. 16. À Coordenação de Assuntos Administrativos compete:
 

@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 12/11/2026, seção 1-A, página 1"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202611/12154837-ato-tecnico-conjunto-12-dir.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto Suana / CGIBS nº 12, de 10 de novembro de 2026
@@ -33,16 +33,16 @@ Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de s
 
 FABIANO COELHO
 
- Subsecretário de Administração Aduaneira da Receita Federal do Brasil
+Subsecretário de Administração Aduaneira da Receita Federal do Brasil
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor Executivo do Comitê Gestor do Imposto Sobre Bens e Serviços
+Diretor Executivo do Comitê Gestor do Imposto Sobre Bens e Serviços
 
 FELIPE MENDES MORAES
 
- Coordenador-Geral de Administração Aduaneira da Receita Federal do Brasil
+Coordenador-Geral de Administração Aduaneira da Receita Federal do Brasil
 
 LUIZ DIAS DE ALENCAR NETO
 
- Diretor de Informações Econômico-Fiscais do Comitê Gestor do Imposto Sobre Bens e Serviços
+Diretor de Informações Econômico-Fiscais do Comitê Gestor do Imposto Sobre Bens e Serviços

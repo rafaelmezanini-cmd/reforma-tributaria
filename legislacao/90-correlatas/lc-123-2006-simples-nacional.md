@@ -7,7 +7,7 @@ ementa: "Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Po
 url_fonte: "https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-norma-pl.html"
 url_texto: "https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html"
 tipo_texto: "texto atualizado/consolidado (Câmara)"
-texto_atualizado_pela_camara_em: "2026-10-22"
+texto_atualizado_pela_camara_em: "2026-11-30"
 normas_relacionadas_camara:
   - "Lei Complementar nº 238 de 21 de Outubro de 2026 (Poder Legislativo) - (Alteração). Art. 18-A, \"caput\", §§ 1º, 2º, 3º, inciso V ; Art. 18-C, \"caput\", §§ 2º, 3º, inciso I ; Art. 48, \"caput\", incisos I, IV ; Art. 49, \"caput\", inciso III."
   - "Lei Complementar nº 227 de 13 de Janeiro de 2026 (Poder Legislativo) - (Revogação Parcial). Art. 87-B, na redação dada pelo art. 517 da Lei Complementar nº 214, de 16/01/2025 ; Art. 41, § 4º, incisos I, II ; Art. 31, § 4º (em 30 de novembro de 2026) ; Art. 18, § 4º, inciso VI (em 01/01/2033)."
@@ -54,7 +54,7 @@ normas_relacionadas_camara:
   - "Lei Complementar nº 127 de 14 de Agosto de 2007 (Poder Legislativo) - (Revogação Parcial). Art. 21, caput, inciso II ; Art. 53, Parágrafo único."
   - "Lei Complementar nº 127 de 14 de Agosto de 2007 (Poder Legislativo) - (Alteração Condicionada). Art. 13, inciso VI ; Art. 18, § 5º, incisos II e VI ; Art. 33, § 2º."
   - "Decreto nº 6038 de 7 de Fevereiro de 2007 (Poder Executivo) - (Regulamentação). Art. 2º."
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 **LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006**
@@ -829,7 +829,7 @@ XIV - serviços de prótese em geral.
 
 § 5º-H. A vedação de que trata o inciso XII do *caput* do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
 
-§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: *(“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)*
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: *(“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014,* *com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)*
 
 I - *(Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014* *e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)*
 
@@ -1547,7 +1547,7 @@ b\) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n
 
 § 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o ICMS e o ISS na forma do Simples Nacional, em face da ultrapassagem dos limites estabelecidos na forma dos incisos I ou II do art. 19 e do art. 20. **(Vide Lei Complementar nº 214, de 16/1/2025)**
 
-§ 4º No caso de a microempresa ou a empresa de pequeno porte ser excluída do Simples Nacional no mês de janeiro, na hipótese do inciso I do *caput* do art. 30 desta Lei Complementar, os efeitos da exclusão dar-se-ão nesse mesmo ano. *(Vide Lei Complementar nº 227, de 13/1/2026)*
+§ 4º *(Revogado pela Lei Complementar nº 227, de 13/1/2026, em 30/11/2026)*
 
 § 5º Na hipótese do inciso II do *caput* deste artigo, uma vez que o motivo da exclusão deixe de existir, havendo a exclusão retroativa de ofício no caso do inciso I do *caput* do art. 29 desta Lei Complementar, o efeito desta dar-se-á a partir do mês seguinte ao da ocorrência da situação impeditiva, limitado, porém, ao último dia do ano-calendário em que a referida situação deixou de existir.
 

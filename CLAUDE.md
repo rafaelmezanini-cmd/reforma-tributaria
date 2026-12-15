@@ -1,8 +1,9 @@
 # Repositório de Legislação da Reforma Tributária — instruções para o Claude
 
 Este repositório reúne o **texto integral** da legislação da Reforma Tributária do consumo
-(EC 132/2023, LC 214/2025, LC 227/2026, regulamentos da CBS e do IBS, atos do Comitê Gestor,
-atos conjuntos RFB/CGIBS, portarias etc.), convertido para Markdown e pesquisável.
+(EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, regulamentos da CBS e do IBS, atos do Comitê Gestor,
+atos conjuntos RFB/CGIBS, resolução do Senado com a alíquota de referência, portarias etc.), convertido
+para Markdown e pesquisável. É atualizado por uma rotina diária (ver "Atualização" e `ATUALIZACOES.md`).
 
 ## Regra principal
 
@@ -22,19 +23,29 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
 3. **Cite a fonte** em toda afirmação: norma + artigo/§/inciso (ex.: "LC 214/2025, art. 138, § 1º").
    Transcreva literalmente o trecho decisivo quando ajudar.
 4. **Confira a camada regulamentar e operacional** quando for relevante:
-   - CBS → Regulamento da CBS (Decreto 12.955/2026, consolidado; alterado pelos Decretos 13.075 e 13.133/2026).
-   - IBS → Regulamento do IBS (Resolução CGIBS nº 6/2026; art. 617 alterado pela Resolução CGIBS nº 13/2026).
+   - CBS → Regulamento da CBS (Decreto 12.955/2026, **texto consolidado** pela Câmara; alterado pelos
+     Decretos 13.075, 13.133 e 13.194/2026 — veja `texto_atualizado_pela_camara_em` no cabeçalho).
+   - IBS → Regulamento do IBS (Resolução CGIBS nº 6/2026, **texto original, não consolidado**). Confira
+     sempre as alterações das Resoluções CGIBS nº 13/2026 (art. 617) e nº 23/2026 (alterações amplas de
+     02/12/2026, espelhando o Decreto 13.194 na CBS).
    - Os regulamentos indicam entre parênteses o dispositivo da LC 214 que regulamentam
      (ex.: "(Art. 57, § 9º, da LC 214/2025)") — use isso para cruzar lei × regulamento.
    - Prazos/cronogramas de documentos fiscais e obrigações → Atos Conjuntos RFB/CGIBS (pasta 07),
-     especialmente nº 1/2025, nº 4/2026 e nº 7/2026 (que alterou o nº 4).
-   - Imposto Seletivo em 2027 → MP 1.399/2026 (em tramitação — verificar conversão em lei).
+     especialmente nº 1/2025, nº 4/2026, nº 7/2026 (que alterou o nº 4) e nº 12/2026 (regras de emissão
+     dos 18 documentos fiscais eletrônicos). Outros: nº 9 (PNCT 2027), nº 10 (remessas internacionais/RTS),
+     nº 11 (valor de mercado de imóveis — redutor de ajuste), nº 13 (atualização pelo IPCA).
+   - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13).
+   - Imposto Seletivo em 2027 → MP 1.399/2026 (conteúdo incorporado ao PL 6.155/2026, enviado à sanção
+     em 11/12/2026 — verificar a lei resultante) e EC 143/2026 (ADCT, arts. 126 e 126-A).
 5. **Verifique vigência e alterações**: os textos consolidados da Câmara trazem anotações como
    "(Redação dada pela Lei Complementar nº 227, de 13/1/2026)", "(Revogado pela ...)",
    "(Parágrafo acrescido pela ...)". Atente para datas de produção de efeitos
    (LC 214, art. 544; ADCT, arts. 124 a 138; Regulamento do IBS, art. 617; Regulamento da CBS, arts. finais).
-6. **Hierarquia**: CF/ADCT (EC 132) > Lei Complementar (LC 214, alterada pelas LC 227 e 235) >
-   Medida Provisória > Decreto / Resolução CGIBS > Atos Conjuntos, Portarias, INs.
+   Na CF e no ADCT, o campo `atualizado_ate_ec` diz até qual emenda o texto da Câmara está consolidado;
+   emendas posteriores (p.ex. EC 143/2026, que alterou o art. 126 e criou o art. 126-A do ADCT) estão em arquivo próprio.
+6. **Hierarquia**: CF/ADCT (EC 132, EC 143) > Lei Complementar (LC 214, alterada pelas LC 227 e 235) >
+   Medida Provisória > Resolução do Senado (alíquotas de referência) / Decreto / Resolução CGIBS >
+   Atos Conjuntos, Portarias, INs.
    Em caso de conflito aparente, aponte-o.
 7. **Se a resposta não estiver nos textos** do repositório, diga isso claramente, indique o que
    foi consultado e sugira verificar norma mais recente (ver "Atualização" abaixo). Não invente
@@ -47,22 +58,26 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
 
 ```
 legislacao/
-  01-constituicao/            CF/88 atualizada, ADCT atualizado, EC 132/2023
-  02-leis-complementares/     LC 214/2025 (consolidada), LC 227/2026 (consolidada), LC 235/2026
+  01-constituicao/            CF/88 atualizada, ADCT atualizado, EC 132/2023, EC 143/2026
+  02-leis-complementares/     LC 214/2025 (consolidada), LC 227/2026 (consolidada), LC 235/2026, LC 239/2026
   03-medidas-provisorias/     MP 1.399/2026 (Imposto Seletivo 2027)
-  04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140
-  05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 20/2026 (nº 6 = Regulamento do IBS)
-  06-cgibs-portarias/         Portarias CGIBS nº 1 a 13/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 8/2026
-  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 12/2026
+  04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
+  05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
+  06-cgibs-portarias/         Portarias CGIBS nº 1 a 14/2026
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 13/2026
+  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 15/2026
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
   10-receita-federal/         Portarias RFB, INs, ADI ligadas à reforma
   11-simples-nacional/        Resoluções CGSN (opção pelo regime regular do IBS/CBS)
   12-guias-orientativos/      Guia do CGIBS (não normativo)
+  13-senado-federal/          Resolução do Senado nº 61/2026 (alíquota de referência da CBS para 2027)
   90-correlatas/              LC 123/2006, LC 225/2026, LC 236/2026, Lei 15.270/2025 (IR)
 originais/                    arquivos baixados (HTML/PDF/JSON) — fonte da conversão
 scripts/catalogo.json         lista de normas (o que baixar e de onde)
 scripts/atualizar.py          baixa/atualiza e converte tudo; gera INDICE.md e SUMARIO.md
+scripts/rotina_diaria.sh      rotina diária (descoberta + atualização + pacotes)
+scripts/ignorados.json        atos já analisados e deixados de fora (não reaparecem na descoberta)
+ATUALIZACOES.md               histórico das atualizações (o que entrou/mudou em cada data)
 ```
 
 Cada `.md` começa com um cabeçalho YAML: título, ementa, `url_fonte`, tipo de texto
@@ -71,13 +86,16 @@ Cada `.md` começa com um cabeçalho YAML: título, ementa, `url_fonte`, tipo de
 ## Atualização
 
 ```bash
-python3 -I scripts/atualizar.py --descobrir   # lista atos novos no CGIBS/Receita fora do catálogo
-python3 -I scripts/atualizar.py               # baixa e reconverte tudo do catálogo
+bash scripts/rotina_diaria.sh                 # rotina diária completa (descoberta + atualização + pacotes)
+python3 -I scripts/atualizar.py --descobrir   # lista atos novos (CGIBS, Receita, Senado, "vide" da Câmara)
+python3 -I scripts/atualizar.py               # baixa e reconverte tudo do catálogo (só regrava o que mudou)
 python3 -I scripts/atualizar.py --so lc-214-2025   # só uma norma
 ```
 
 Para incluir uma norma nova, acrescente um item em `scripts/catalogo.json` (fontes: `camara`,
-`url_html`, `cgibs_pdf`, `receita`) e rode o script. Hosts usados: www2.camara.leg.br,
+`camara_cf`, `url_html`, `cgibs_pdf`, `receita`; atos da Receita aceitam `"retificacoes": [idAto]`) e
+rode o script. Item analisado e deixado de fora: registre a chave em `scripts/ignorados.json`.
+Registre cada atualização em `ATUALIZACOES.md`. Hosts usados: www2.camara.leg.br,
 www.camara.leg.br, cgibs.gov.br, normas.receita.fazenda.gov.br, normasinternet2.receita.fazenda.gov.br,
 legis.senado.leg.br. (O Planalto e o DOU bloqueiam acesso de fora do Brasil; por isso a fonte
-principal das leis e decretos é o texto consolidado da Câmara dos Deputados.)
+principal das leis e decretos é o texto da Câmara dos Deputados.)

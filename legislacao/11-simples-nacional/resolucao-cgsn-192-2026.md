@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 192, de 4 de agosto de 2026"
 publicacao: "Publicado(a) no DOU de 10/08/2026, seção 1-A, página 8"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Resolução CGSN nº 192, de 4 de agosto de 2026
@@ -68,4 +68,4 @@ Art. 2º Esta Resolução entra em vigor na data de sua publicação no Diário 
 
 ADRIANA GOMES REGO
 
- Vice-Presidente do Comitê
+Vice-Presidente do Comitê

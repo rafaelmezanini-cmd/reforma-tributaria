@@ -1,11 +1,13 @@
 ---
 id: "adct-1988-texto-atualizado"
-titulo: "ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até EC 136/2025)"
+titulo: "ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até a EC 142)"
 categoria: "01-constituicao"
-fonte: "url_html"
-url_fonte: "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/constituicao-adct-de-1988_ec-136.html"
-nota: "Transição da reforma: arts. 124 a 138 do ADCT (incluídos pela EC 132/2023)."
-baixado_em: "2026-11-25"
+fonte: "camara_cf"
+url_fonte: "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/Constituicao.ADCT%20de%201988_%20EC%20142.html"
+atualizado_ate_ec: 142
+formato_original: "html"
+nota: "Transição da reforma: arts. 124 a 138 do ADCT (incluídos pela EC 132/2023). Veja no cabeçalho até qual EC o texto está atualizado (atualizado_ate_ec): se for anterior à EC 143/2026, considere que ela revogou as alíneas a e b do inciso I do art. 126 e acrescentou o art. 126-A (início do Imposto Seletivo) — texto em ec-143-2026.md."
+baixado_em: "2026-12-15"
 ---
 
 | CÂMARA DOS DEPUTADOS Centro de Documentação e Informação Coordenação de Estudos Legislativ |
@@ -549,41 +551,41 @@ Art. 69. Será permitido aos Estados manter consultorias jurídicas separadas de
 
 Art. 70. Fica mantida a atual competência dos tribunais estaduais até que a mesma seja definida na Constituição do Estado, nos termos do art. 125, § 1º, da Constituição.
 
-**Art. 71.** É instituído, nos exercícios financeiros de 1994 e 1995, bem assim nos períodos de 01/01/1996 a 30/06/97 e 01/07/97 a 31/12/1999, o Fundo Social de Emergência, com o objetivo de saneamento financeiro da Fazenda Pública Federal e de estabilização econômica, cujos recursos serão aplicados prioritariamente no custeio das ações dos sistemas de saúde e educação, incluindo a complementação de recursos de que trata o § 3º do art. 60 do Ato das Disposições Constitucionais Transitórias, benefícios previdenciários e auxílios assistenciais de prestação continuada, inclusive liquidação de passivo previdenciário, e despesas orçamentárias associadas a programas de relevante interesse econômico e social. ** **(“Caput” do artigo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,*** e ***com nova redação dada pela Emenda Constitucional nº 17, de 1997)**
+Art. 71**.** É instituído, nos exercícios financeiros de 1994 e 1995, bem assim nos períodos de 01/01/1996 a 30/06/97 e 01/07/97 a 31/12/1999, o Fundo Social de Emergência, com o objetivo de saneamento financeiro da Fazenda Pública Federal e de estabilização econômica, cujos recursos serão aplicados prioritariamente no custeio das ações dos sistemas de saúde e educação, incluindo a complementação de recursos de que trata o § 3º do art. 60 do Ato das Disposições Constitucionais Transitórias, benefícios previdenciários e auxílios assistenciais de prestação continuada, inclusive liquidação de passivo previdenciário, e despesas orçamentárias associadas a programas de relevante interesse econômico e social. ** **(“Caput” do artigo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,*** e ***com nova redação dada pela Emenda Constitucional nº 17, de 1997)**
 
-**§ 1º** Ao Fundo criado por este artigo não se aplica o disposto na parte final do inciso II do § 9º do art. 165 da Constituição. **(Parágrafo único acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* ** **transformado em § 1º pela Emenda Constitucional nº 10, de 1996)**
+§ 1º Ao Fundo criado por este artigo não se aplica o disposto na parte final do inciso II do § 9º do art. 165 da Constituição. **(Parágrafo único acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* ** **transformado em § 1º pela Emenda Constitucional nº 10, de 1996)**
 
-**§ 2º** O Fundo criado por este artigo passa a ser denominado Fundo de Estabilização Fiscal a partir do início do exercício financeiro de 1996. **(Parágrafo acrescido pela Emenda Constitucional nº 10, de 1996)**
+§ 2º O Fundo criado por este artigo passa a ser denominado Fundo de Estabilização Fiscal a partir do início do exercício financeiro de 1996. **(Parágrafo acrescido pela Emenda Constitucional nº 10, de 1996)**
 
-**§ 3º** O Poder Executivo publicará demonstrativo da execução orçamentária, de periodicidade bimestral, no qual se discriminarão as fontes e usos do Fundo criado por este artigo. ** **(Parágrafo acrescido pela Emenda Constitucional nº 10, de 1996)**
+§ 3º O Poder Executivo publicará demonstrativo da execução orçamentária, de periodicidade bimestral, no qual se discriminarão as fontes e usos do Fundo criado por este artigo. ** **(Parágrafo acrescido pela Emenda Constitucional nº 10, de 1996)**
 
-**Art. 72.** Integram o Fundo Social de Emergência: **(“Caput” do artigo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
+Art. 72**.** Integram o Fundo Social de Emergência: **(“Caput” do artigo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
 
 I - o produto da arrecadação do imposto sobre renda e proventos de qualquer natureza incidente na fonte sobre pagamentos efetuados, a qualquer título pela União, inclusive suas autarquias e fundações; **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
 
-**II** - a parcela do produto da arrecadação do imposto sobre renda e proventos de qualquer natureza e do imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos e valores mobiliários, decorrente das alterações produzidas pela Lei nº 8.894, de 21 de junho de 1994, e pelas Leis nºs 8.849 e 8.848, ambas de 28 de janeiro de 1994, e modificações posteriores; **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+II - a parcela do produto da arrecadação do imposto sobre renda e proventos de qualquer natureza e do imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos e valores mobiliários, decorrente das alterações produzidas pela Lei nº 8.894, de 21 de junho de 1994, e pelas Leis nºs 8.849 e 8.848, ambas de 28 de janeiro de 1994, e modificações posteriores; **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**III** - a parcela do produto da arrecadação resultante da elevação da alíquota da contribuição social sobre o lucro dos contribuintes a que se refere o § 1º do Art. 22 da Lei nº 8.212, de 24 de julho de 1991, a qual, nos exercícios financeiros de 1994 e 1995, bem assim no período de 1º de janeiro de 1996 a 30 de junho de 1997, passa a ser de trinta por cento, sujeita a alteração por lei ordinária, mantidas as demais normas da Lei nº 7.689, de 15 de dezembro de 1988; ** **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+III - a parcela do produto da arrecadação resultante da elevação da alíquota da contribuição social sobre o lucro dos contribuintes a que se refere o § 1º do Art. 22 da Lei nº 8.212, de 24 de julho de 1991, a qual, nos exercícios financeiros de 1994 e 1995, bem assim no período de 1º de janeiro de 1996 a 30 de junho de 1997, passa a ser de trinta por cento, sujeita a alteração por lei ordinária, mantidas as demais normas da Lei nº 7.689, de 15 de dezembro de 1988; ** **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**IV** - vinte por cento do produto da arrecadação de todos os impostos e contribuições da União, já instituídos ou a serem criados, excetuado o previsto nos incisos I, II e III, observado o disposto nos §§ 3º e 4º; **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+IV - vinte por cento do produto da arrecadação de todos os impostos e contribuições da União, já instituídos ou a serem criados, excetuado o previsto nos incisos I, II e III, observado o disposto nos §§ 3º e 4º; **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**V** - a parcela do produto da arrecadação da contribuição de que trata a Lei Complementar nº 7, de 7 de setembro de 1970, devida pelas pessoas jurídicas a que se refere o inciso III deste artigo, a qual será calculada, nos exercícios financeiros de 1994 a 1995, bem assim nos períodos de 1ºde janeiro de 1996 a 30 de junho de 1997 e de 1º de julho de 1997 a 31 de dezembro de 1999, mediante a aplicação da alíquota de setenta e cinco centésimos por cento, sujeita a alteração por lei ordinária posterior, sobre a receita bruta operacional, como definida na legislação do imposto sobre renda e proventos de qualquer natureza. **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 17, de 1997)**
+V - a parcela do produto da arrecadação da contribuição de que trata a Lei Complementar nº 7, de 7 de setembro de 1970, devida pelas pessoas jurídicas a que se refere o inciso III deste artigo, a qual será calculada, nos exercícios financeiros de 1994 a 1995, bem assim nos períodos de 1ºde janeiro de 1996 a 30 de junho de 1997 e de 1º de julho de 1997 a 31 de dezembro de 1999, mediante a aplicação da alíquota de setenta e cinco centésimos por cento, sujeita a alteração por lei ordinária posterior, sobre a receita bruta operacional, como definida na legislação do imposto sobre renda e proventos de qualquer natureza. **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 17, de 1997)**
 
 VI - outras receitas previstas em lei específica. **(Inciso acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
 
 § 1º As alíquotas e a base de cálculo previstas nos incisos III e V aplicar-se-ão a partir do primeiro dia do mês seguinte aos noventa dias posteriores à promulgação desta emenda. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
 
-**§ 2º** As parcelas de que tratam os incisos I, II, III e V serão previamente deduzidas da base de cálculo de qualquer vinculação ou participação constitucional ou legal, não se lhes aplicando o disposto nos artigos, 159, 212 e 239 da Constituição. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+§ 2º As parcelas de que tratam os incisos I, II, III e V serão previamente deduzidas da base de cálculo de qualquer vinculação ou participação constitucional ou legal, não se lhes aplicando o disposto nos artigos, 159, 212 e 239 da Constituição. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**§ 3º** A parcela de que trata o inciso IV será previamente deduzida da base de cálculo das vinculações ou participações constitucionais previstas nos artigos 153, § 5º, 157, II, 212 e 239 da Constituição. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+§ 3º A parcela de que trata o inciso IV será previamente deduzida da base de cálculo das vinculações ou participações constitucionais previstas nos artigos 153, § 5º, 157, II, 212 e 239 da Constituição. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**§ 4º** O disposto no parágrafo anterior não se aplica aos recursos previstos nos Artigos 158, II e 159 da Constituição. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+§ 4º O disposto no parágrafo anterior não se aplica aos recursos previstos nos Artigos 158, II e 159 da Constituição. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**§ 5º** A parcela dos recursos provenientes do imposto sobre renda e proventos de qualquer natureza, destinada ao Fundo Social de Emergência, nos termos do inciso II deste artigo, não poderá exceder a cinco inteiros e seis décimos por cento do total do produto da sua arrecadação. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
+§ 5º A parcela dos recursos provenientes do imposto sobre renda e proventos de qualquer natureza, destinada ao Fundo Social de Emergência, nos termos do inciso II deste artigo, não poderá exceder a cinco inteiros e seis décimos por cento do total do produto da sua arrecadação. **(Parágrafo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994,** *e* **com nova redação dada pela Emenda Constitucional nº 10, de 1996)**
 
-**Art. 73.** Na regulação do Fundo Social de emergência não poderá ser utilizado instrumento previsto o inciso V do Art. 59 da Constituição. ** **(Artigo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
+Art. 73. Na regulação do Fundo Social de emergência não poderá ser utilizado instrumento previsto o inciso V do Art. 59 da Constituição. ** **(Artigo acrescido pela Emenda Constitucional de Revisão nº 1, de 1994)**
 
-**Art. 74.** A União poderá instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira.
+Art. 74. A União poderá instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira.
 
 § 1º A alíquota da contribuição de que trata este artigo não excederá a vinte e cinco centésimos por cento, facultado ao Poder Executivo reduzi-la ou restabelecê-la, total ou parcialmente, nas condições e limites fixados em lei.
 
@@ -593,7 +595,7 @@ VI - outras receitas previstas em lei específica. **(Inciso acrescido pela Emen
 
 § 4º A contribuição de que trata este artigo terá sua exigibilidade subordinada ao disposto no art. 195, § 6º, da Constituição, e não poderá ser cobrada por prazo superior a dois anos. **(Artigo acrescido pela Emenda Constitucional nº 12, de 1996)**
 
-**Art. 75.** É prorrogada, por trinta e seis meses, a cobrança da contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira de que trata o art. 74, instituída pela Lei nº 9.311, de 24 de outubro de 1996, modificada pela Lei nº 9.539, de 12 de dezembro de 1997, cuja vigência é também prorrogada por idêntico prazo.
+Art. 75. É prorrogada, por trinta e seis meses, a cobrança da contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira de que trata o art. 74, instituída pela Lei nº 9.311, de 24 de outubro de 1996, modificada pela Lei nº 9.539, de 12 de dezembro de 1997, cuja vigência é também prorrogada por idêntico prazo.
 
 § 1º Observado o disposto no § 6º do art. 195 da Constituição Federal, a alíquota da contribuição será de trinta e oito centésimos por cento, nos primeiros doze meses, e de trinta centésimos, nos meses subseqüentes, facultado ao Poder Executivo reduzi-la total ou parcialmente, nos limites aqui definidos.
 
@@ -613,7 +615,7 @@ Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de
 
 § 5º A desvinculação de que trata o *caput* deste artigo não opera efeitos sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios. **(Parágrafo acrescido pela Emenda Constitucional nº 135, de 2024)**
 
-§ 6º A desvinculação de que trata o *caput* deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, e aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013. **(Parágrafo acrescido pela Emenda Constitucional nº 135, de 2024)**
+§ 6º A desvinculação de que trata o *caput* deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013, e às receitas destinadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal. **(Parágrafo acrescido pela Emenda Constitucional nº 135, de 2024,** **e com redação dada pela Emenda Constitucional nº 142, de 2026)**
 
 Art. 76-A. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. **(“Caput” do artigo acrescido pela Emenda Constitucional nº 93, de 2016,** *e* **com nova redação dada pela Emenda Constitucional nº 132, de 2023)**
 
@@ -1081,7 +1083,7 @@ III - despesas custeadas com recursos oriundos de transferências dos demais ent
 
 § 14. O resultado da diferença aferida entre as projeções referidas nos §§ 12 e 13 deste artigo e a efetiva apuração do índice previsto no inciso II do § 1º deste artigo será calculado pelo Poder Executivo, para fins de definição da base de cálculo dos respectivos limites do exercício seguinte, a qual será comunicada aos demais Poderes por ocasião da elaboração do projeto de lei orçamentária. **(Parágrafo acrescido pela Emenda Constitucional nº 113, de 2021)**
 
-Art. 107-A. Até o fim de 2026, fica estabelecido, para cada exercício financeiro, limite para alocação na proposta orçamentária das despesas com pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal, equivalente ao valor da despesa paga no exercício de 2016, incluídos os restos a pagar pagos, corrigido, para o exercício de 2017, em 7,2% (sete inteiros e dois décimos por cento) e, para os exercícios posteriores, pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística, ou de outro índice que vier a substituí-lo, apurado no exercício anterior a que se refere a lei orçamentária, devendo o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o respectivo limite ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194, ambos da Constituição Federal, a ser calculado da seguinte forma: **(“Caput” do artigo acrescido pela Emenda Constitucional nº 114, de 2021,** *e* **com nova redação dada pela Emenda Constitucional nº 126, de 2022)***** *****(Vide ADI nº 7.064, acórdão publicado na Seção 1 do DOU de 9/2/2024, p. 2)**
+Art. 107-A. Até o fim de 2026, fica estabelecido, para cada exercício financeiro, limite para alocação na proposta orçamentária das despesas com pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal, equivalente ao valor da despesa paga no exercício de 2016, incluídos os restos a pagar pagos, corrigido, para o exercício de 2017, em 7,2% (sete inteiros e dois décimos por cento) e, para os exercícios posteriores, pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística, ou de outro índice que vier a substituí-lo, apurado no exercício anterior a que se refere a lei orçamentária, devendo o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o respectivo limite ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194, ambos da Constituição Federal, a ser calculado da seguinte forma: **(“Caput” do artigo acrescido pela Emenda Constitucional nº 114, de 2021,** *e* **com nova redação dada pela Emenda Constitucional nº 126, de 2022)*** *(Vide ADI nº 7.064, acórdão publicado na Seção 1 do DOU de 9/2/2024, p. 2)**
 
 I - no exercício de 2022, o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o limite estabelecido no *caput* deste artigo deverá ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194, ambos da Constituição Federal; **(Inciso acrescido pela Emenda Constitucional nº 114, de 2021)**
 
@@ -1173,7 +1175,7 @@ II - nos exercícios posteriores, aos valores calculados para as aplicações m�
 
 Art. 111. A partir do exercício financeiro de 2018, até o exercício financeiro de 2022, a aprovação e a execução previstas nos §§ 9º e 11 do art. 166 da Constituição Federal corresponderão ao montante de execução obrigatória para o exercício de 2017, corrigido na forma estabelecida no inciso II do § 1º do art. 107 deste Ato das Disposições Constitucionais Transitórias. **(Artigo acrescido pela Emenda Constitucional nº 95, de 2016,** *e* **com nova redação dada pela Emenda Constitucional nº 126, de 2022)** **(Vide art. 9º da Emenda Constitucional nº 126, de 2022)**
 
-Art. 111-A. A partir do exercício financeiro de 2024, até o último exercício de vigência do Novo Regime Fiscal, a aprovação e a execução previstas nos §§ 9º e 11 do art. 166 da Constituição Federal corresponderão ao montante de execução obrigatória para o exercício de 2023, corrigido na forma estabelecida no inciso II do § 1º do art. 107 deste Ato das Disposições Constitucionais Transitórias. **(Artigo acrescido pela Emenda Constitucional nº 126, de 2022)***** *****(Vide art. 9º da Emenda Constitucional nº 126, de 2022)**
+Art. 111-A. A partir do exercício financeiro de 2024, até o último exercício de vigência do Novo Regime Fiscal, a aprovação e a execução previstas nos §§ 9º e 11 do art. 166 da Constituição Federal corresponderão ao montante de execução obrigatória para o exercício de 2023, corrigido na forma estabelecida no inciso II do § 1º do art. 107 deste Ato das Disposições Constitucionais Transitórias. **(Artigo acrescido pela Emenda Constitucional nº 126, de 2022)*** ***(Vide art. 9º da Emenda Constitucional nº 126, de 2022)**
 
 Art. 112. As disposições introduzidas pelo Novo Regime Fiscal: **(Vide art. 9º da Emenda Constitucional nº 126, de 2022)**
 
@@ -1544,6 +1546,20 @@ Parágrafo único. As receitas das contribuições mantidas nos termos deste art
 Art. 137. Os saldos financeiros dos recursos transferidos pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social, para enfrentamento da pandemia de Covid-19 no período de 2020 a 2022, aos fundos de saúde e assistência social estaduais, municipais e do Distrito Federal poderão ser aplicados, até 31 de dezembro de 2024, para o custeio de ações e serviços públicos de saúde e de assistência social, observadas, respectivamente, as diretrizes emanadas do Sistema Único de Saúde e do Sistema Único de Assistência Social. **(Artigo acrescido pela Emenda Constitucional nº 132, de 2023)**
 
 Art. 138. Até 2032, qualquer criação, alteração ou prorrogação de vinculação legal ou constitucional de receitas a despesas, inclusive na hipótese de aplicação mínima de montante de recursos, não poderá resultar em crescimento anual da respectiva despesa primária superior à variação do limite de despesas primárias, na forma prevista na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022. **(Artigo acrescido pela Emenda Constitucional nº 135, de 2024)**
+
+Art. 139. É vedada:
+
+I - a imposição de quaisquer limites à execução da programação orçamentária e financeira relativa às fontes vinculadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal e ao Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal (Funapol), de que trata a Lei Complementar nº 89, de 18 de fevereiro de 1997, exceto quando houver frustração na arrecadação das receitas correspondentes;
+
+II - a alocação orçamentária dos valores provenientes de fontes vinculadas aos fundos a que se refere o inciso I deste *caput* em reservas de contingência de natureza primária ou financeira; e
+
+III - a transposição dos recursos dos fundos a que se refere o inciso I deste *caput*, inclusive equivalentes em âmbito estadual e distrital, para o Tesouro do respectivo ente federativo, ficando o saldo creditado à conta do próprio fundo ao final do exercício. **(Artigo acrescido pela Emenda Constitucional nº 142, de 2026)**
+
+Art. 140. Em cada exercício, o montante equivalente a 10% (dez por cento) do superávit financeiro do Fundo Social, de que trata a Lei nº 12.351, de 22 de dezembro de 2010, apurado até 31 de dezembro do exercício anterior, será destinado aos fundos de que trata o § 11 do art. 144 da Constituição Federal na modalidade não reembolsável.
+
+§ 1º Aplica-se ao montante de que trata o *caput* deste artigo a transferência obrigatória prevista no § 12 do art. 144 da Constituição Federal.
+
+§ 2º O disposto no *caput* deste artigo entrará em vigor à proporção de 1/3 (um terço) ao ano, a partir do exercício de 2027, atingindo sua integralidade no exercício de 2029. **(Artigo acrescido pela Emenda Constitucional nº 142, de 2026)**
 
 Brasília, 5 de outubro de 1988.
 

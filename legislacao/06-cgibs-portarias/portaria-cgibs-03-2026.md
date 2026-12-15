@@ -5,7 +5,7 @@ categoria: "06-cgibs-portarias"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202606/09172813-portaria-cgibs-n-3-2026.pdf"
 arquivo_original: "originais/cgibs/09172813-portaria-cgibs-n-3-2026.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 PORTARIA Nº 03/2026

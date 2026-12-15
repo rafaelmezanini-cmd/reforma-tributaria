@@ -9,7 +9,7 @@ epigrafe: "Portaria Cotec nº 342, de 12 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 13/11/2026, seção 1-B, página 10"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria Cotec nº 342, de 12 de novembro de 2026

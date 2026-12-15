@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 24/08/2026, seção 1-A, página 30"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202608/24185346-20260821-ato-tecnico-conjunto-n-2-assinado-cgibs.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Técnico Conjunto Sufis / CGIBS nº 2, de 21 de agosto de 2026
@@ -69,16 +69,16 @@ Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de s
 
 PAULO CIRILO SANTOS MENDES
 
- Subsecretário de Fiscalização da RFB Substituto
+Subsecretário de Fiscalização da RFB Substituto
 
 VANDREIA MOTA ROCHA
 
- Coordenadora-Geral de Fiscalização
+Coordenadora-Geral de Fiscalização
 
 MIQUEAS LIBÓRIO DE JESUS
 
- Diretor-Executivo do CGIBS
+Diretor-Executivo do CGIBS
 
 LUIZ DIAS DE ALENCAR NETO
 
- Diretor de Informações Econômico-Fiscais do CGIB
+Diretor de Informações Econômico-Fiscais do CGIB

@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 22/06/2026, seção 1, página 32"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 3, de 19 de junho de 2026
@@ -51,8 +51,8 @@ Art. 5º Este Ato Conjunto será publicado no Diário Oficial da União e no sí
 
 ROBINSON SAKIYAMA BARREIRINHAS
 
- Secretário Especial da Receita Federal do Brasil
+Secretário Especial da Receita Federal do Brasil
 
 FLAVIO CESAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor do Imposto sobre Bens e Serviços
+Presidente do Comitê Gestor do Imposto sobre Bens e Serviços

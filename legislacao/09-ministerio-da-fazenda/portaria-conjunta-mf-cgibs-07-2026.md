@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 30/04/2026, seção 1-C, página 4"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria Conjunta MF / CGIBS nº 7, de 30 de abril de 2026
@@ -29,8 +29,8 @@ Art. 2º Esta Portaria Conjunta entra em vigor na data de sua publicação no Di
 
 DARIO CARNEVALLI DURIGAN
 
- Ministro de Estado da Fazenda
+Ministro de Estado da Fazenda
 
 FLAVIO CESAR DE OLIVEIRA
 
- Presidente do Comitê
+Presidente do Comitê

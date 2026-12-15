@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 561, de 24 de julho de 2025"
 publicacao: "Publicado(a) no DOU de 31/07/2025, seção 1, página 30"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Portaria RFB nº 561, de 24 de julho de 2025

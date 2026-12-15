@@ -5,10 +5,12 @@ Baixa e converte para Markdown toda a legislação listada em scripts/catalogo.j
 Uso (a partir da raiz do repositório):
     python3 -I scripts/atualizar.py              # baixa/atualiza tudo
     python3 -I scripts/atualizar.py --so lc-214-2025 decreto-12955-2026
-    python3 -I scripts/atualizar.py --descobrir  # lista atos novos no CGIBS/Receita ainda fora do catálogo
+    python3 -I scripts/atualizar.py --descobrir  # lista atos novos (CGIBS, Receita, Senado, Câmara) fora do catálogo
+    bash scripts/rotina_diaria.sh                # rotina diária completa (descoberta + atualização + pacotes + commit)
 
 Fontes:
   camara    -> Câmara dos Deputados (LegIn): usa o "Texto Atualizado" (consolidado) quando existir
+  camara_cf -> Constituição/ADCT atualizados da Câmara (descobre sozinho a versão da EC mais recente)
   url_html  -> HTML direto (ex.: Constituição atualizada da Câmara)
   cgibs_pdf -> PDF do portal cgibs.gov.br (convertido com pdftotext)
   receita   -> Sistema de Normas da Receita Federal (texto vigente/compilado via API pública)
@@ -34,6 +36,7 @@ DIR_LEG = os.path.join(ROOT, "legislacao")
 DIR_ORIG = os.path.join(ROOT, "originais")
 UA = "Mozilla/5.0 (X11; Linux x86_64) reforma-tributaria-repo/1.0"
 HOJE = datetime.date.today().isoformat()
+FORCAR = False  # --forcar: regrava os arquivos mesmo sem mudança de conteúdo (após mudar a conversão)
 
 RECEITA_API = "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{id}/visao/{visao}"
 RECEITA_VIEW = "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/{id}"
@@ -62,6 +65,20 @@ def salvar(caminho, conteudo):
     modo = "wb" if isinstance(conteudo, bytes) else "w"
     with open(caminho, modo, **({} if modo == "wb" else {"encoding": "utf-8"})) as f:
         f.write(conteudo)
+
+
+def salvar_se_mudou(caminho, conteudo, ignorar=r"^(baixado_em: .*|Gerado automaticamente .*)$"):
+    """Grava só se o conteúdo mudou (desconsiderando linhas de data). Evita commits diários sem mudança real.
+    Retorna True se o arquivo foi criado ou alterado."""
+    if os.path.exists(caminho) and not FORCAR:
+        antigo = open(caminho, encoding="utf-8").read()
+        def limpa(t):  # ignora datas e diferenças só de espaços
+            t = re.sub(ignorar, "", t, flags=re.M)
+            return "\n".join(re.sub(r"[ \t\u00a0]+", " ", ln).strip() for ln in t.splitlines())
+        if limpa(antigo) == limpa(conteudo):
+            return False
+    salvar(caminho, conteudo)
+    return True
 
 
 def texto_html(fragmento):
@@ -99,6 +116,8 @@ def limpar_md(md):
         if ln.strip() in ("", "\\", "\u00a0") or re.fullmatch(r"[\s\u00a0\\]*", ln):
             linhas.append("")
             continue
+        # recuo feito com espaços não separáveis (comum nas páginas da Câmara) atrapalha buscas como "^Art\. 1º"
+        ln = re.sub(r"^[ \u00a0]*\u00a0[ \u00a0]*(?=\S)", "", ln)
         linhas.append(ln.rstrip())
     md = "\n".join(marcar_titulos(linhas))
     md = re.sub(r"\n{3,}", "\n\n", md)
@@ -159,6 +178,39 @@ def camara_dados(url_norma):
     }
 
 
+CF_PAGINA = "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988"
+
+
+def camara_cf_url(parte):
+    """Acha, na página da Constituição da Câmara, o texto atualizado mais recente (maior número de EC).
+    parte = "cf" (texto permanente) ou "adct". Prefere HTML; usa PDF só se for de EC mais nova."""
+    pag = baixar(CF_PAGINA).decode("utf-8", "ignore")
+    cands = []
+    for href in set(re.findall(r'href="([^"]+\.(?:html|pdf))"', pag)):
+        u = urllib.parse.urljoin(CF_PAGINA, href)
+        nome = urllib.parse.unquote(u.rsplit("/", 1)[-1]).lower()
+        m = re.search(r"ec[\s_-]*(\d{2,3})", nome)
+        if not m:
+            continue
+        eh_adct = "adct" in nome
+        if (parte == "adct") != eh_adct:
+            continue
+        if parte == "cf" and "textoatualizado" not in nome.replace(" ", ""):
+            continue
+        cands.append((int(m.group(1)), u.endswith(".html"), u))
+    if not cands:
+        raise RuntimeError("texto da Constituição não encontrado na página da Câmara")
+    # o link HTML às vezes aparece antes de o arquivo existir: testa do mais novo para o mais antigo
+    for ec, _, u in sorted(cands, reverse=True):
+        try:
+            raw = baixar(u, tentativas=2)
+        except Exception:  # noqa: BLE001
+            continue
+        if len(raw) > 100000:
+            return ec, u, raw
+    raise RuntimeError("nenhum arquivo da Constituição pôde ser baixado")
+
+
 def simplificar_tabelas(s):
     """Expande células mescladas (rowspan/colspan) e reduz cada célula a texto simples,
     para que o pandoc gere tabelas Markdown em vez de '[TABLE]'."""
@@ -208,10 +260,31 @@ def simplificar_tabelas(s):
     return str(sopa)
 
 
+def recortar_conteudo_camara(s):
+    """Páginas de "publicação original" da Câmara vêm dentro do layout do portal (menus, rodapé etc.).
+    Mantém só o texto da norma: do preâmbulo/título até o bloco "Publicação" (DOU)."""
+    i = s.find('id="content"')
+    if i < 0 or 'class="textoNorma"' not in s:
+        return s
+    inicios = [s.find(x, i) for x in ('<p class="preambulo"', "<h1")]
+    inicios = [x for x in inicios if x >= 0]
+    if not inicios:
+        return s
+    ini = min(inicios)
+    k = s.find('class="publicacoesTI"', ini)
+    if k >= 0:
+        fim = s.find("</div>", s.find("</ul>", k)) + len("</div>")
+    else:
+        fim = s.find("<!-- con", ini)
+        fim = fim if fim > 0 else len(s)
+    return '<html><head><meta charset="utf-8"></head><body>' + s[ini:fim] + "</body></html>"
+
+
 def html_para_md(html_bytes):
     s = html_bytes.decode("utf-8", "ignore") if isinstance(html_bytes, bytes) else html_bytes
     m = re.search(r'name="changed" content="([^"]+)"', s)
     atualizado = m.group(1)[:10] if m else None
+    s = recortar_conteudo_camara(s)
     s = re.sub(r"<img[^>]*>", "", s, flags=re.I)
     s = simplificar_tabelas(s)
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as tf:
@@ -398,6 +471,21 @@ def processar(item):
         extra = {"ementa": d["ementa"], "url_fonte": item["url"], "url_texto": d["texto_url"],
                  "tipo_texto": d["texto_tipo"], "texto_atualizado_pela_camara_em": atualizado,
                  "situacao_camara": d["situacao_camara"], "normas_relacionadas_camara": d["vide"]}
+    elif fonte == "camara_cf":
+        ec, url, raw = camara_cf_url(item.get("parte", "cf"))
+        ext = ".pdf" if url.endswith(".pdf") else ".html"
+        cam = os.path.join(DIR_ORIG, "camara", item["id"] + ext)
+        for velho in (".pdf", ".html"):
+            if velho != ext and os.path.exists(os.path.join(DIR_ORIG, "camara", item["id"] + velho)):
+                os.unlink(os.path.join(DIR_ORIG, "camara", item["id"] + velho))
+        salvar(cam, raw)
+        if ext == ".pdf":
+            md, atualizado = pdf_para_md(cam), None
+        else:
+            md, atualizado = html_para_md(raw)
+        item = dict(item, titulo=f"{item['titulo']} (até a EC {ec})")
+        extra = {"url_fonte": url, "atualizado_ate_ec": ec, "texto_atualizado_pela_camara_em": atualizado,
+                 "formato_original": ext[1:]}
     elif fonte == "url_html":
         raw = baixar(item["url"])
         salvar(os.path.join(DIR_ORIG, "camara", item["id"] + ".html"), raw)
@@ -414,6 +502,15 @@ def processar(item):
     elif fonte == "receita":
         md, meta, dados = receita_md(item["idAto"])
         salvar(os.path.join(DIR_ORIG, "receita", f"{item['id']}.json"), json.dumps(dados, ensure_ascii=False))
+        for id_ret in item.get("retificacoes") or []:
+            try:
+                md_r, meta_r, dados_r = receita_md(id_ret)
+                salvar(os.path.join(DIR_ORIG, "receita", f"{item['id']}-retificacao-{id_ret}.json"),
+                       json.dumps(dados_r, ensure_ascii=False))
+                corpo_r = re.sub(r"^# .*\n", "", md_r, count=1)
+                md += f"\n\n## RETIFICAÇÃO ({meta_r.get('publicacao') or 'DOU'})\n\n" + corpo_r
+            except Exception as e:  # noqa: BLE001
+                md += f"\n\n[Retificação {id_ret} não baixada: {e}]\n"
         extra = {"url_fonte": RECEITA_VIEW.format(id=item["idAto"]), "id_ato_receita": item["idAto"], **meta}
         if item.get("pdf_cgibs"):
             nome = os.path.basename(urllib.parse.urlparse(item["pdf_cgibs"]).path)
@@ -426,8 +523,9 @@ def processar(item):
             extra["pdf_cgibs"] = item["pdf_cgibs"]
     else:
         raise RuntimeError(f"fonte desconhecida: {fonte}")
-    salvar(destino, cabecalho(item, extra) + md)
-    return destino, extra
+    mudou = salvar_se_mudou(destino, cabecalho(item, extra) + md)
+    extra.setdefault("titulo_gerado", item["titulo"])
+    return destino, extra, mudou
 
 
 def gerar_indice(catalogo, resultados):
@@ -452,9 +550,10 @@ def gerar_indice(catalogo, resultados):
         "10-receita-federal": "Receita Federal (Portarias, INs, ADI)",
         "11-simples-nacional": "Simples Nacional (CGSN) — opção pelo regime regular do IBS/CBS",
         "12-guias-orientativos": "Guias orientativos (não normativos)",
+        "13-senado-federal": "Senado Federal (Resoluções — alíquotas de referência)",
         "90-correlatas": "Legislação correlata",
     }
-    rotulo = {"camara": "Câmara", "url_html": "Câmara", "cgibs_pdf": "CGIBS", "receita": "Receita"}
+    rotulo = {"camara": "Câmara", "url_html": "Câmara", "camara_cf": "Câmara", "cgibs_pdf": "CGIBS", "receita": "Receita"}
     atual = None
     for it in catalogo:
         if it["categoria"] != atual:
@@ -466,8 +565,9 @@ def gerar_indice(catalogo, resultados):
             sit = "não vigente/revogada"
         url = r.get("url_fonte") or it.get("url") or ""
         arq = f"legislacao/{it['categoria']}/{it['id']}.md"
-        linhas.append(f"| {it['titulo']} | [{it['id']}.md]({arq}) | [{rotulo.get(it['fonte'], it['fonte'])}]({url}) | {sit} |")
-    salvar(os.path.join(ROOT, "INDICE.md"), "\n".join(linhas) + "\n")
+        titulo = r.get("titulo_gerado") or it["titulo"]
+        linhas.append(f"| {titulo} | [{it['id']}.md]({arq}) | [{rotulo.get(it['fonte'], it['fonte'])}]({url}) | {sit} |")
+    salvar_se_mudou(os.path.join(ROOT, "INDICE.md"), "\n".join(linhas) + "\n")
 
 
 SUMARIO_IDS = ["lc-214-2025", "lc-227-2026", "mp-1399-2026", "decreto-12955-2026",
@@ -514,28 +614,69 @@ def gerar_sumario(catalogo):
                     break
             ind = "  " * (nivel - 2)
             out.append(f"{ind}- {titulo}" + (f" — {art}" if art else "") + f" (linha {i + 1})")
-    salvar(os.path.join(ROOT, "SUMARIO.md"), "\n".join(out) + "\n")
+    salvar_se_mudou(os.path.join(ROOT, "SUMARIO.md"), "\n".join(out) + "\n")
 
 
 # ----------------------------------------------------------------------------- descoberta de atos novos
-def descobrir(catalogo):
+IGNORADOS = os.path.join(ROOT, "scripts", "ignorados.json")
+NOVIDADES = os.path.join(ROOT, "scripts", "novidades.json")
+SENADO_LISTA = "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo={tipo}&ano={ano}"
+# prefixo do id no catálogo para cada tipo de norma do Senado (dados abertos)
+SENADO_PREFIXO = {"EMC": "ec", "LCP": "lc", "LEI": "lei", "MPV": "mp", "DEC": "decreto", "RSF": "resolucao-senado"}
+SENADO_CAMARA = {"EMC": "Emenda Constitucional", "LCP": "Lei Complementar", "LEI": "Lei", "MPV": "Medida Provisória",
+                 "DEC": "Decreto", "RSF": "Resolução do Senado Federal"}
+RE_REFORMA = re.compile(
+    r"(\bIBS\b|\bCBS\b|Bens e Servi[çc]os|Imposto Seletivo|Comit[êe] Gestor do Imposto|reforma tribut[áa]ria|"
+    r"Lei Complementar n[ºo°]? ?(214|227|235)\b|Emenda Constitucional n[ºo°]? ?132\b|Decreto n[ºo°]? ?12\.?955|"
+    r"al[íi]quota de refer[êe]ncia|split payment|devolu[çc][ãa]o personalizada|cashback|Fundo de Compensa[çc][ãa]o de Benef[íi]cios)",
+    re.I)
+
+
+def _ignorados():
+    if os.path.exists(IGNORADOS):
+        d = json.load(open(IGNORADOS, encoding="utf-8"))
+        return {str(x) for x in d.get("chaves", [])}
+    return set()
+
+
+def descobrir(catalogo, saida_json=None):
+    """Procura atos novos nas fontes oficiais que ainda não estão no catálogo.
+
+    Itens já analisados e considerados fora do escopo ficam em scripts/ignorados.json (campo "chaves":
+    URL do PDF do CGIBS, "receita:<idAto>" ou "senado:<TIPO>-<numero>-<ano>") e não são listados de novo.
+    O resultado também é gravado em scripts/novidades.json (usado pela rotina diária)."""
     urls_cat = {it.get("url") for it in catalogo} | {it.get("pdf_cgibs") for it in catalogo}
     ids_cat = {it.get("idAto") for it in catalogo}
+    for it in catalogo:
+        ids_cat |= set(it.get("retificacoes") or [])
+    ids_txt = {it["id"] for it in catalogo}
+    ign = _ignorados()
+    novidades = []
+
+    def add(fonte, chave, descricao, link, extra=None):
+        if chave in ign or any(n["chave"] == chave for n in novidades):
+            return
+        n = {"fonte": fonte, "chave": chave, "descricao": descricao, "link": link}
+        n.update(extra or {})
+        novidades.append(n)
+
     print("== CGIBS: PDFs publicados que não estão no catálogo")
     for pag in ("resolucoes", "regulamentos", "atos-conjuntos", "atos-tecnicos-conjuntos", "portarias", "guia-orientativo-pdf"):
         try:
             s = baixar(f"https://cgibs.gov.br/{pag}").decode("utf-8", "ignore")
         except Exception as e:  # noqa: BLE001
             print("  erro", pag, e)
+            add("erro", f"erro:cgibs:{pag}", f"falha ao consultar cgibs.gov.br/{pag}: {e}", "")
             continue
         for href, txt in re.findall(r'<a[^>]+href="(/upload/arquivos/[^"]+\.pdf)"[^>]*>(.*?)</a>', s, flags=re.S):
             u = "https://cgibs.gov.br" + href
             if u not in urls_cat:
-                print(f"  [{pag}] {texto_html(txt)[:120]} -> {u}")
+                add("cgibs", u, f"[{pag}] {texto_html(txt)[:160]}", u, {"pagina": pag})
+
     print("== Receita Federal: atos com termos da reforma que não estão no catálogo")
-    termos = ['"Contribuição Social sobre Bens e Serviços"', '"Lei Complementar nº 214"', '"Lei Complementar nº 227"',
-              'CGIBS', '"Imposto Seletivo"', '"Decreto nº 12.955"', '"regime regular do IBS"', '"split payment"']
-    vistos = set()
+    termos = ['"Contribuição Social sobre Bens e Serviços"', '"Imposto sobre Bens e Serviços"', '"Lei Complementar nº 214"',
+              '"Lei Complementar nº 227"', 'CGIBS', '"Imposto Seletivo"', '"Decreto nº 12.955"', '"regime regular do IBS"',
+              '"split payment"']
     for termo in termos:
         corpo = {"tipoData": "dataPublicacao", "tiposAtosSelecionados": "", "orgaosSelecionados": "", "numeroAto": "",
                  "dataInicio": "", "dataFim": "", "publicado": True, "internet": True, "apenasAtosVigentes": False,
@@ -546,55 +687,115 @@ def descobrir(catalogo):
                                   headers={"Content-Type": "application/json; charset=UTF-8"}))
         except Exception as e:  # noqa: BLE001
             print("  erro", termo, e)
+            add("erro", f"erro:receita:{termo}", f"falha na busca da Receita ({termo}): {e}", "")
             continue
         for a in r.get("atos", []):
-            if a["idAto"] in ids_cat or a["idAto"] in vistos:
+            if a["idAto"] in ids_cat:
                 continue
-            vistos.add(a["idAto"])
             t = a.get("tipoAto")
             t = t.get("siglaTipoAto") if isinstance(t, dict) else t
-            if t in ("SC", "SCI"):  # soluções de consulta: listar à parte se desejar
+            if t in ("SC", "SCI"):  # soluções de consulta ficam fora do repositório
                 continue
-            print(f"  {a.get('dataPublicacao','')[:10]} {t} {a.get('numeroAto')}/{a.get('anoAto')} (idAto {a['idAto']}): {texto_html(a.get('ementa'))[:150]}")
-    print("== Câmara: normas relacionadas ('Vide Norma(s)') citadas nos textos já baixados — conferir se faltam no catálogo")
+            add("receita", f"receita:{a['idAto']}",
+                f"{a.get('dataPublicacao', '')[:10]} {t} {a.get('numeroAto')}/{a.get('anoAto')}: {texto_html(a.get('ementa'))[:220]}",
+                RECEITA_VIEW.format(id=a["idAto"]), {"idAto": a["idAto"], "data": a.get("dataPublicacao", "")[:10]})
+
+    print("== Senado (dados abertos): ECs, LCs, Leis, MPs, Decretos e Resoluções do Senado ligados à reforma")
+    hoje = datetime.date.today()
+    anos = [hoje.year] + ([hoje.year - 1] if hoje.month == 1 else [])
+    for tipo in SENADO_PREFIXO:
+        for ano in anos:
+            try:
+                d = json.loads(baixar(SENADO_LISTA.format(tipo=tipo, ano=ano), headers={"Accept": "application/json"}))
+            except Exception as e:  # noqa: BLE001
+                print("  erro", tipo, ano, e)
+                add("erro", f"erro:senado:{tipo}:{ano}", f"falha ao consultar o Senado ({tipo} {ano}): {e}", "")
+                continue
+            docs = (d.get("ListaDocumento", {}).get("documentos") or {})
+            docs = docs.get("documento", []) if isinstance(docs, dict) else []
+            if isinstance(docs, dict):
+                docs = [docs]
+            for x in docs:
+                num = re.sub(r"\D", "", x.get("numero") or "")
+                if not num:
+                    continue
+                id_prov = f"{SENADO_PREFIXO[tipo]}-{int(num)}-{ano}"
+                if any(i == id_prov or i.startswith(id_prov + "-") for i in ids_txt):
+                    continue
+                ementa = x.get("ementa") or ""
+                # ECs e LCs são poucas e de alto impacto: listar todas; demais tipos só com termos da reforma
+                if tipo not in ("EMC", "LCP") and not RE_REFORMA.search(ementa):
+                    continue
+                busca = ("https://www.camara.leg.br/legislacao/busca?geral=&numero=" + num + f"&ano={ano}&tipo="
+                         + urllib.parse.quote(SENADO_CAMARA[tipo]))
+                add("senado", f"senado:{tipo}-{int(num)}-{ano}", f"{x.get('normaNome')}: {ementa[:260]}", busca,
+                    {"tipo": tipo, "numero": int(num), "ano": ano, "id_sugerido": id_prov,
+                     "casa_termo_reforma": bool(RE_REFORMA.search(ementa))})
+
+    print("== Câmara: normas relacionadas ('Vide Norma(s)') citadas nos textos já baixados e ausentes do catálogo")
     for it in catalogo:
-        p = os.path.join(DIR_LEG, it["categoria"], it["id"] + ".md")
-        if not os.path.exists(p):
+        pth = os.path.join(DIR_LEG, it["categoria"], it["id"] + ".md")
+        if not os.path.exists(pth):
             continue
-        cab = open(p, encoding="utf-8").read().split("---", 2)[1] if open(p, encoding="utf-8").read().startswith("---") else ""
+        conteudo = open(pth, encoding="utf-8").read()
+        cab = conteudo.split("---", 2)[1] if conteudo.startswith("---") else ""
         for ln in cab.splitlines():
-            if ln.strip().startswith("- ") and re.search(r"(Decreto|Lei|Medida|Resolução|Portaria) n", ln):
-                print(f"  [{it['id']}] {ln.strip()[2:][:200]}")
+            m = re.search(r"(Decreto|Lei Complementar|Lei|Medida Provisória|Resolução do Senado Federal|Emenda Constitucional) nº (\d+)[^\d].*?de (\d{4})", ln)
+            if not (ln.strip().startswith("- ") and m):
+                continue
+            pref = {"Decreto": "decreto", "Lei Complementar": "lc", "Lei": "lei", "Medida Provisória": "mp",
+                    "Resolução do Senado Federal": "resolucao-senado", "Emenda Constitucional": "ec"}[m.group(1)]
+            id_prov = f"{pref}-{int(m.group(2))}-{m.group(3)}"
+            if any(i == id_prov or i.startswith(id_prov + "-") for i in ids_txt):
+                continue
+            add("camara-vide", f"vide:{id_prov}", f"[{it['id']}] {ln.strip()[2:][:220]}", "", {"id_sugerido": id_prov})
+
+    for n in novidades:
+        print(f"  [{n['fonte']}] {n['descricao']}" + (f" -> {n['link']}" if n["link"] else ""))
+    if not novidades:
+        print("  nenhuma novidade fora do catálogo/ignorados")
+    salvar(saida_json or NOVIDADES, json.dumps({"gerado_em": datetime.datetime.now().isoformat(timespec="seconds"),
+                                                "total": len(novidades), "novidades": novidades},
+                                               ensure_ascii=False, indent=1))
+    return novidades
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--so", nargs="*", help="processar apenas estes ids do catálogo")
     ap.add_argument("--descobrir", action="store_true", help="listar atos novos fora do catálogo")
+    ap.add_argument("--json", help="com --descobrir: arquivo de saída (padrão scripts/novidades.json)")
+    ap.add_argument("--forcar", action="store_true", help="regravar os textos mesmo sem mudança (após alterar a conversão)")
     args = ap.parse_args()
+    global FORCAR
+    FORCAR = args.forcar
     catalogo = json.load(open(CATALOGO, encoding="utf-8"))["itens"]
     if args.descobrir:
-        descobrir(catalogo)
+        descobrir(catalogo, args.json)
         return
-    resultados, falhas = {}, []
+    resultados, falhas, alterados = {}, [], []
     alvo = [it for it in catalogo if not args.so or it["id"] in args.so]
     estado_p = os.path.join(ROOT, "scripts", "estado.json")
     estado = json.load(open(estado_p, encoding="utf-8")) if os.path.exists(estado_p) else {}
     for it in alvo:
         try:
-            destino, extra = processar(it)
+            destino, extra, mudou = processar(it)
             resultados[it["id"]] = extra
-            estado[it["id"]] = {k: v for k, v in extra.items() if k in ("situacao_camara", "vigente", "url_fonte")}
-            print(f"ok   {it['id']:<45} {os.path.getsize(destino):>9} bytes")
+            estado[it["id"]] = {k: v for k, v in extra.items() if k in ("situacao_camara", "vigente", "url_fonte", "titulo_gerado")}
+            if mudou:
+                alterados.append(it["id"])
+            print(f"ok   {it['id']:<45} {os.path.getsize(destino):>9} bytes" + ("  [NOVO/ALTERADO]" if mudou else ""))
         except Exception as e:  # noqa: BLE001
             falhas.append((it["id"], str(e)))
             print(f"FALHA {it['id']}: {e}", file=sys.stderr)
     for k, v in estado.items():
         resultados.setdefault(k, v)
-    salvar(estado_p, json.dumps(estado, ensure_ascii=False, indent=1))
+    salvar_se_mudou(estado_p, json.dumps(estado, ensure_ascii=False, indent=1))
     gerar_indice(catalogo, resultados)
     gerar_sumario(catalogo)
-    print(f"\n{len(alvo) - len(falhas)} ok, {len(falhas)} falhas")
+    print(f"\n{len(alvo) - len(falhas)} ok, {len(falhas)} falhas, {len(alterados)} textos novos ou alterados")
+    for a in alterados:
+        print("  * alterado:", a)
     for f in falhas:
         print("  -", *f)
     sys.exit(1 if falhas else 0)

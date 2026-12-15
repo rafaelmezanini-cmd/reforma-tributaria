@@ -5,7 +5,7 @@ categoria: "06-cgibs-portarias"
 fonte: "cgibs_pdf"
 url_fonte: "https://cgibs.gov.br/upload/arquivos/202607/13154419-2026-07-10-portaria-equipe-e-informacoes-orcamento-cgibs-2027-l-v2.pdf"
 arquivo_original: "originais/cgibs/13154419-2026-07-10-portaria-equipe-e-informacoes-orcamento-cgibs-2027-l-v2.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 PORTARIA Nº 6/2026, DE 10 DE JULHO DE 2026.

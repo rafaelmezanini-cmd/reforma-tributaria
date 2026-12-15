@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 03/06/2026, seção 1, página 75"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf"
-baixado_em: "2026-11-25"
+baixado_em: "2026-12-15"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 2, de 27 de maio de 2026
@@ -29,8 +29,8 @@ Art. 3º Este Ato Conjunto será publicado no Diário Oficial da União e produz
 
 ROBINSON SAKIYAMA BARREIRINHAS
 
- Secretário Especial da Receita Federal do Brasil
+Secretário Especial da Receita Federal do Brasil
 
 FLÁVIO CÉSAR MENDES DE OLIVEIRA
 
- Presidente do Comitê Gestor do IBS
+Presidente do Comitê Gestor do IBS

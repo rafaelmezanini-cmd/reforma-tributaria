@@ -3,6 +3,29 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-16
+
+Rotina diária: 3 atos novos (o catálogo passou de 113 para 116).
+
+**Atos Conjuntos RFB/CGIBS** (aprovados pelo Conselho Superior do CGIBS em 11/12/2026; DOU de 15/12/2026)
+- **AC 15/2026**: regime transitório de recolhimento da CBS e do IBS nos períodos de apuração de janeiro a outubro de 2027.
+  - IBS de janeiro a março de 2027: o saldo a recolher vence no último dia útil de abril de 2027 (art. 2º).
+  - CBS de janeiro a maio e IBS de abril e maio de 2027: o saldo vence no último dia útil do 2º mês seguinte ao período (art. 3º, I).
+  - Períodos de junho a outubro de 2027: vence no dia 15 do 2º mês seguinte (art. 3º, II).
+  - Para esses períodos, há recolhimento até o último dia útil do mês seguinte de um **saldo estimado** (débitos menos créditos), que é dispensado se o saldo integral for pago nesse prazo (art. 4º).
+  - Não se aplica à importação de bens materiais (art. 7º, II).
+- **AC 14/2026**: fatores de redução e margens presumidas da base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem (ex.: crédito e títulos, redução de 85%; seguros, 58%). Produz efeitos a partir de 1º/1/2027.
+
+**Receita Federal**
+- **ADI RFB 10/2026** (DOU de 16/12/2026): o optante do Simples Nacional que recolher a CBS pelo regime regular (Decreto 12.955, art. 41, § 3º) tem direito ao crédito presumido sobre o estoque de 1º/1/2027 (LC 214, art. 381; Decreto 12.955, arts. 605 a 613).
+
+**Outros**
+- LC 239/2026: removido do cabeçalho um resto do rodapé do site da Câmara (o texto da lei não mudou).
+- Ainda pendentes: a sanção do PL 6.155/2026 e o texto consolidado da CF e do ADCT com a EC 143. Nenhum dos dois apareceu até hoje.
+
+**Ferramentas**
+- A busca de atos da Receita parou de funcionar (HTTP 400) porque a API mudou. Agora ela exige o campo `skipAggregations`, a ordenação por data passou a se chamar `publicacao` e as datas vêm em dd/mm/aaaa. O script foi ajustado para as três mudanças. Foi essa correção que encontrou os atos acima.
+
 ## 2026-12-15
 
 Atualização de tudo o que foi publicado desde 25/11/2026. São 19 normas novas, e o catálogo passou de 94 para 113.

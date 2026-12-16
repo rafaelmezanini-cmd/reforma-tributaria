@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-15. Total: 113 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-16. Total: 116 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -104,6 +104,8 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 11, de 09/12/2026 — Estimativa do valor de mercado de imóveis (redutor de ajuste) | [ato-conjunto-rfb-cgibs-11-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-11-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155072) | vigente |
 | Ato Conjunto RFB/CGIBS nº 12, de 09/12/2026 — Emissão dos documentos fiscais eletrônicos (consolida as regras dos 18 DF-e) | [ato-conjunto-rfb-cgibs-12-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-12-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155101) | vigente |
 | Ato Conjunto RFB/CGIBS nº 13/2026 — Atualização monetária (IPCA) dos valores dos regulamentos da CBS e do IBS | [ato-conjunto-rfb-cgibs-13-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-13-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155113) | vigente |
+| Ato Conjunto RFB/CGIBS nº 14, de 14/12/2026 — Fatores de redução e margens presumidas da base de cálculo da CBS e do IBS na importação de serviços financeiros | [ato-conjunto-rfb-cgibs-14-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-14-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155140) | vigente |
+| Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026 — Regime transitório de recolhimento da CBS e do IBS (períodos de apuração de janeiro a outubro de 2027) | [ato-conjunto-rfb-cgibs-15-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-15-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155141) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -156,6 +158,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | ADI RFB nº 2/2026 — Aplicação do art. 173 da LC 227/2026 (prazos processuais do Decreto 70.235/1972) | [adi-rfb-02-2026.md](legislacao/10-receita-federal/adi-rfb-02-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149140) | vigente |
 | Portaria Cotec nº 342/2026 — Publicação no GitHub das Calculadoras de Tributos (Regime Regular e Simples) e DANFSe Service | [portaria-cotec-342-2026.md](legislacao/10-receita-federal/portaria-cotec-342-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154581) | vigente |
 | Instrução Normativa RFB nº 2.355/2026 — Altera a IN RFB 2.055/2021 (restituição, compensação e ressarcimento) para a CBS | [in-rfb-2355-2026.md](legislacao/10-receita-federal/in-rfb-2355-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155086) | vigente |
+| ADI RFB nº 10, de 15/12/2026 — Crédito presumido sobre o estoque em 1º/1/2027 (LC 214, art. 381) para optantes do Simples Nacional que recolham a CBS pelo regime regular | [adi-rfb-10-2026.md](legislacao/10-receita-federal/adi-rfb-10-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155151) | vigente |
 
 ## Simples Nacional (CGSN) — opção pelo regime regular do IBS/CBS
 

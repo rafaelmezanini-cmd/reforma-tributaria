@@ -677,17 +677,32 @@ def descobrir(catalogo, saida_json=None):
     termos = ['"Contribuição Social sobre Bens e Serviços"', '"Imposto sobre Bens e Serviços"', '"Lei Complementar nº 214"',
               '"Lei Complementar nº 227"', 'CGIBS', '"Imposto Seletivo"', '"Decreto nº 12.955"', '"regime regular do IBS"',
               '"split payment"']
+    def data_iso(d):
+        """A API passou a devolver datas como dd/mm/aaaa (antes, ISO). Normaliza para aaaa-mm-dd."""
+        d = (d or "")[:10]
+        m = re.match(r"(\d{2})/(\d{2})/(\d{4})$", d)
+        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else d
+
     for termo in termos:
-        corpo = {"tipoData": "dataPublicacao", "tiposAtosSelecionados": "", "orgaosSelecionados": "", "numeroAto": "",
-                 "dataInicio": "", "dataFim": "", "publicado": True, "internet": True, "apenasAtosVigentes": False,
-                 "apenasAtosInternos": False, "termo": termo, "refino": {}, "ordenacaoColuna": "dataPublicacao",
-                 "ordenacaoDirecao": "desc", "paginacaoPaginaAtual": 1, "paginacaoQuantidadePorPagina": 100}
-        try:
-            r = json.loads(baixar(RECEITA_BUSCA, data=json.dumps(corpo).encode(),
-                                  headers={"Content-Type": "application/json; charset=UTF-8"}))
-        except Exception as e:  # noqa: BLE001
-            print("  erro", termo, e)
-            add("erro", f"erro:receita:{termo}", f"falha na busca da Receita ({termo}): {e}", "")
+        r, ult = None, None
+        # Mudanças da API em dez/2026: o campo "skipAggregations" passou a ser obrigatório (sem ele: HTTP 400
+        # "Failed to read request") e a ordenação por data de publicação passou de "dataPublicacao" para
+        # "publicacao" (a antiga é ignorada). Tenta a forma atual e, se a API recusar, a antiga.
+        for col in ("publicacao", "dataPublicacao"):
+            corpo = {"tipoData": "dataPublicacao", "tiposAtosSelecionados": "", "orgaosSelecionados": "", "numeroAto": "",
+                     "dataInicio": "", "dataFim": "", "publicado": True, "internet": True, "apenasAtosVigentes": False,
+                     "apenasAtosInternos": False, "termo": termo, "refino": {}, "ordenacaoColuna": col,
+                     "ordenacaoDirecao": "desc", "paginacaoPaginaAtual": 1, "paginacaoQuantidadePorPagina": 100,
+                     "skipAggregations": False}
+            try:
+                r = json.loads(baixar(RECEITA_BUSCA, data=json.dumps(corpo).encode(), tentativas=2,
+                                      headers={"Content-Type": "application/json; charset=UTF-8"}))
+                break
+            except Exception as e:  # noqa: BLE001
+                ult = e
+        if r is None:
+            print("  erro", termo, ult)
+            add("erro", f"erro:receita:{termo}", f"falha na busca da Receita ({termo}): {ult}", "")
             continue
         for a in r.get("atos", []):
             if a["idAto"] in ids_cat:
@@ -697,8 +712,8 @@ def descobrir(catalogo, saida_json=None):
             if t in ("SC", "SCI"):  # soluções de consulta ficam fora do repositório
                 continue
             add("receita", f"receita:{a['idAto']}",
-                f"{a.get('dataPublicacao', '')[:10]} {t} {a.get('numeroAto')}/{a.get('anoAto')}: {texto_html(a.get('ementa'))[:220]}",
-                RECEITA_VIEW.format(id=a["idAto"]), {"idAto": a["idAto"], "data": a.get("dataPublicacao", "")[:10]})
+                f"{data_iso(a.get('dataPublicacao'))} {t} {a.get('numeroAto')}/{a.get('anoAto')}: {texto_html(a.get('ementa'))[:220]}",
+                RECEITA_VIEW.format(id=a["idAto"]), {"idAto": a["idAto"], "data": data_iso(a.get("dataPublicacao"))})
 
     print("== Senado (dados abertos): ECs, LCs, Leis, MPs, Decretos e Resoluções do Senado ligados à reforma")
     hoje = datetime.date.today()

@@ -479,6 +479,20 @@
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
   },
   {
+   "id": "ato-conjunto-rfb-cgibs-14-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 14, de 14/12/2026 — Fatores de redução e margens presumidas da base de cálculo da CBS e do IBS na importação de serviços financeiros",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155140
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-15-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026 — Regime transitório de recolhimento da CBS e do IBS (períodos de apuração de janeiro a outubro de 2027)",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155141
+  },
+  {
    "id": "ato-tecnico-conjunto-01-2026",
    "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 1/2026 — Ratificação das Notas Técnicas dos DF-e",
    "categoria": "08-atos-tecnicos-conjuntos",
@@ -754,6 +768,13 @@
    "categoria": "10-receita-federal",
    "fonte": "receita",
    "idAto": 155086
+  },
+  {
+   "id": "adi-rfb-10-2026",
+   "titulo": "ADI RFB nº 10, de 15/12/2026 — Crédito presumido sobre o estoque em 1º/1/2027 (LC 214, art. 381) para optantes do Simples Nacional que recolham a CBS pelo regime regular",
+   "categoria": "10-receita-federal",
+   "fonte": "receita",
+   "idAto": 155151
   },
   {
    "id": "resolucao-cgsn-186-2026",

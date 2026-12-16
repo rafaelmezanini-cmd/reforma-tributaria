@@ -522,5 +522,20 @@
   "url_fonte": "https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-norma-pl.html",
   "situacao_camara": "Não consta revogação expressa",
   "titulo_gerado": "Resolução do Senado Federal nº 61, de 10/12/2026 — Alíquota de referência da CBS para 2027 e redutor nas compras governamentais"
+ },
+ "ato-conjunto-rfb-cgibs-14-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155140",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 14, de 14/12/2026 — Fatores de redução e margens presumidas da base de cálculo da CBS e do IBS na importação de serviços financeiros"
+ },
+ "ato-conjunto-rfb-cgibs-15-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155141",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026 — Regime transitório de recolhimento da CBS e do IBS (períodos de apuração de janeiro a outubro de 2027)"
+ },
+ "adi-rfb-10-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155151",
+  "vigente": true,
+  "titulo_gerado": "ADI RFB nº 10, de 15/12/2026 — Crédito presumido sobre o estoque em 1º/1/2027 (LC 214, art. 381) para optantes do Simples Nacional que recolham a CBS pelo regime regular"
  }
 }

@@ -33,7 +33,9 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
    - Prazos/cronogramas de documentos fiscais e obrigações → Atos Conjuntos RFB/CGIBS (pasta 07),
      especialmente nº 1/2025, nº 4/2026, nº 7/2026 (que alterou o nº 4) e nº 12/2026 (regras de emissão
      dos 18 documentos fiscais eletrônicos). Outros: nº 9 (PNCT 2027), nº 10 (remessas internacionais/RTS),
-     nº 11 (valor de mercado de imóveis — redutor de ajuste), nº 13 (atualização pelo IPCA).
+     nº 11 (valor de mercado de imóveis — redutor de ajuste), nº 13 (atualização pelo IPCA),
+     nº 14 (fatores de redução/margens presumidas na importação de serviços financeiros) e
+     **nº 15 (prazos de recolhimento da CBS e do IBS de janeiro a outubro de 2027 e saldo estimado)**.
    - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13).
    - Imposto Seletivo em 2027 → MP 1.399/2026 (conteúdo incorporado ao PL 6.155/2026, enviado à sanção
      em 11/12/2026 — verificar a lei resultante) e EC 143/2026 (ADCT, arts. 126 e 126-A).
@@ -64,7 +66,7 @@ legislacao/
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 14/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 13/2026
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 15/2026
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 15/2026
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
   10-receita-federal/         Portarias RFB, INs, ADI ligadas à reforma

@@ -28,7 +28,9 @@ skill, quando instalada como pacote): `INDICE.md`, `SUMARIO.md` e a pasta `legis
    - Prazos e cronograma de DF-e/obrigações acessórias: `legislacao/07-atos-conjuntos-rfb-cgibs/`
      (AC 1/2025; AC 4/2026 alterado pelo AC 7/2026; AC 12/2026 = regras de emissão dos 18 DF-e;
      AC 9 = PNCT 2027; AC 10 = remessas internacionais; AC 11 = valor de mercado de imóveis;
-     AC 13 = atualização monetária pelo IPCA) e `legislacao/08-atos-tecnicos-conjuntos/`.
+     AC 13 = atualização monetária pelo IPCA; AC 14 = fatores de redução na importação de serviços
+     financeiros; AC 15 = prazos de recolhimento da CBS/IBS de jan. a out. de 2027 e saldo estimado)
+     e `legislacao/08-atos-tecnicos-conjuntos/`.
    - Alíquota de referência da CBS 2027: `legislacao/13-senado-federal/resolucao-senado-61-2026.md`.
    - Imposto Seletivo 2027: `legislacao/03-medidas-provisorias/mp-1399-2026.md` (conteúdo
      incorporado ao PL 6.155/2026, enviado à sanção em 11/12/2026) e

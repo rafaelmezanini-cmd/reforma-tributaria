@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 23/12/2025, seção 1, página 222"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 1, de 22 de dezembro de 2025
@@ -21,7 +21,7 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Retificado(a) em 24 de dezembro de 2025]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR DO IBS, no uso das atribuições que lhes conferem os arts. 60, §§ 2º e 3º, e 480 da Lei Complementar nº 214, de 16 de janeiro de 2025 , RESOLVEM:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR DO IBS, no uso das atribuições que lhes conferem os arts. 60, §§ 2º e 3º, e 480 da Lei Complementar nº 214, de 16 de janeiro de 2025, RESOLVEM:
 
 Art. 1º Este Ato Conjunto estabelece o rol de documentos fiscais a serem recepcionados pelos regulamentos do Imposto sobre Bens e Serviços - IBS e da Contribuição sobre Bens e Serviços - CBS, bem como estabelece prazo para sua observância durante o ano de 2026.
 
@@ -65,9 +65,9 @@ IV - Nota Fiscal Eletrônica do Gás - NFGas, modelo 76.
 
 § 3º Deverão ser observadas as competências específicas:
 
-I - do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de padrão nacional - CGNFS-e, conforme art. 62, § 4º, da Lei Complementar nº 214, de 16 de janeiro de 2025 ; e
+I - do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de padrão nacional - CGNFS-e, conforme art. 62, § 4º, da Lei Complementar nº 214, de 16 de janeiro de 2025; e
 
-II - do Comitê Gestor do Simples Nacional - CGSN, conforme art. 26 da Lei Complementar nº 123, de 14 de dezembro de 2006 .
+II - do Comitê Gestor do Simples Nacional - CGSN, conforme art. 26 da Lei Complementar nº 123, de 14 de dezembro de 2006.
 
 § 4º Serão editadas normas específicas para dispor sobre as operações de comércio exterior.
 
@@ -75,7 +75,7 @@ Art. 3º Até o primeiro dia do quarto mês subsequente ao da publicação da pa
 
 I – não haverá aplicação de penalidades pela falta de registro dos campos do IBS e da CBS nos documentos fiscais a que se refere o art. 2º, §§ 1º e 2º; e
 
-II - será considerado atendido o requisito para a dispensa do recolhimento do IBS e da CBS, previsto no art. 348, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025 .
+II - será considerado atendido o requisito para a dispensa do recolhimento do IBS e da CBS, previsto no art. 348, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025.
 
 Parágrafo único. Sem prejuízo do disposto no caput, a apuração do IBS e da CBS no ano de 2026 será realizada em caráter meramente informativo, sem efeitos tributários, desde que cumpridas as obrigações acessórias previstas na legislação.
 

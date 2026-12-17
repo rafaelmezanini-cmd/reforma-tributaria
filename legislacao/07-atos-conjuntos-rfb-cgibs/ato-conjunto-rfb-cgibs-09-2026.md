@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 02/12/2026, seção 1, página 119"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 9, de 1º de dezembro de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-15"
 
 > Regulamenta o Programa Nacional de Conformidade Tributária - PNCT, aplicável ao período de transição do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS no exercício de 2027, e estabelece diretrizes para prevenção de litígios, harmonização interpretativa, autorregularização e assistência técnica à conformidade fiscal.
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto no art. 108 e no art. 194, §§ 2º e 3º, da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional , nos arts. 471-A a 471-C da Lei Complementar nº 214, de 16 de janeiro de 2025 , e nos arts. 3º, caput, incisos VII e XIII, e 5º da Lei Complementar nº 225, de 8 de janeiro de 2026 , e a aprovação deste Ato Conjunto pelo Conselho Superior do CGIBS em sua 20ª Reunião Extraordinária, realizada em 1º de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026 , resolvem:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto no art. 108 e no art. 194, §§ 2º e 3º, da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, nos arts. 471-A a 471-C da Lei Complementar nº 214, de 16 de janeiro de 2025, e nos arts. 3º, caput, incisos VII e XIII, e 5º da Lei Complementar nº 225, de 8 de janeiro de 2026, e a aprovação deste Ato Conjunto pelo Conselho Superior do CGIBS em sua 20ª Reunião Extraordinária, realizada em 1º de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 #### CAPÍTULO I
 
@@ -91,7 +91,7 @@ V - a atuação do contribuinte ou responsável não tenha impedido ou dificulta
 
 I - mediante demonstração, em manifestação técnica fundamentada na forma do art. 8º, da existência de lacuna normativa, divergência interpretativa ou ausência de orientação administrativa aplicável; ou
 
-II - pela posterior instauração, admissão ou acolhimento de requerimento de harmonização da interpretação da legislação ou pela posterior aprovação de resolução acerca da matéria pelo Comitê de Harmonização das Administrações Tributárias nos termos do art. 321, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025 .
+II - pela posterior instauração, admissão ou acolhimento de requerimento de harmonização da interpretação da legislação ou pela posterior aprovação de resolução acerca da matéria pelo Comitê de Harmonização das Administrações Tributárias nos termos do art. 321, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025.
 
 § 2º A uniformização posterior da interpretação da legislação não descaracteriza a conformidade dos procedimentos adotados anteriormente pelo contribuinte ou responsável que tenha observado os requisitos previstos neste artigo.
 

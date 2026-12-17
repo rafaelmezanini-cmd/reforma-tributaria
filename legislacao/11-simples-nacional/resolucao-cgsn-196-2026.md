@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 196, de 16 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 24/11/2026, seção 1, página 38"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Resolução CGSN nº 196, de 16 de novembro de 2026
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 190, de 4 de agosto de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.
 
-O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006 , o Decreto nº 6.038, de 7 de fevereiro de 2007 , e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024 , resolve:
+O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024, resolve:
 
 Art. 1º A Resolução CGSN nº 140, de 22 de maio de 2018, passa a vigorar com as seguintes alterações:
 
@@ -38,7 +38,7 @@ c) PD: parcela a deduzir constante dos Anexos I a V desta Resolução;
 
 ...............................................................................................................................
 
-§ 4º O ente federado que receber impugnação apresentada pelo contribuinte contra o indeferimento de sua opção deverá registrar imediatamente o seu recebimento em aplicativo próprio disponível no Portal do Simples Nacional e, posteriormente, informar, no mesmo aplicativo, o resultado definitivo do recurso administrativo. ( Lei Complementar nº 123, de 2006 , art. 16, caput e § 6º; art. 39, §§ 5º e 6º)
+§ 4º O ente federado que receber impugnação apresentada pelo contribuinte contra o indeferimento de sua opção deverá registrar imediatamente o seu recebimento em aplicativo próprio disponível no Portal do Simples Nacional e, posteriormente, informar, no mesmo aplicativo, o resultado definitivo do recurso administrativo. ( Lei Complementar nº 123, de 2006, art. 16, caput e § 6º; art. 39, §§ 5º e 6º)
 
 ....................................................................................................................." (NR)
 
@@ -56,25 +56,25 @@ Art. 2º A Resolução CGSN nº 140, de 22 de maio de 2018, passa a vigorar com 
 
 ................................................................................................................................
 
-V - data de início de atividade a data de inscrição no CNPJ; ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º)
+V - data de início de atividade a data de inscrição no CNPJ; ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
-VI - código de acesso a autenticação do usuário na plataforma gov.br instituída pelo Decreto nº 8.936, de 19 de dezembro de 2016 , realizada em observância ao disposto na Portaria SGD/MGI nº 11.229/2025, nos níveis ouro ou prata; e
+VI - código de acesso a autenticação do usuário na plataforma gov.br instituída pelo Decreto nº 8.936, de 19 de dezembro de 2016, realizada em observância ao disposto na Portaria SGD/MGI nº 11.229/2025, nos níveis ouro ou prata; e
 
 VII - optante pendente a ME ou a EPP com opção pelo Simples Nacional pendente, em razão de discussão administrativa ou judicial, que possa resultar em inclusão retroativa no regime, ainda que futura e incerta.
 
 .................................................................................................................................
 
-§ 4º Também compõem a receita bruta de que trata este artigo, observado o disposto no inciso II, do caput, e § 3º-A: ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º, e art. 3º, § 1º, § 1º-A)
+§ 4º Também compõem a receita bruta de que trata este artigo, observado o disposto no inciso II, do caput, e § 3º-A: ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, e art. 3º, § 1º, § 1º-A)
 
 ................................................................................................................................
 
 IV - as verbas de patrocínio; e
 
-V - os juros moratórios, as multas e demais importâncias cobradas ou recebidas como parte do valor da operação ou da prestação. ( Lei Complementar nº 123, de 2006 , art. 3º, §§ 1º e 1º-A)
+V - os juros moratórios, as multas e demais importâncias cobradas ou recebidas como parte do valor da operação ou da prestação. ( Lei Complementar nº 123, de 2006, art. 3º, §§ 1º e 1º-A)
 
 ...............................................................................................................................
 
-§ 8º As receitas decorrentes das operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, consideram-se auferidas: ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º, art. 3º, §§ 1º e 1º-A, e art. 18, § 3º)
+§ 8º As receitas decorrentes das operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, consideram-se auferidas: ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, art. 3º, §§ 1º e 1º-A, e art. 18, § 3º)
 
 I - no momento do faturamento da operação, observado o disposto no § 9º-A;
 
@@ -82,9 +82,9 @@ II - no momento da efetiva realização da operação, quando constatada a ausê
 
 III - no momento ou período de apuração estabelecido pela legislação tributária, nas hipóteses de presunção legal de omissão de receita existentes nas legislações de regência dos tributos incluídos no Simples Nacional.
 
-§ 9º Aplica-se o disposto no inciso I, § 8º, deste artigo, também na hipótese de valores recebidos adiantadamente. ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º, e art. 18, § 3º)
+§ 9º Aplica-se o disposto no inciso I, § 8º, deste artigo, também na hipótese de valores recebidos adiantadamente. ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, e art. 18, § 3º)
 
-§ 9º-A. Para fins do Simples Nacional, considera-se faturamento: ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º e art. 18, § 3º)
+§ 9º-A. Para fins do Simples Nacional, considera-se faturamento: ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º e art. 18, § 3º)
 
 I - a emissão de documento fiscal para a formalização das operações de que trata o § 8º deste artigo, inclusive quando o fornecimento ocorrer em momento posterior à emissão; ou
 
@@ -94,7 +94,7 @@ II - a emissão de documento fiscal que altere, complemente ou modifique os valo
 
 ................................................................................................................................
 
-§ 1º-B. A opção de que trata o caput poderá ser cancelada, em caráter irretratável, no período do dia 01 (um) de novembro ao dia 30 (trinta) de novembro do ano-calendário da formalização. ( Lei Complementar nº 123, de 2006 , art. 16, caput)
+§ 1º-B. A opção de que trata o caput poderá ser cancelada, em caráter irretratável, no período do dia 01 (um) de novembro ao dia 30 (trinta) de novembro do ano-calendário da formalização. ( Lei Complementar nº 123, de 2006, art. 16, caput)
 
 ....................................................................................................................." (NR)
 
@@ -102,13 +102,13 @@ II - a emissão de documento fiscal que altere, complemente ou modifique os valo
 
 ................................................................................................................................
 
-III - percentual efetivo de cada tributo o calculado mediante a multiplicação da alíquota efetiva pelo respectivo percentual de repartição constante dos Anexos I a V desta Resolução, observado, quanto ao ISS, o limite máximo fixado nos referidos Anexos, devendo eventual diferença decorrente da aplicação desse limite ser distribuída, de forma proporcional, entre os tributos federais e o IBS correspondentes à mesma faixa de receita bruta anual; ( Lei Complementar nº 123, de 2006 , art. 18, § 1ºB, inciso I)
+III - percentual efetivo de cada tributo o calculado mediante a multiplicação da alíquota efetiva pelo respectivo percentual de repartição constante dos Anexos I a V desta Resolução, observado, quanto ao ISS, o limite máximo fixado nos referidos Anexos, devendo eventual diferença decorrente da aplicação desse limite ser distribuída, de forma proporcional, entre os tributos federais e o IBS correspondentes à mesma faixa de receita bruta anual; ( Lei Complementar nº 123, de 2006, art. 18, § 1ºB, inciso I)
 
 ......................................................................................................................." (NR)
 
-"Art. 25-A. As receitas brutas sujeitas à segregação na forma do art. 25, quando decorrentes de operações contratadas pela administração pública direta, por autarquias e por fundações públicas da União, dos Estados, do Distrito Federal e dos Municípios, deverão ser identificadas adicionalmente, para fins de declaração e de destinação do produto da arrecadação, relativamente às parcelas de IBS e de CBS apuradas e recolhidas por meio do Simples Nacional. ( Lei Complementar nº 123, de 2006 , arts. 18, 21 e 22; Constituição Federal , art. 149-C; Lei Complementar nº 214, de 2025 , arts. 372 e 473)
+"Art. 25-A. As receitas brutas sujeitas à segregação na forma do art. 25, quando decorrentes de operações contratadas pela administração pública direta, por autarquias e por fundações públicas da União, dos Estados, do Distrito Federal e dos Municípios, deverão ser identificadas adicionalmente, para fins de declaração e de destinação do produto da arrecadação, relativamente às parcelas de IBS e de CBS apuradas e recolhidas por meio do Simples Nacional. ( Lei Complementar nº 123, de 2006, arts. 18, 21 e 22; Constituição Federal, art. 149-C; Lei Complementar nº 214, de 2025, arts. 372 e 473)
 
-§ 1º O produto da arrecadação correspondente às parcelas de IBS e de CBS incidentes sobre as receitas de que trata o caput será destinado ao ente federativo contratante, nos termos do art. 149-C da Constituição Federal e do art. 473 da Lei Complementar nº 214, de 16 de janeiro de 2025 , observado o regime de transição previsto no art. 372 da mesma Lei Complementar .
+§ 1º O produto da arrecadação correspondente às parcelas de IBS e de CBS incidentes sobre as receitas de que trata o caput será destinado ao ente federativo contratante, nos termos do art. 149-C da Constituição Federal e do art. 473 da Lei Complementar nº 214, de 16 de janeiro de 2025, observado o regime de transição previsto no art. 372 da mesma Lei Complementar.
 
 § 2º O disposto no caput e no § 1º não se aplica às aquisições que, cumulativamente:
 
@@ -116,9 +116,9 @@ I - sejam efetuadas de forma presencial; e
 
 II - sejam dispensadas de licitação, nos termos da legislação específica.
 
-§ 3º A identificação prevista neste artigo não implica a aplicação do redutor de alíquotas de que trata o art. 472 da Lei Complementar nº 214, de 2025 , observado o disposto no inciso III do parágrafo único do referido artigo.
+§ 3º A identificação prevista neste artigo não implica a aplicação do redutor de alíquotas de que trata o art. 472 da Lei Complementar nº 214, de 2025, observado o disposto no inciso III do parágrafo único do referido artigo.
 
-§ 4º O disposto neste artigo não altera os valores fixos mensais de IBS e de CBS devidos pelo MEI optante pelo Simei, cuja arrecadação e distribuição observarão as regras específicas previstas na Lei Complementar nº 123, de 2006 , e nesta Resolução.
+§ 4º O disposto neste artigo não altera os valores fixos mensais de IBS e de CBS devidos pelo MEI optante pelo Simei, cuja arrecadação e distribuição observarão as regras específicas previstas na Lei Complementar nº 123, de 2006, e nesta Resolução.
 
 §5º Aplica-se o disposto no art. 2º, § 8º, desta Resolução, às receitas a que se referem o caput do art. 25-A." (NR)
 
@@ -142,9 +142,9 @@ II - sejam dispensadas de licitação, nos termos da legislação específica.
 
 ..............................................................................................................................
 
-§ 2º A retificação não produzirá efeitos quando tiver por objeto reduzir débitos relativos aos períodos de apuração, cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para inscrição em Dívida Ativa da União (DAU), com relação ao ICMS ou ao ISS, transferidos ao Estado ou Município que tenha efetuado o convênio previsto no art. 139, ou, com relação ao IBS transferido ao CGIBS. ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º, Lei Complementar nº 227, de 2026 , art. 6º)
+§ 2º A retificação não produzirá efeitos quando tiver por objeto reduzir débitos relativos aos períodos de apuração, cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para inscrição em Dívida Ativa da União (DAU), com relação ao ICMS ou ao ISS, transferidos ao Estado ou Município que tenha efetuado o convênio previsto no art. 139, ou, com relação ao IBS transferido ao CGIBS. ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, Lei Complementar nº 227, de 2026, art. 6º)
 
-§ 3º Na hipótese prevista no § 2º, o ajuste dos valores dos débitos decorrentes da retificação no PGDAS-D, nos sistemas de cobrança pertinentes, será efetuado: ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º, Lei Complementar nº 227, de 2026 , art. 6º)
+§ 3º Na hipótese prevista no § 2º, o ajuste dos valores dos débitos decorrentes da retificação no PGDAS-D, nos sistemas de cobrança pertinentes, será efetuado: ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, Lei Complementar nº 227, de 2026, art. 6º)
 
 ...............................................................................................................................
 
@@ -170,7 +170,7 @@ II - do dia 01 (um) de maio ao dia 31 (trinta e um) de maio do ano-calendário d
 
 ................................................................................................................................
 
-Parágrafo único. Na hipótese de o valor relativo ao recolhimento a que se refere o caput ser informado pelo contribuinte no PGDAS-D, para fins de redução de valores dos tributos devidos, a confissão de dívida relativa ao IBS e à CBS corresponderá aos valores apurados antes da respectiva dedução. ( Lei Complementar nº 123, de 2006 , art. 2º inciso I e § 6º; art. 21, § 3º-A, inciso II; art. 25, § 1º)" (NR)
+Parágrafo único. Na hipótese de o valor relativo ao recolhimento a que se refere o caput ser informado pelo contribuinte no PGDAS-D, para fins de redução de valores dos tributos devidos, a confissão de dívida relativa ao IBS e à CBS corresponderá aos valores apurados antes da respectiva dedução. ( Lei Complementar nº 123, de 2006, art. 2º inciso I e § 6º; art. 21, § 3º-A, inciso II; art. 25, § 1º)" (NR)
 
 "Art. 48...................................................................................................................
 
@@ -182,7 +182,7 @@ III - ..........................................................................
 
 ................................................................................................................................
 
-c) transferidos para inscrição em dívida ativa, independentemente do convênio previsto no art. 139, com relação aos débitos devidos pelo MEI e apurados no Simei; ou ( Lei Complementar nº 123, de 2006 , art. 21, § 15; art. 41, § 5º, inciso V)
+c) transferidos para inscrição em dívida ativa, independentemente do convênio previsto no art. 139, com relação aos débitos devidos pelo MEI e apurados no Simei; ou ( Lei Complementar nº 123, de 2006, art. 21, § 15; art. 41, § 5º, inciso V)
 
 IV - do CGIBS em relação aos débitos de IBS.
 
@@ -192,13 +192,13 @@ IV - do CGIBS em relação aos débitos de IBS.
 
 ...............................................................................................................................
 
-§ 4º. As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária em operações sujeitas ao regime regular do IBS e da CBS estabelecido pela Lei Complementar nº 214, de 2025 , terão direito a crédito de IBS e CBS incidentes sobre as suas aquisições de bens materiais ou imateriais, inclusive direitos, e de serviços de microempresa ou empresa de pequeno porte optante pelo Simples Nacional, em montante equivalente ao cobrado por meio desse regime único. ( Lei Complementar nº 123, de 2006 , art. 23, § 1º-A)
+§ 4º. As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária em operações sujeitas ao regime regular do IBS e da CBS estabelecido pela Lei Complementar nº 214, de 2025, terão direito a crédito de IBS e CBS incidentes sobre as suas aquisições de bens materiais ou imateriais, inclusive direitos, e de serviços de microempresa ou empresa de pequeno porte optante pelo Simples Nacional, em montante equivalente ao cobrado por meio desse regime único. ( Lei Complementar nº 123, de 2006, art. 23, § 1º-A)
 
 ................................................................................................................................
 
-§ 7º. O crédito a que se refere o § 4º fica limitado ao valor do IBS e da CBS efetivamente devido na operação sob o regime do Simples Nacional, condicionada a sua apropriação ao disposto no art. 47, caput e § 3º, observado o disposto no art. 48, ambos da Lei Complementar nº 214, de 16 de janeiro de 2025 . ( Lei Complementar nº 123, de 2006 , art. 2º, §6º e art. 23, § 1º-A, e Lei Complementar nº 214, de 2025 , art. 47, caput, § 3º e § 9º, e art. 48)
+§ 7º. O crédito a que se refere o § 4º fica limitado ao valor do IBS e da CBS efetivamente devido na operação sob o regime do Simples Nacional, condicionada a sua apropriação ao disposto no art. 47, caput e § 3º, observado o disposto no art. 48, ambos da Lei Complementar nº 214, de 16 de janeiro de 2025. ( Lei Complementar nº 123, de 2006, art. 2º, §6º e art. 23, § 1º-A, e Lei Complementar nº 214, de 2025, art. 47, caput, § 3º e § 9º, e art. 48)
 
-§ 8º. As operações ou prestações realizadas por microempreendedor individual optante pelo Simei não conferem ao adquirente ou tomador, contribuinte do regime regular de apuração do IBS ou da CBS, direito a crédito desses tributos, ressalvado o disposto no art. 169 da Lei Complementar nº 214, de 2025 . ( Lei Complementar nº 123, de 2006 , art. 2º, §6º e art. 23, § 1º-A, § 2º e § 3º e Lei Complementar nº 214, de 2025 , art. 169)" (NR)
+§ 8º. As operações ou prestações realizadas por microempreendedor individual optante pelo Simei não conferem ao adquirente ou tomador, contribuinte do regime regular de apuração do IBS ou da CBS, direito a crédito desses tributos, ressalvado o disposto no art. 169 da Lei Complementar nº 214, de 2025. ( Lei Complementar nº 123, de 2006, art. 2º, §6º e art. 23, § 1º-A, § 2º e § 3º e Lei Complementar nº 214, de 2025, art. 169)" (NR)
 
 "Art. 59..................................................................................................................
 
@@ -224,21 +224,21 @@ V - da condição de impedimento de recolher ICMS, ISS e IBS pelo Simples Nacion
 
 .............................................................................................................................
 
-§ 6º Quando a ME ou EPP revestir-se da condição de responsável, inclusive de substituto tributário, fará a indicação alusiva à base de cálculo e ao imposto retido no campo próprio, definidos no respectivo leiaute do documento fiscal e normas técnicas vigentes. ( Lei Complementar nº 123, de 2006 , art. 26, inciso I e § 4º)
+§ 6º Quando a ME ou EPP revestir-se da condição de responsável, inclusive de substituto tributário, fará a indicação alusiva à base de cálculo e ao imposto retido no campo próprio, definidos no respectivo leiaute do documento fiscal e normas técnicas vigentes. ( Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
 
-§ 7º Na hipótese de devolução de mercadoria a contribuinte não optante pelo Simples Nacional, a ME ou EPP emitirá documento fiscal eletrônico, utilizando o código de tributação aplicável e referenciando o documento fiscal relativo à operação original, devendo os valores da base de cálculo e dos tributos porventura cobrados serem informados exclusivamente nos campos próprios, conforme regras de preenchimento das Notas Técnicas e manuais vigentes, observado o disposto no art. 67. ( Lei Complementar nº 123, de 2006 , art. 26, inciso I)
+§ 7º Na hipótese de devolução de mercadoria a contribuinte não optante pelo Simples Nacional, a ME ou EPP emitirá documento fiscal eletrônico, utilizando o código de tributação aplicável e referenciando o documento fiscal relativo à operação original, devendo os valores da base de cálculo e dos tributos porventura cobrados serem informados exclusivamente nos campos próprios, conforme regras de preenchimento das Notas Técnicas e manuais vigentes, observado o disposto no art. 67. ( Lei Complementar nº 123, de 2006, art. 26, inciso I)
 
-§ 8º Ressalvado o disposto no § 4º, na hipótese de emissão de documento fiscal eletrônico de entrada relativo à operação ou prestação prevista no inciso XII do art. 5º, a ME ou a EPP informará a base de cálculo e os tributos porventura cobrados exclusivamente nos campos estruturados específicos do respectivo arquivo digital, conforme regras de preenchimento das Notas Técnicas e manuais vigentes. ( Lei Complementar nº 123, de 2006 , art. 26, inciso I)
+§ 8º Ressalvado o disposto no § 4º, na hipótese de emissão de documento fiscal eletrônico de entrada relativo à operação ou prestação prevista no inciso XII do art. 5º, a ME ou a EPP informará a base de cálculo e os tributos porventura cobrados exclusivamente nos campos estruturados específicos do respectivo arquivo digital, conforme regras de preenchimento das Notas Técnicas e manuais vigentes. ( Lei Complementar nº 123, de 2006, art. 26, inciso I)
 
 ......................................................................................................................." (NR)
 
 "Art. 59-A. A ME ou a EPP com opção pelo Simples Nacional pendente, em razão de discussão administrativa ou judicial, que possa resultar em inclusão retroativa no regime, ainda que futura e incerta, deverá emitir os documentos fiscais eletrônicos com o preenchimento dos campos próprios do Simples Nacional, como optante pendente, a partir do início do período abrangido pela opção." (NR)
 
-"Art. 60. A ME ou a EPP optante pelo Simples Nacional que emitir nota fiscal com direito ao crédito estabelecido nos §§ 1º e 4º do art. 58 utilizará a alíquota aplicável correspondente ao percentual efetivo calculado com base na faixa de receita bruta no mercado interno à qual estiver sujeita no mês da operação, nos termos dos incisos III e IV do art. 21, observado o disposto no § 2º do art. 22. ( Lei Complementar nº 123, de 2006 , art. 23, §§ 1º, 1º-A, 2º, 3º e 6º; art. 26, inciso I e § 4º)" (NR)
+"Art. 60. A ME ou a EPP optante pelo Simples Nacional que emitir nota fiscal com direito ao crédito estabelecido nos §§ 1º e 4º do art. 58 utilizará a alíquota aplicável correspondente ao percentual efetivo calculado com base na faixa de receita bruta no mercado interno à qual estiver sujeita no mês da operação, nos termos dos incisos III e IV do art. 21, observado o disposto no § 2º do art. 22. ( Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 1º-A, 2º, 3º e 6º; art. 26, inciso I e § 4º)" (NR)
 
-"Art. 68. Será considerado inidôneo o documento fiscal utilizado por optante pelo Simples Nacional em desacordo com o disposto nesta Resolução, na legislação de cada ente federado ou ato conjunto do CGIBS e da RFB. ( Lei Complementar nº 123, de 2006 , art. 26, inciso I)" (NR)
+"Art. 68. Será considerado inidôneo o documento fiscal utilizado por optante pelo Simples Nacional em desacordo com o disposto nesta Resolução, na legislação de cada ente federado ou ato conjunto do CGIBS e da RFB. ( Lei Complementar nº 123, de 2006, art. 26, inciso I)" (NR)
 
-"Art. 68-A. Considera-se que a operação com bens materiais está desacobertada de documento fiscal quando: ( Lei Complementar nº 123, de 2006 , art. 2º, inciso I e § 6º, art. 13, inciso XII-A, alínea "c" e inciso XIII, alínea "f", e art. 26, inciso I)
+"Art. 68-A. Considera-se que a operação com bens materiais está desacobertada de documento fiscal quando: ( Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, art. 13, inciso XII-A, alínea "c" e inciso XIII, alínea "f", e art. 26, inciso I)
 
 I - não for emitido o documento fiscal exigido para a operação; ou
 
@@ -248,7 +248,7 @@ Parágrafo único. O disposto no caput se aplica as operações ou prestações 
 
 "Art. 106-C. ...........................................................................................................
 
-Parágrafo único. Na hipótese de emissão de documento fiscal nos termos dos arts. 106, 106-A e 106-B, o MEI poderá emitir mensalmente, até o último dia do mês da operação, de forma consolidada, documento fiscal relativo às vendas ou prestações de serviços realizadas para consumidor final pessoa física não inscrita no CNPJ, dispensada a identificação individual dos adquirentes ou tomadores no documento fiscal consolidado. ( Lei Complementar nº 123, de 2006 , art. 2º inciso I e § 6º; art. 12º; art. 26, caput, inciso I, §§ 1º e 15)" (NR)
+Parágrafo único. Na hipótese de emissão de documento fiscal nos termos dos arts. 106, 106-A e 106-B, o MEI poderá emitir mensalmente, até o último dia do mês da operação, de forma consolidada, documento fiscal relativo às vendas ou prestações de serviços realizadas para consumidor final pessoa física não inscrita no CNPJ, dispensada a identificação individual dos adquirentes ou tomadores no documento fiscal consolidado. ( Lei Complementar nº 123, de 2006, art. 2º inciso I e § 6º; art. 12º; art. 26, caput, inciso I, §§ 1º e 15)" (NR)
 
 "Art. 131.................................................................................................................
 
@@ -260,9 +260,9 @@ Parágrafo único. Na hipótese de emissão de documento fiscal nos termos dos a
 
 ...............................................................................................................................
 
-III - o crédito tributário relativo ao ICMS, ao ISS e ao IBS apurado no âmbito do Simei; ( Lei Complementar nº 123, de 2006 , art. 41, § 5º, inciso V)
+III - o crédito tributário relativo ao ICMS, ao ISS e ao IBS apurado no âmbito do Simei; ( Lei Complementar nº 123, de 2006, art. 41, § 5º, inciso V)
 
-IV - crédito tributário relativo a ICMS ou ISS constituído por Estado, pelo Distrito Federal ou por Município, na forma prevista no art. 90-A; ( Lei Complementar nº 123, de 2006 , art. 21, § 19; art. 41, §§ 1º e 5º, inciso II)
+IV - crédito tributário relativo a ICMS ou ISS constituído por Estado, pelo Distrito Federal ou por Município, na forma prevista no art. 90-A; ( Lei Complementar nº 123, de 2006, art. 21, § 19; art. 41, §§ 1º e 5º, inciso II)
 
 V - o crédito tributário relativo ao IBS apurado no âmbito do Simples Nacional; e
 

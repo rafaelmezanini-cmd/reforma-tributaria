@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 572, de 1º de setembro de 2025"
 publicacao: "Publicado(a) no DOU de 08/09/2025, seção 2, página 47"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 572, de 1º de setembro de 2025
@@ -20,11 +20,11 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Alterado(a) pelo(a) Portaria RFB nº 674, de 17 de abril de 2026]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e tendo em vista a necessidade de formalizar a atuação de diversos Grupos de Trabalho que vêm sendo desenvolvidos no âmbito do Programa de Reforma Tributária do Consumo instituído pela Portaria RFB nº 501, de 20 de dezembro de 2024 , resolve:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista a necessidade de formalizar a atuação de diversos Grupos de Trabalho que vêm sendo desenvolvidos no âmbito do Programa de Reforma Tributária do Consumo instituído pela Portaria RFB nº 501, de 20 de dezembro de 2024, resolve:
 
-Art. 1º Esta Portaria formaliza a atuação de Grupos de Trabalho - GT, que continuam vinculados ao Programa para Regulamentação da Reforma Tributária, que integra a estrutura do Programa de Reforma Tributária do Consumo - Programa RTC, instituído pela Portaria RFB nº 501, de 20 de dezembro de 2024 .
+Art. 1º Esta Portaria formaliza a atuação de Grupos de Trabalho - GT, que continuam vinculados ao Programa para Regulamentação da Reforma Tributária, que integra a estrutura do Programa de Reforma Tributária do Consumo - Programa RTC, instituído pela Portaria RFB nº 501, de 20 de dezembro de 2024.
 
-Art. 2º A composição dos GT consta do Anexo I, com a indicação dos responsáveis por sua coordenação, vinculados ao Programa para Regulamentação da Reforma Tributária, integrante da estrutura do Programa de Reforma Tributária do Consumo - Programa RTC, instituído pela Portaria RFB nº 501, de 20 de dezembro de 2024 .
+Art. 2º A composição dos GT consta do Anexo I, com a indicação dos responsáveis por sua coordenação, vinculados ao Programa para Regulamentação da Reforma Tributária, integrante da estrutura do Programa de Reforma Tributária do Consumo - Programa RTC, instituído pela Portaria RFB nº 501, de 20 de dezembro de 2024.
 
 Parágrafo único. Os GT a que se refere o caput têm por objetivo debater os temas a eles atribuídos e propor a respectiva norma de regulamentação.
 

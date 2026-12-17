@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 22/06/2026, seção 1, página 32"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 3, de 19 de junho de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre a autorização conjunta do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB) para publicação na Internet, em domínios públicos próprios do CGIBS e da RFB, da documentação técnica da Declaração de Regimes Específicos (DeRE), e ratifica suas versões preliminares.
 
-O PRESIDENTE DO COMITÊ GESTOR DO IBS E O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhes conferem os artigos 60, 305 e 480 da Lei Complementar nº 214, de 16 de janeiro de 2025 , resolvem:
+O PRESIDENTE DO COMITÊ GESTOR DO IBS E O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhes conferem os artigos 60, 305 e 480 da Lei Complementar nº 214, de 16 de janeiro de 2025, resolvem:
 
 Art. 1º Este Ato Conjunto autoriza a publicação na Internet, em domínios públicos próprios do CGIBS e da RFB, do pacote de documentação técnica da Declaração de Regimes Específicos (DeRE) na versão 1.1.0.
 

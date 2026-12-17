@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 561, de 24 de julho de 2025"
 publicacao: "Publicado(a) no DOU de 31/07/2025, seção 1, página 30"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 561, de 24 de julho de 2025
@@ -20,7 +20,7 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Prorrogado(a) pelo(a) Portaria RFB nº 716, de 12 de agosto de 2026]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e tendo em vista o disposto nos arts. 265, 266, caput, inciso I, alínea "c", e 544, caput, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025 , resolve:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista o disposto nos arts. 265, 266, caput, inciso I, alínea "c", e 544, caput, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025, resolve:
 
 Art. 1º Fica instituído Grupo de Trabalho com a finalidade de propor e coordenar ações para a inclusão do Cadastro Imobiliário Brasileiro - CIB como código de identificação cadastral dos bens imóveis urbanos e rurais constantes dos sistemas das capitais dos estados e do Distrito Federal - GT CIB Capitais e DF.
 
@@ -38,7 +38,7 @@ II - desenvolver modelos de integração entre os sistemas informatizados dos en
 
 III - apoiar iniciativas-piloto dos entes federativos para implementação do CIB;
 
-IV - elaborar cronograma e plano de ação conjunto para fins de adoção do CIB no prazo de doze meses estabelecido no art. 266, caput, inciso I, alínea "c", da Lei Complementar nº 214, de 16 de janeiro de 2025 ;
+IV - elaborar cronograma e plano de ação conjunto para fins de adoção do CIB no prazo de doze meses estabelecido no art. 266, caput, inciso I, alínea "c", da Lei Complementar nº 214, de 16 de janeiro de 2025;
 
 V - propor ações de capacitação dos agentes envolvidos e de disseminação de boas práticas pelos entes federativos;
 

@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 763, de 19 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 23/11/2026, seção 1, página 100"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 763, de 19 de novembro de 2026
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre o Piloto da Reforma Tributária do Consumo relativo à Contribuição Social sobre Bens e Serviços - Piloto RTC-CBS.
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e tendo em vista o disposto na Portaria RFB nº 501, de 20 de dezembro de 2024 ,resolve:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista o disposto na Portaria RFB nº 501, de 20 de dezembro de 2024,resolve:
 
 #### CAPÍTULO I
 
@@ -38,7 +38,7 @@ IV - contribuir para a identificação e a correção de inconsistências e prob
 
 Art. 3º O Piloto RTC-CBS será desenvolvido em conjunto com o Serviço Federal de Processamento de Dados - Serpro.
 
-§ 1º Até 31 de dezembro de 2026, a condução do Piloto RTC-CBS ficará a cargo do Programa para Implementação dos Sistemas Operacionais da Reforma Tributária, no exercício das competências previstas no art. 5º da Portaria RFB nº 501, de 20 de dezembro de 2024 .
+§ 1º Até 31 de dezembro de 2026, a condução do Piloto RTC-CBS ficará a cargo do Programa para Implementação dos Sistemas Operacionais da Reforma Tributária, no exercício das competências previstas no art. 5º da Portaria RFB nº 501, de 20 de dezembro de 2024.
 
 § 2º A partir de 1º de janeiro de 2027, a condução do Piloto RTC-CBS ficará a cargo da Coordenação-Geral de Tecnologia e Segurança da Informação - Cotec, que deverá incorporar as atividades correspondentes a seus processos de trabalho.
 

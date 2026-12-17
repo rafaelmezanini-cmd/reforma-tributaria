@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 23/09/2026, seção 1-C, página 5"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Técnico Conjunto Suara / CGIBS nº 5, de 22 de setembro de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica que especifica referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.
 
-O SUBSECRETÁRIO DE ARRECADAÇÃO, CADASTROS E ATENDIMENTO DA RECEITA FEDERAL DO BRASIL - SUBSTITUTO, o COORDENADOR-GERAL DE ARRECADAÇÃO E DIREITO CREDITÓRIO DA RFB, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IBS e o DIRETOR DE ARRECADAÇÃO E COBRANÇA DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto no art. 33, § 3º, do Decreto nº 12.955, de 29 de abril de 2026 , e no art. 33, § 3º, da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10.265.206996/2026-55, resolvem:
+O SUBSECRETÁRIO DE ARRECADAÇÃO, CADASTROS E ATENDIMENTO DA RECEITA FEDERAL DO BRASIL - SUBSTITUTO, o COORDENADOR-GERAL DE ARRECADAÇÃO E DIREITO CREDITÓRIO DA RFB, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IBS e o DIRETOR DE ARRECADAÇÃO E COBRANÇA DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto no art. 33, § 3º, do Decreto nº 12.955, de 29 de abril de 2026, e no art. 33, § 3º, da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10.265.206996/2026-55, resolvem:
 
 Art. 1º Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à aplicam-se à Contribuição sobre Bens e Serviços - CBS e ao Imposto sobre Bens e Serviços - IBS, referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment:
 
@@ -35,7 +35,7 @@ V - Manual de Redes - versão 1.0.1; e
 
 VI - Manual de Segurança - versão 1.0.0.
 
-Parágrafo único. A documentação técnica a que se refere este artigo será disponibilizada nos sítios eletrônicos https://consumo.tributos.gov.br/ e https://www.cgibs.gov.br .
+Parágrafo único. A documentação técnica a que se refere este artigo será disponibilizada nos sítios eletrônicos https://consumo.tributos.gov.br/ e https://www.cgibs.gov.br.
 
 Art. 2º Fica autorizada a publicação de versões sequenciais para atualização da documentação técnica de que trata este Ato Técnico Conjunto, exclusivamente para:
 
@@ -47,11 +47,11 @@ II - ajustes de natureza redacional ou de formatação.
 
 § 2º A numeração das versões observará a convenção X.Y.Z, segundo a qual a atualização do terceiro componente (Z) destinar-se-á exclusivamente às alterações admitidas no caput deste artigo, vedada sua utilização para introduzir criação, alteração ou supressão de requisitos, obrigações, procedimentos, regras ou funcionalidades.
 
-§ 3º A autorização de publicação de versões sequenciais de que trata o caput deste artigo aplica-se ao Manual de Habilitação de Participantes - versão 1.0.0, cuja publicação foi aprovada pelo Ato Técnico Conjunto RFB/SUARA/CGIBS/Diretoria-Executiva nº 4, de 28 de agosto de 2026 .
+§ 3º A autorização de publicação de versões sequenciais de que trata o caput deste artigo aplica-se ao Manual de Habilitação de Participantes - versão 1.0.0, cuja publicação foi aprovada pelo Ato Técnico Conjunto RFB/SUARA/CGIBS/Diretoria-Executiva nº 4, de 28 de agosto de 2026.
 
 Art. 3º Ficam ratificadas as documentações técnicas do Manual de Operações - versão 1.0.0 e do Manual de Tempos - versão 1.0.0, disponibilizadas anteriormente em caráter de minuta, cujas especificações se aplicam à CBS e ao IBS, referentes a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.
 
-Parágrafo único. A documentação técnica a que se refere este artigo está disponível nos sítios eletrônicos https://consumo.tributos.gov.br/ e https://www.cgibs.gov.br .
+Parágrafo único. A documentação técnica a que se refere este artigo está disponível nos sítios eletrônicos https://consumo.tributos.gov.br/ e https://www.cgibs.gov.br.
 
 Art. 4º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
 

@@ -3,6 +3,27 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-17
+
+Rotina diária: 1 ato novo (o catálogo passou de 116 para 117).
+
+**Receita Federal**
+- **Parecer Cosit 23/2026** (de 28/10/2026, publicado no Boletim de Serviço da RFB de 16/12/2026): extinção de débitos e uso de créditos da CBS.
+  - Débitos da CBS só se compensam com créditos da própria CBS (LC 214, art. 27).
+  - Créditos da CBS só extinguem débitos da CBS (LC 214, arts. 45 e 53).
+  - Não cabe compensação com outros tributos federais nem compensação de ofício. Os arts. 73 e 74 da Lei 9.430/1996 não se aplicam à CBS.
+  - Ficam ressalvados os créditos de PIS/Cofins usados para extinguir débitos da CBS (LC 214, art. 378). O parecer é anterior à LC 239/2026, que também trata desse uso.
+
+**Atos Conjuntos RFB/CGIBS 14 e 15/2026**
+- A Receita corrigiu a epígrafe ("Ato Conjunto RFB / CGIBS") e a seção do DOU (1-A).
+- O CGIBS publicou os PDFs oficiais, que agora estão no catálogo.
+
+**Ferramentas**
+- Atos vindos da Receita: o fim de cada link gerava um espaço antes da pontuação ("2020 , e"). Corrigido em 56 textos, só na pontuação.
+- No AC 14, a tabela anexa vinha rotulada como uma segunda linha "Art. 1º", o que atrapalhava a busca por artigo. Agora aparece como "(Tabela do art. 1º)".
+
+**Ainda pendentes:** a sanção do PL 6.155/2026 e o texto consolidado da CF e do ADCT com a EC 143.
+
 ## 2026-12-16
 
 Rotina diária: 3 atos novos (o catálogo passou de 113 para 116).

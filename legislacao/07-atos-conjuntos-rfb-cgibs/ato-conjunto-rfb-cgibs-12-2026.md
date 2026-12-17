@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 14/12/2026, seção 1, página 65"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 12, de 9 de dezembro de 2026
@@ -19,13 +19,13 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre a emissão dos documentos fiscais eletrônicos recepcionados e instituídos pelos arts. 113, caput, incisos I a XV, e 114, caput, incisos I a III, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, conforme especifica.
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 112 a 114 dos Regulamentos da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS de que tratam, respectivamente, o Decreto nº 12.955, de 29 de abril de 2026 , e a Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 21ª Reunião Extraordinária, realizada em 09 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026 , resolvem:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 112 a 114 dos Regulamentos da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS de que tratam, respectivamente, o Decreto nº 12.955, de 29 de abril de 2026, e a Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 21ª Reunião Extraordinária, realizada em 09 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 #### CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
-Art. 1º Este Ato Conjunto disciplina a emissão e os demais procedimentos aplicáveis aos seguintes documentos fiscais previstos nos arts. 113 e 114 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026:
+Art. 1º Este Ato Conjunto disciplina a emissão e os demais procedimentos aplicáveis aos seguintes documentos fiscais previstos nos arts. 113 e 114 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026:
 
 I - Nota Fiscal Eletrônica - NF-e, modelo 55;
 
@@ -99,7 +99,7 @@ a) fornecedor;
 
 b) titular, nas transferências entre seus respectivos estabelecimentos;
 
-c) remetente, no trânsito promovido por sujeito passivo ou pelas pessoas referidas nos arts. 115, caput, inciso VI, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, ressalvado o disposto no Capítulo XIII; e
+c) remetente, no trânsito promovido por sujeito passivo ou pelas pessoas referidas nos arts. 115, caput, inciso VI, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, ressalvado o disposto no Capítulo XIII; e
 
 d) adquirente de óleo lubrificante usado ou contaminado, na condição de rerrefinador ou coletor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP;
 
@@ -117,11 +117,11 @@ b) quando adquirido de produtor rural, nas hipóteses do § 3º, inciso I; e
 
 c) quando se tratar de excedente de energia elétrica;
 
-IV - por ocasião da entrega dos bens ou da sua liberação, o que ocorrer primeiro, na importação de bens materiais, nos termos dos arts. 77 e 78 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026:
+IV - por ocasião da entrega dos bens ou da sua liberação, o que ocorrer primeiro, na importação de bens materiais, nos termos dos arts. 77 e 78 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026:
 
 a) pelo importador; ou
 
-b) pelo adquirente de mercadoria entrepostada de que tratam os arts. 83, inciso II, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
+b) pelo adquirente de mercadoria entrepostada de que tratam os arts. 83, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
 
 V - pelo fornecedor, no momento da instituição, transferência, cessão, concessão, licenciamento ou disponibilização de arquivos digitais de que trata o art. 2º, § 1º, inciso II.
 
@@ -149,11 +149,11 @@ b) por ocasião de cada entrega, fazendo referência à NF-e de que trata a alí
 
 I - tratar-se de pessoa física:
 
-a) contribuinte exclusivamente em decorrência da hipótese prevista nos arts. 19, caput, inciso III, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026; ou
+a) contribuinte exclusivamente em decorrência da hipótese prevista nos arts. 19, caput, inciso III, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; ou
 
 b) contribuinte, nas importações de bens não relacionados à sua atividade econômica;
 
-II - não estar a pessoa física referida nos arts. 25, incisos IV, VI e VII, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
+II - não estar a pessoa física referida nos arts. 25, incisos IV, VI e VII, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
 
 III - ter havido a emissão da Duimp de que trata o Capítulo XV ou da DIR de que trata o Capítulo XVI, contendo as seguintes informações:
 
@@ -225,13 +225,13 @@ III - referenciamento da NF-e que registrou a respectiva aquisição do bem, bem
 
 IV - registro, na NF-e, do valor do débito correspondente à soma dos valores dos créditos apropriados referentes à aquisição do bem, inclusive os relativos à aquisição de serviços incorporados ao custo do bem.
 
-§ 2º Na hipótese prevista na alínea "b" do inciso I do caput deste artigo, o valor de que trata o inciso IV do § 1º deste artigo deverá ser considerado proporcionalmente ao prazo de vida útil restante do bem e à respectiva taxa de depreciação definidos nos Anexos I do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 2º Na hipótese prevista na alínea "b" do inciso I do caput deste artigo, o valor de que trata o inciso IV do § 1º deste artigo deverá ser considerado proporcionalmente ao prazo de vida útil restante do bem e à respectiva taxa de depreciação definidos nos Anexos I do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 § 3º Na hipótese prevista no § 1º deste artigo:
 
 I - os valores da CBS e do IBS incidentes na aquisição do bem objeto da perda deverão ser indicados na NF-e de forma discriminada, devendo ser referenciado, em cada item da NF-e, o documento fiscal que registrou a respectiva aquisição dos bens; e
 
-II - na impossibilidade de identificação direta do documento fiscal de aquisição do bem objeto da perda, o valor do ajuste de débito e o respectivo referenciamento de que tratam os incisos II e III do § 1º deste artigo deverão observar o disposto nos arts. 48, § 2º, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+II - na impossibilidade de identificação direta do documento fiscal de aquisição do bem objeto da perda, o valor do ajuste de débito e o respectivo referenciamento de que tratam os incisos II e III do § 1º deste artigo deverão observar o disposto nos arts. 48, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 ##### Seção IV
 
@@ -371,7 +371,7 @@ d) Desconhecimento da Operação: registro, em até noventa dias contados da dat
 
 e) Solicitação de Apropriação de Crédito para Bens e Serviços que Dependem de Atividade do Destinatário: registro de requerimento de apropriação de crédito da operação quando a atividade econômica exercida pelo destinatário configure exceção à lista de produtos e bens sem apropriação automática de crédito da CBS e do IBS;
 
-f) Solicitação de Apropriação de Crédito de Combustível: registro de requerimento de apropriação de crédito referente à parcela que for consumida em sua atividade comercial proveniente da aquisição dos combustíveis referidos nos arts. 259 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026;
+f) Solicitação de Apropriação de Crédito de Combustível: registro de requerimento de apropriação de crédito referente à parcela que for consumida em sua atividade comercial proveniente da aquisição dos combustíveis referidos nos arts. 259 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026;
 
 g) Solicitação de Apropriação de Crédito Presumido: registro, na NF-e de fornecimento, de requerimento de apropriação de crédito presumido relativo à aquisição de bens que gere o direito à apropriação, ressalvado o disposto no art. 13, parágrafo único;
 
@@ -539,7 +539,7 @@ Das Disposições Gerais
 
 Art. 17. A Nota Fiscal de Consumidor Eletrônica - NFC-e, modelo 65, é o documento fiscal que se destina a registrar as operações com bens materiais fornecidos a consumo final, observado o disposto no art. 2º, § 3º.
 
-§ 1º As operações registradas em NFC-e somente conferem crédito de CBS e de IBS, nas hipóteses previstas no Decreto nº 12.955, de 29 de abril de 2026 , e na Resolução CGIBS nº 6, de 30 de abril de 2026, quando o adquirente for identificado com seu número de inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ.
+§ 1º As operações registradas em NFC-e somente conferem crédito de CBS e de IBS, nas hipóteses previstas no Decreto nº 12.955, de 29 de abril de 2026, e na Resolução CGIBS nº 6, de 30 de abril de 2026, quando o adquirente for identificado com seu número de inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ.
 
 § 2º Fica vedada a emissão de NFC-e nas seguintes operações com bens materiais:
 
@@ -615,7 +615,7 @@ IV - Vinculação da Transação de Pagamento: registro de vinculação da NFC-e
 
 V - Cancelamento da Vinculação da Transação de Pagamento: registro de cancelamento do evento Vinculação da Transação de Pagamento.
 
-Art. 22. Em relação às NFC-e que tenham sido transmitidas antes de situação de contingência, de que tratam os arts. 136 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, e tenham ficado sem resposta à solicitação de autorização de uso, o emitente poderá solicitar o seu cancelamento após a cessação da contingência, em prazo de cento e sessenta e oito horas, contado do momento em que for concedida a autorização de uso, desde que tenha sido emitida outra NFC-e em contingência para registrar a mesma operação.
+Art. 22. Em relação às NFC-e que tenham sido transmitidas antes de situação de contingência, de que tratam os arts. 136 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e tenham ficado sem resposta à solicitação de autorização de uso, o emitente poderá solicitar o seu cancelamento após a cessação da contingência, em prazo de cento e sessenta e oito horas, contado do momento em que for concedida a autorização de uso, desde que tenha sido emitida outra NFC-e em contingência para registrar a mesma operação.
 
 Parágrafo único. Na hipótese do caput deste artigo, o pedido de cancelamento da NFC-e cuja solicitação de autorização de uso tenha ficado sem resposta deverá fazer referência à NFC-e emitida em contingência que tenha registrado a operação.
 
@@ -631,11 +631,11 @@ Art. 23. A Nota Fiscal de Serviços Eletrônica - NFS-e é o documento fiscal qu
 
 Parágrafo único. A NFS-e se destina a registrar também:
 
-I - os fornecimentos previstos na Lista de Serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003 , incluídos os respectivos bens materiais, ressalvadas as exceções sujeitas à incidência do ICMS nela indicadas, para as quais deverá ser emitida NF-e de que trata o Capítulo II;
+I - os fornecimentos previstos na Lista de Serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003, incluídos os respectivos bens materiais, ressalvadas as exceções sujeitas à incidência do ICMS nela indicadas, para as quais deverá ser emitida NF-e de que trata o Capítulo II;
 
 II - as operações de locação, arrendamento e cessão onerosa de bens móveis;
 
-III - as operações de locação, cessão onerosa, arrendamento de bem imóvel e outras operações a elas equiparadas, nos termos previstos nos arts. 360 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
+III - as operações de locação, cessão onerosa, arrendamento de bem imóvel e outras operações a elas equiparadas, nos termos previstos nos arts. 360 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
 
 IV - a taxa condominial e demais valores cobrados pelo condomínio de seus condôminos e de terceiros.
 
@@ -669,27 +669,27 @@ Art. 26. A DPS deverá ser transmitida, para fins de emissão da NFS-e, inclusiv
 
 I - pelo fornecedor que realize, dentre as operações sujeitas aos regimes específicos dos serviços financeiros, dos planos de assistência à saúde ou dos concursos de prognósticos, somente as seguintes operações com serviços:
 
-a) assessoria de investimento, consultoria de valores mobiliários ou ambos, referidos nos arts. 269, caput, inciso III, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026;
+a) assessoria de investimento, consultoria de valores mobiliários ou ambos, referidos nos arts. 269, caput, inciso III, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026;
 
-b) intermediação de consórcios, de seguros, de resseguros, de previdência complementar ou de capitalização, referidos nos arts. 269, caput, inciso XV, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
+b) intermediação de consórcios, de seguros, de resseguros, de previdência complementar ou de capitalização, referidos nos arts. 269, caput, inciso XV, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
 
-c) intermediação de planos de assistência à saúde, referidos nos arts. 340 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026;
+c) intermediação de planos de assistência à saúde, referidos nos arts. 340 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026;
 
-II - pelo correspondente registrado no Banco Central do Brasil, referido nos arts. 270, § 1º, inciso X, e § 2º, inciso V, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, em relação às receitas próprias decorrentes da prestação de serviços de atendimento a clientes e usuários realizada por conta e sob as diretrizes da instituição contratante; e
+II - pelo correspondente registrado no Banco Central do Brasil, referido nos arts. 270, § 1º, inciso X, e § 2º, inciso V, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, em relação às receitas próprias decorrentes da prestação de serviços de atendimento a clientes e usuários realizada por conta e sob as diretrizes da instituição contratante; e
 
 III - nas operações referidas no art. 163, quando realizadas por:
 
 a) optante pelo Simples Nacional, exceto nas hipóteses em que a emissão da DeRE é obrigatória, previstas no art. 163, § 2º;
 
-b) Microempreendedor Individual - MEI, de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006 ;
+b) Microempreendedor Individual - MEI, de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006;
 
-c) pessoa física, salvo quando fornecer os serviços referidos no art. 163, caput, inciso I, nas condições previstas nos arts. 270, § 2º, inciso VI, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, hipótese em que deverá emitir a DeRE mediante inscrição no CNPJ; e
+c) pessoa física, salvo quando fornecer os serviços referidos no art. 163, caput, inciso I, nas condições previstas nos arts. 270, § 2º, inciso VI, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, hipótese em que deverá emitir a DeRE mediante inscrição no CNPJ; e
 
 d) importador.
 
 § 1º O fornecedor referido nos incisos I e II do caput deste artigo que, além das operações neles referidas, realizar outras operações sujeitas aos regimes específicos referidos no art. 161 e previstas no art. 163 deverá registrar na DeRE todas as operações realizadas abrangidas por esses regimes específicos.
 
-§ 2º O disposto na alínea "c" do inciso I do caput deste artigo não se aplica às administradoras de benefícios referidas nos arts. 330, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, as quais devem registrar na DeRE os serviços que fornecerem e as informações de que tratam os arts. 339, § 3º, das referidas normas.
+§ 2º O disposto na alínea "c" do inciso I do caput deste artigo não se aplica às administradoras de benefícios referidas nos arts. 330, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, as quais devem registrar na DeRE os serviços que fornecerem e as informações de que tratam os arts. 339, § 3º, das referidas normas.
 
 Art. 27. A DPS deverá ser transmitida, para fins de emissão da NFS-e, na data:
 
@@ -775,13 +775,13 @@ Parágrafo único. A DPS de que trata o caput deste artigo deverá ser transmiti
 
 Da Emissão da NFS-e pelo Condomínio Edilício
 
-Art. 33. O condomínio edilício que seja contribuinte na forma dos arts. 25, § 4º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, deverá transmitir a DPS, para fins de emissão da NFS-e, em relação:
+Art. 33. O condomínio edilício que seja contribuinte na forma dos arts. 25, § 4º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, deverá transmitir a DPS, para fins de emissão da NFS-e, em relação:
 
 I - às operações com terceiros que estejam previstas como hipótese de emissão obrigatória de NFS-e neste Capítulo; e
 
 II - à taxa condominial e aos demais valores cobrados de seus condôminos.
 
-Art. 34. O condomínio edilício que seja contribuinte na forma dos arts. 25, § 4º, inciso II, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, deverá transmitir a DPS, para fins de emissão da NFS-e, em relação:
+Art. 34. O condomínio edilício que seja contribuinte na forma dos arts. 25, § 4º, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, deverá transmitir a DPS, para fins de emissão da NFS-e, em relação:
 
 I - às operações com terceiros que estejam previstas como hipótese de emissão obrigatória da NFS-e neste Capítulo; e
 
@@ -813,7 +813,7 @@ I - à emissão, pelo corretor de imóveis beneficiário do repasse, de NFS-e re
 
 II - à coincidência entre o valor informado como ajuste da base de cálculo na DPS e o valor declarado na NFS-e de que trata o inciso I deste parágrafo.
 
-§ 3º Na hipótese do inciso II do § 1º, observado o disposto nos arts. 418, § 2º, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, a documentação comprobatória de que trata o art. 38 consistirá:
+§ 3º Na hipótese do inciso II do § 1º, observado o disposto nos arts. 418, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, a documentação comprobatória de que trata o art. 38 consistirá:
 
 I - no documento fiscal emitido pelo fornecedor intermediado; ou
 

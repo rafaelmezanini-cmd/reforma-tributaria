@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 1577, de 1º de outubro de 2024"
 publicacao: "Publicado(a) no DOU de 02/10/2024, seção 1, página 84"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria MF nº 1577, de 1º de outubro de 2024
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > Institui a segunda fase do Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo (PAT-RTC 2), com vistas a acompanhar a tramitação no Congresso Nacional dos Projetos de Lei Complementar nº 68 e nº 108, ambos de 2024, e apoiar as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios na fase inicial de implementação da reforma da tributação do consumo.
 
-O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe confere o inciso I do parágrafo único do artigo 87 da Constituição Federal , resolve:
+O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe confere o inciso I do parágrafo único do artigo 87 da Constituição Federal, resolve:
 
 #### CAPÍTULO I
 
@@ -26,7 +26,7 @@ DA INSTITUIÇÃO DO PAT-RTC 2
 
 Art. 1º Fica instituída, no âmbito do Ministério da Fazenda, a segunda fase do Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo (PAT-RTC 2).
 
-§ 1º O PAT-RTC 2 terá como finalidade acompanhar a tramitação no Congresso Nacional dos Projetos de Lei Complementar nº 68 e nº 108 , ambos de 2024, e apoiar as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios na fase inicial de implementação da reforma da tributação do consumo.
+§ 1º O PAT-RTC 2 terá como finalidade acompanhar a tramitação no Congresso Nacional dos Projetos de Lei Complementar nº 68 e nº 108, ambos de 2024, e apoiar as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios na fase inicial de implementação da reforma da tributação do consumo.
 
 § 2º O PAT-RTC 2 será composto pelas seguintes instâncias:
 
@@ -48,7 +48,7 @@ DA COMISSÃO DE SISTEMATIZAÇÃO
 
 Art. 2º Compete à Comissão de Sistematização, instância máxima do PAT-RTC 2:
 
-I - acompanhar a tramitação dos Projetos de Leis Complementares nº 68 e nº 108 , ambos de 2024, no Congresso Nacional;
+I - acompanhar a tramitação dos Projetos de Leis Complementares nº 68 e nº 108, ambos de 2024, no Congresso Nacional;
 
 II - elaborar proposta de cronograma e definir o escopo de atuação das instâncias do PAT-RTC 2;
 
@@ -58,7 +58,7 @@ IV - dispor sobre temas identificados durante a vigência do PAT-RTC 2 e que nã
 
 V - decidir sobre questões relativas ao PAT-RTC 2 não previstas nesta Portaria.
 
-Art. 3º A Comissão de Sistematização do PAT-RTC 2 será composta pelos mesmos representantes que compuseram a Comissão de Sistematização do PAT-RTC, instituído pela Portaria MF nº 34, de 11 de janeiro de 2024 , nos termos do seu art. 3º, sem prejuízo de sua eventual substituição pelos órgãos e entidades responsáveis pela sua indicação.
+Art. 3º A Comissão de Sistematização do PAT-RTC 2 será composta pelos mesmos representantes que compuseram a Comissão de Sistematização do PAT-RTC, instituído pela Portaria MF nº 34, de 11 de janeiro de 2024, nos termos do seu art. 3º, sem prejuízo de sua eventual substituição pelos órgãos e entidades responsáveis pela sua indicação.
 
 § 1º A Comissão de Sistematização se reunirá com quórum de maioria absoluta dos membros e deliberará por consenso.
 
@@ -74,7 +74,7 @@ I - subsidiar as demais instâncias do PAT-RTC 2 quanto aos aspectos jurídicos 
 
 II - responder aos questionamentos a respeito dos quais for demandado pela Comissão de Sistematização e pelos Grupos Técnicos durante o desenvolvimento dos trabalhos.
 
-Art. 5º O Grupo de Análise Jurídica do PAT-RTC 2 será composto pelos mesmos representantes que compuseram o Grupo de Análise Jurídica do PAT-RTC, instituído pela Portaria MF nº 34, de 11 de janeiro de 2024 , nos termos do seu art. 5º, sem prejuízo de sua eventual substituição pelos órgãos e entidades responsáveis pela sua indicação.
+Art. 5º O Grupo de Análise Jurídica do PAT-RTC 2 será composto pelos mesmos representantes que compuseram o Grupo de Análise Jurídica do PAT-RTC, instituído pela Portaria MF nº 34, de 11 de janeiro de 2024, nos termos do seu art. 5º, sem prejuízo de sua eventual substituição pelos órgãos e entidades responsáveis pela sua indicação.
 
 § 1º O Grupo de Análise Jurídica terá caráter consultivo e se reunirá com quórum de maioria absoluta dos membros.
 
@@ -128,7 +128,7 @@ II - da avaliação quantitativa de impactos de propostas de mudanças no sistem
 
 III - do desenvolvimento das premissas e da metodologia de cálculo das alíquotas de referência e das alíquotas dos regimes específicos do IBS e da CBS, com base nos Projetos de Lei Complementar em tramitação no Congresso Nacional.
 
-Art. 8º A Equipe de Quantificação do PAT-RTC 2 será composta pelos mesmos representantes que compuseram a Equipe de Quantificação do PAT-RTC, instituído pela Portaria MF nº 34, de 11 de janeiro de 2024 , nos termos do seu art. 9º, sem prejuízo de sua eventual substituição pelos órgãos e entidades responsáveis pela sua indicação.
+Art. 8º A Equipe de Quantificação do PAT-RTC 2 será composta pelos mesmos representantes que compuseram a Equipe de Quantificação do PAT-RTC, instituído pela Portaria MF nº 34, de 11 de janeiro de 2024, nos termos do seu art. 9º, sem prejuízo de sua eventual substituição pelos órgãos e entidades responsáveis pela sua indicação.
 
 #### CAPÍTULO VI
 

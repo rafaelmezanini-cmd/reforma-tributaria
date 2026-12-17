@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 01/10/2026, seção 1-A, página 1"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/01120218-nfse-e-nfsevia-atc-rfb-sufis-cgibs-diretoria-executiva-n-7-de-28-de-setembro-de-2026.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Técnico Conjunto Sufis / CGIBS nº 7, de 28 de setembro de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil - RFB e do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS da documentação técnica dos documentos fiscais que especifica
 
-O SUBSECRETÁRIO DE FISCALIZAÇÃO SUBSTITUTO DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL - RFB, o COORDENADOR-GERAL DE FISCALIZAÇÃO DA RFB, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS e o DIRETOR DE INFORMAÇÕES ECONÔMICO-FISCAIS DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto nos arts. 112 e 116 do Decreto nº 12.955, de 29 de abril de 2026 , e nos arts. 112 e 116 da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10265.383559/2026-54, resolvem:
+O SUBSECRETÁRIO DE FISCALIZAÇÃO SUBSTITUTO DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL - RFB, o COORDENADOR-GERAL DE FISCALIZAÇÃO DA RFB, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS e o DIRETOR DE INFORMAÇÕES ECONÔMICO-FISCAIS DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto nos arts. 112 e 116 do Decreto nº 12.955, de 29 de abril de 2026, e nos arts. 112 e 116 da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10265.383559/2026-54, resolvem:
 
 Art. 1º Fica aprovada a documentação técnica a seguir indicada, cujas especificações técnicas e regras de negócio se aplicam à Contribuição sobre Bens e Serviços - CBS e ao Imposto sobre Bens e Serviços - IBS, referente:
 
@@ -37,7 +37,7 @@ a) Nota Técnica SE/CGNFS-e nº 010 - versão 1.00; e
 
 b) Manual para Emissão da NFS-e Via - versão 1.02.
 
-Parágrafo único. A documentação técnica a que se refere este artigo será disponibilizada nos sítios eletrônicos https://www.gov.br/nfse e https://www.cgibs.gov.br .
+Parágrafo único. A documentação técnica a que se refere este artigo será disponibilizada nos sítios eletrônicos https://www.gov.br/nfse e https://www.cgibs.gov.br.
 
 Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
 

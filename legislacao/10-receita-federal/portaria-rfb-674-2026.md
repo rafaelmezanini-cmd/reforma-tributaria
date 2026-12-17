@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 674, de 17 de abril de 2026"
 publicacao: "Publicado(a) no DOU de 22/04/2026, seção 2, página 45"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 674, de 17 de abril de 2026
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > "Altera as Portarias RFB nº 501, de 20 de dezembro de 2024 e nº 572, de 1º de setembro de 2025".
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , resolve:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, resolve:
 
 Art. 1º O Anexo Único da Portaria RFB nº 501, de 20 de dezembro de 2024, fica substituído pelo Anexo Único desta Portaria.
 

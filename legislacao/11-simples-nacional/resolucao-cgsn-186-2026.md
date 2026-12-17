@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 186, de 9 de abril de 2026"
 publicacao: "Publicado(a) no DOU de 17/04/2026, seção 1, página 63"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Resolução CGSN nº 186, de 9 de abril de 2026
@@ -20,11 +20,11 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Alterado(a) pelo(a) Resolução CGSN nº 194, de 25 de setembro de 2026]
 
-O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006 , o Decreto nº 6.038, de 7 de fevereiro de 2007 , e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024 , e tendo em vista o disposto no art. 2º, §6º, e art. 16 da Lei Complementar nº 123, de 14 de dezembro de 2006 e no art. 41, §3º e §4º, da Lei Complementar nº 214, de 16 de janeiro de 2025 , resolve:
+O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024, e tendo em vista o disposto no art. 2º, §6º, e art. 16 da Lei Complementar nº 123, de 14 de dezembro de 2006 e no art. 41, §3º e §4º, da Lei Complementar nº 214, de 16 de janeiro de 2025, resolve:
 
-Art. 1º Para o ano-calendário 2027, a opção pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional, a ser formalizada por meio do Portal do Simples Nacional na internet, deverá ser exercida no período do dia 01 de setembro de 2026 ao dia 15 de outubro de 2026 e produzirá efeitos a partir de 1º de janeiro de 2027. ( Lei Complementar nº 123, de 14 de dezembro de 2006 , art. 2º, §6º, e art. 16, caput)
+Art. 1º Para o ano-calendário 2027, a opção pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional, a ser formalizada por meio do Portal do Simples Nacional na internet, deverá ser exercida no período do dia 01 de setembro de 2026 ao dia 15 de outubro de 2026 e produzirá efeitos a partir de 1º de janeiro de 2027. ( Lei Complementar nº 123, de 14 de dezembro de 2006, art. 2º, §6º, e art. 16, caput)
 
-§ 1º A opção de que trata o caput: ( Lei Complementar nº 123, de 2006 , art. 2º, § 6º, e art. 16, caput)
+§ 1º A opção de que trata o caput: ( Lei Complementar nº 123, de 2006, art. 2º, § 6º, e art. 16, caput)
 
 I - poderá ser cancelada pelo solicitante em caráter irretratável no período do dia 03 de novembro de 2026 ao dia 20 de dezembro de 2026; e
 
@@ -32,9 +32,9 @@ II - caso seja indeferida, as pendências impeditivas ao ingresso no Simples Nac
 
 § 2º Será dada ciência do termo de indeferimento expedido por autoridade fiscal integrante da estrutura administrativa do respectivo ente federado que decidiu pelo indeferimento à Microempresa ou à Empresa de Pequeno Porte no momento da solicitação da opção a que se refere o caput.
 
-§ 3º Regularizadas as pendências impeditivas no prazo previsto no § 1º, inciso II, o termo de indeferimento será cancelado e a opção pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional será deferida. ( Lei Complementar nº 123, de 2006 , art. 2º, § 6º e art. 16, caput)
+§ 3º Regularizadas as pendências impeditivas no prazo previsto no § 1º, inciso II, o termo de indeferimento será cancelado e a opção pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional será deferida. ( Lei Complementar nº 123, de 2006, art. 2º, § 6º e art. 16, caput)
 
-Art. 2º Para o período de janeiro a junho de 2027, a opção por apurar e recolher o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) de acordo com o regime regular aplicável a esses tributos deverá ser exercida no Portal do Simples Nacional no período do dia 01 de setembro de 2026 ao dia 30 de outubro de 2026 e produzirá efeitos a partir de 1º de janeiro de 2027, hipótese em que as parcelas a eles relativas não serão devidas pelo regime do Simples Nacional. ( Lei Complementar nº 214, de 16 de janeiro de 2025 , art. 41, §§ 3º e 4º, e Lei Complementar nº 123, de 2006 , art. 2º, §6º)
+Art. 2º Para o período de janeiro a junho de 2027, a opção por apurar e recolher o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS) de acordo com o regime regular aplicável a esses tributos deverá ser exercida no Portal do Simples Nacional no período do dia 01 de setembro de 2026 ao dia 30 de outubro de 2026 e produzirá efeitos a partir de 1º de janeiro de 2027, hipótese em que as parcelas a eles relativas não serão devidas pelo regime do Simples Nacional. ( Lei Complementar nº 214, de 16 de janeiro de 2025, art. 41, §§ 3º e 4º, e Lei Complementar nº 123, de 2006, art. 2º, §6º)
 
 Parágrafo único: A opção de que trata o caput poderá ser cancelada pelo solicitante em caráter irretratável no período do dia 03 de novembro de 2026 ao dia 20 de dezembro de 2026.
 
@@ -44,7 +44,7 @@ I - no período compreendido entre o dia 16 de outubro e o dia 31 de dezembro de
 
 II - no período compreendido entre o dia 31 de outubro e o dia 31 de dezembro de 2026, para fins de opção pela apuração e pelo recolhimento do IBS e da CBS de acordo com o regime regular aplicável a esses tributos, de que trata o art. 2º.
 
-Parágrafo único: Para os contribuintes mencionados no caput, a opção realizada no momento de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) pelo Simples Nacional e pela apuração e recolhimento do IBS e CBS de acordo com o regime regular aplicável a esses tributos produzirá efeitos: ( Lei Complementar nº 214, de 2025 , art. 41, §§ 3º e 4º; Lei Complementar nº 123, de 14 de dezembro de 2006 , art. 2º, §6º e art. 16, caput)
+Parágrafo único: Para os contribuintes mencionados no caput, a opção realizada no momento de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) pelo Simples Nacional e pela apuração e recolhimento do IBS e CBS de acordo com o regime regular aplicável a esses tributos produzirá efeitos: ( Lei Complementar nº 214, de 2025, art. 41, §§ 3º e 4º; Lei Complementar nº 123, de 14 de dezembro de 2006, art. 2º, §6º e art. 16, caput)
 
 I - a partir da data de inscrição e para todo o ano-calendário de 2027, em relação à opção pelo Simples Nacional, ressalvada a exclusão por opção, mediante comunicação da Microempresa ou Empresa de Pequeno Porte à Secretaria Especial da Receita Federal; e
 

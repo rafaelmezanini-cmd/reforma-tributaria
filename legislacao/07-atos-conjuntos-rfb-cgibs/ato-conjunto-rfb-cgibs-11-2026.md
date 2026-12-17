@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 11/12/2026, seção 1, página 117"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 11, de 9 de dezembro de 2026
@@ -21,29 +21,29 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Retificado(a) em 14 de dezembro de 2026]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, e a aprovação deste Ato Conjunto pelo Conselho Superior do CGIBS em sua 21ª Reunião Extraordinária, realizada em 09 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026 , resolvem:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e a aprovação deste Ato Conjunto pelo Conselho Superior do CGIBS em sua 21ª Reunião Extraordinária, realizada em 09 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 #### CAPÍTULO I
 
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1º Este Ato Conjunto dispõe sobre o procedimento específico para estimar e comprovar o valor de mercado do bem imóvel cujo valor de referência não esteja disponível em 31 de dezembro de 2026, para fins de fixação do valor inicial do redutor de ajuste, nos termos dos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 1º Este Ato Conjunto dispõe sobre o procedimento específico para estimar e comprovar o valor de mercado do bem imóvel cujo valor de referência não esteja disponível em 31 de dezembro de 2026, para fins de fixação do valor inicial do redutor de ajuste, nos termos dos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
-§ 1º O disposto neste Ato Conjunto aplica-se aos bens imóveis que, em 31 de dezembro de 2026, sejam de propriedade de contribuinte sujeito ao regime regular do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS, nos termos dos arts. 369 e do art. 375, caput, inciso I, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 1º O disposto neste Ato Conjunto aplica-se aos bens imóveis que, em 31 de dezembro de 2026, sejam de propriedade de contribuinte sujeito ao regime regular do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS, nos termos dos arts. 369 e do art. 375, caput, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
-§ 2º O disposto neste Ato Conjunto não abrange os bens imóveis que se enquadrem na hipótese prevista nos arts. 375, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 2º O disposto neste Ato Conjunto não abrange os bens imóveis que se enquadrem na hipótese prevista nos arts. 375, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 Art. 2º Para fins do disposto neste Ato Conjunto, considera-se:
 
 I - valor de mercado: o valor pelo qual o bem imóvel seria negociado à vista, em condições normais de mercado; e
 
-II - valor de referência indisponível: a situação em que o bem imóvel não está inscrito no Cadastro Imobiliário Brasileiro - CIB, integrante do Sistema Nacional de Gestão de Informações Territoriais - Sinter, ou em que, embora inscrito, o respectivo valor de referência não está disponível no Sinter, nos termos dos arts. 366 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+II - valor de referência indisponível: a situação em que o bem imóvel não está inscrito no Cadastro Imobiliário Brasileiro - CIB, integrante do Sistema Nacional de Gestão de Informações Territoriais - Sinter, ou em que, embora inscrito, o respectivo valor de referência não está disponível no Sinter, nos termos dos arts. 366 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 #### CAPÍTULO II
 
 DA OPÇÃO PELA ESTIMATIVA DE VALOR DE MERCADO
 
-Art. 3º Caso o valor de referência do imóvel esteja indisponível em 31 de dezembro de 2026 e o contribuinte não opte por fixá-lo com base no valor de aquisição do imóvel, atualizado nos termos dos arts. 375, § 4º, do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, o contribuinte poderá fixar o valor inicial do redutor de ajuste com base em estimativa de valor de mercado do bem imóvel, observado o procedimento estabelecido neste Ato Conjunto.
+Art. 3º Caso o valor de referência do imóvel esteja indisponível em 31 de dezembro de 2026 e o contribuinte não opte por fixá-lo com base no valor de aquisição do imóvel, atualizado nos termos dos arts. 375, § 4º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, o contribuinte poderá fixar o valor inicial do redutor de ajuste com base em estimativa de valor de mercado do bem imóvel, observado o procedimento estabelecido neste Ato Conjunto.
 
 Parágrafo único. O valor do redutor de ajuste estimado pelo contribuinte permanecerá válido, ressalvada a hipótese de revisão pelas administrações tributárias.
 
@@ -51,7 +51,7 @@ Art. 4º A opção de que trata o art. 3º somente poderá ser exercida pelo con
 
 § 1º A opção de que trata o caput será irretratável a partir da primeira alienação, admitida a retificação do valor declarado, antes do início de procedimento fiscal, exclusivamente para a correção de erro de fato.
 
-§ 2º O redutor de ajuste adotado com base no valor de mercado estimado pelo contribuinte permanecerá vinculado ao imóvel nos termos dos arts. 369 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, e não será alterado pela superveniente divulgação do valor de referência no Sinter, ressalvado o disposto no art. 15.
+§ 2º O redutor de ajuste adotado com base no valor de mercado estimado pelo contribuinte permanecerá vinculado ao imóvel nos termos dos arts. 369 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e não será alterado pela superveniente divulgação do valor de referência no Sinter, ressalvado o disposto no art. 15.
 
 § 3º O disposto neste artigo aplica-se inclusive na hipótese de o valor de referência ser divulgado no Sinter a partir de 1º de janeiro de 2027.
 
@@ -133,13 +133,13 @@ II - deverão ser apresentados, quando solicitados, escrituras públicas, certid
 
 DOS IMÓVEIS DIVIDIDOS, DAS INCORPORAÇÕES IMOBILIÁRIAS E DOS PARCELAMENTOS DO SOLO
 
-Art. 9º Na hipótese de divisão do imóvel, o valor do redutor de ajuste deverá ser aplicado proporcionalmente ao valor de mercado ou à área de cada imóvel resultante da divisão, observado o disposto nos arts. 373 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 9º Na hipótese de divisão do imóvel, o valor do redutor de ajuste deverá ser aplicado proporcionalmente ao valor de mercado ou à área de cada imóvel resultante da divisão, observado o disposto nos arts. 373 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
-Art. 10. Nas incorporações imobiliárias e nos parcelamentos do solo em que o valor inicial do redutor de ajuste tiver sido constituído com base em estimativa de valor de mercado nos termos deste Ato Conjunto, a primeira alienação de unidade imobiliária realizada a partir de 1º de janeiro de 2027 fixará o redutor para as demais unidades do empreendimento não alienadas, observado o disposto nos arts. 373 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 10. Nas incorporações imobiliárias e nos parcelamentos do solo em que o valor inicial do redutor de ajuste tiver sido constituído com base em estimativa de valor de mercado nos termos deste Ato Conjunto, a primeira alienação de unidade imobiliária realizada a partir de 1º de janeiro de 2027 fixará o redutor para as demais unidades do empreendimento não alienadas, observado o disposto nos arts. 373 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 § 1º O disposto no caput não se aplica às unidades imobiliárias já alienadas antes da fixação do redutor de ajuste.
 
-§ 2º A divulgação posterior do valor de referência previsto nos arts. 366 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026, não alterará os valores do redutor de ajuste já fixados, nos termos do caput, para as unidades imobiliárias do empreendimento, hipótese em que o redutor de ajuste estimado permanecerá aplicável às unidades remanescentes, sem prejuízo de sua atualização monetária pelo IPCA, ressalvado o disposto no art. 15.
+§ 2º A divulgação posterior do valor de referência previsto nos arts. 366 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, não alterará os valores do redutor de ajuste já fixados, nos termos do caput, para as unidades imobiliárias do empreendimento, hipótese em que o redutor de ajuste estimado permanecerá aplicável às unidades remanescentes, sem prejuízo de sua atualização monetária pelo IPCA, ressalvado o disposto no art. 15.
 
 #### CAPÍTULO V
 
@@ -163,15 +163,15 @@ Art. 15. As administrações tributárias da União, dos Estados, do Distrito Fe
 
 I - falta de idoneidade ou de fundamentação técnica do laudo de avaliação apresentado;
 
-II - valor estimado para o redutor de ajuste declarado que supere em mais de 20% (vinte por cento) o valor de referência de que trata o art. 366 do Decreto nº 12.955, de 29 de abril de 2026 , e da Resolução CGIBS nº 6, de 30 de abril de 2026; ou
+II - valor estimado para o redutor de ajuste declarado que supere em mais de 20% (vinte por cento) o valor de referência de que trata o art. 366 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; ou
 
 III - existência de obra em andamento no imóvel em 31 de dezembro de 2026.
 
 Parágrafo único. É vedada a desqualificação de laudo de avaliação motivada exclusivamente pela menor precisão indicada pela amplitude do intervalo de confiança, desde que estejam devidamente justificadas as limitações inerentes ao mercado imobiliário local.
 
-Art. 16. Para o exercício da fiscalização, as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios compartilharão entre si os dados fiscais e cadastrais necessários ao confronto dos valores declarados com outros parâmetros aplicáveis, observado o disposto nos arts. 198 e 199 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional .
+Art. 16. Para o exercício da fiscalização, as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios compartilharão entre si os dados fiscais e cadastrais necessários ao confronto dos valores declarados com outros parâmetros aplicáveis, observado o disposto nos arts. 198 e 199 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
 
-Art. 17. Na hipótese de desconsideração dos valores declarados e de impossibilidade de determinação do valor de mercado pelo método comparativo direto de dados de mercado, o valor do redutor de ajuste será arbitrado, observado o disposto no art. 148 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional .
+Art. 17. Na hipótese de desconsideração dos valores declarados e de impossibilidade de determinação do valor de mercado pelo método comparativo direto de dados de mercado, o valor do redutor de ajuste será arbitrado, observado o disposto no art. 148 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
 
 Art. 18. Ficam assegurados ao contribuinte o contraditório e a ampla defesa na hipótese de lançamento tributário em decorrência da desconsideração do valor do redutor de ajuste declarado pelo contribuinte.
 

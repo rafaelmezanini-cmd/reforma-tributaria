@@ -26,6 +26,7 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 | Atos Conjuntos RFB/CGIBS 1/2025 a 15/2026 | Obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA, serviços financeiros importados, prazos de recolhimento em 2027 |
 | Atos Técnicos Conjuntos 1 a 15/2026 | Notas técnicas dos DF-e, split payment, DeRE, Duimp, NFS-e etc. |
 | Portarias MF/CGIBS, MF, RFB; Resoluções CGSN | Metodologia de alíquotas, CBS sobre combustíveis, piloto RTC-CBS, Simples Nacional |
+| INs, ADIs e Parecer Cosit da Receita | Restituição/compensação da CBS (IN 2.355), crédito presumido do Simples (ADI 10), compensação só entre débitos e créditos da CBS (Parecer Cosit 23) |
 
 ## Fontes
 

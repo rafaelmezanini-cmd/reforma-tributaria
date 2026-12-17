@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 31/07/2026, seção 1, página 25"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 4, de 30 de julho de 2026
@@ -21,7 +21,7 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Alterado(a) pelo(a) Ato Conjunto RFB / CGIBS nº 7, de 11 de novembro de 2026]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR do IMPOSTO SOBRE BENS E SERVIÇO, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CG-IBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto no art. 112 do Decreto nº 12.955, de 29 de abril de 2026 e no art. 112 da Resolução CGIBS nº 6, de 30 de abril de 2026, resolvem:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR do IMPOSTO SOBRE BENS E SERVIÇO, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CG-IBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto no art. 112 do Decreto nº 12.955, de 29 de abril de 2026 e no art. 112 da Resolução CGIBS nº 6, de 30 de abril de 2026, resolvem:
 
 Art. 1º A obrigatoriedade de emissão dos documentos fiscais eletrônicos de que trata o art. 112 dos regulamentos do IBS (RIBS) e da CBS (RCBS) iniciar-se-á em relação aos fatos geradores que vierem a ocorrer a partir das seguintes datas:
 
@@ -31,15 +31,15 @@ II - Nota Fiscal de Consumidor Eletrônica - NFC-e, modelo 65: 3 de agosto de 20
 
 III - Nota Fiscal de Serviços Eletrônica - NFS-e:
 
-a) nos fornecimentos de serviços promovidos pelas plataformas digitais de que trata o art. 22, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025 , bem como nos serviços por elas intermediados nas hipóteses previstas nos §§ 12 a 14 do referido artigo: 1º de março de 2027;
+a) nos fornecimentos de serviços promovidos pelas plataformas digitais de que trata o art. 22, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025, bem como nos serviços por elas intermediados nas hipóteses previstas nos §§ 12 a 14 do referido artigo: 1º de março de 2027;
 
-b) nos fornecimentos de serviços também sujeitos ao Imposto sobre Serviços de Qualquer Natureza - ISS, enquadrados nos subitens 1.03, 1.05 e 1.09 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003 : 1º de março de 2027;
+b) nos fornecimentos de serviços também sujeitos ao Imposto sobre Serviços de Qualquer Natureza - ISS, enquadrados nos subitens 1.03, 1.05 e 1.09 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003: 1º de março de 2027;
 
-c) nos fornecimentos de serviços também sujeitos ao ISS, enquadrados no subitem 16.01 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003 : 1º de março de 2027;
+c) nos fornecimentos de serviços também sujeitos ao ISS, enquadrados no subitem 16.01 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003: 1º de março de 2027;
 
-d) nos fornecimentos de serviços também sujeitos ao ISS enquadrados na lista de serviços anexa à Lei Complementar nº 116, de 2003 , não incluídos nas alíneas "a", "b" e "c": 1º de outubro de 2026;
+d) nos fornecimentos de serviços também sujeitos ao ISS enquadrados na lista de serviços anexa à Lei Complementar nº 116, de 2003, não incluídos nas alíneas "a", "b" e "c": 1º de outubro de 2026;
 
-e) nos fornecimentos de bens imateriais não enquadrados na lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003 , e não sujeitos à incidência do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, ainda que abrangidos pelo art. 150, caput, inciso VI, alíneas "d" e "e", da Constituição Federal : 1º de janeiro de 2027;
+e) nos fornecimentos de bens imateriais não enquadrados na lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003, e não sujeitos à incidência do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, ainda que abrangidos pelo art. 150, caput, inciso VI, alíneas "d" e "e", da Constituição Federal: 1º de janeiro de 2027;
 
 f) na cobrança pelo condomínio edilício de taxas e demais valores condominiais, bem como outras receitas do condomínio: 1º de janeiro de 2027;
 

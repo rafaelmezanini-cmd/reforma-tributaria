@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 501, de 20 de dezembro de 2024"
 publicacao: "Publicado(a) no DOU de 26/12/2024, seção 1, página 20"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 501, de 20 de dezembro de 2024
@@ -20,13 +20,13 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Alterado(a) pelo(a) Portaria RFB nº 572, de 1º de setembro de 2025] [Alterado(a) pelo(a) Portaria RFB nº 674, de 17 de abril de 2026]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , resolve:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, resolve:
 
 #### CAPÍTULO I
 
 DISPOSIÇÃO PRELIMINAR
 
-Art. 1º Fica instituído o Programa de Reforma Tributária do Consumo - Programa RTC, com vistas à implantação da reforma tributária de que trata a Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
+Art. 1º Fica instituído o Programa de Reforma Tributária do Consumo - Programa RTC, com vistas à implantação da reforma tributária de que trata a Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 
 § 1º Os trabalhos desenvolvidos no âmbito do Programa RTC terão como premissa a simplificação no cumprimento das obrigações tributárias, principal e acessórias, por meio de soluções integradas e econômicas que contemplem a alternativa regulatória mais adequada, de forma a estimular a conformidade tributária.
 

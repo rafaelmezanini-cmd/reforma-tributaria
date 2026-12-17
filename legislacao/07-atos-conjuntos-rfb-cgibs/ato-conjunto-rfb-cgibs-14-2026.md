@@ -5,22 +5,25 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155140"
 id_ato_receita: 155140
-epigrafe: "Ato Conjunto RFB nº 14, de 14 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 15/12/2026, seção 1E, página 15"
+epigrafe: "Ato Conjunto RFB / CGIBS nº 14, de 14 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 15/12/2026, seção 1-A, página 15"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-16"
+pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf"
+baixado_em: "2026-12-17"
 ---
 
-# Ato Conjunto RFB nº 14, de 14 de dezembro de 2026
+# Ato Conjunto RFB / CGIBS nº 14, de 14 de dezembro de 2026
 
-*Publicado(a) no DOU de 15/12/2026, seção 1E, página 15*
+*Publicado(a) no DOU de 15/12/2026, seção 1-A, página 15*
 
 > Fixa os fatores de redução e as margens presumidas aplicáveis à base de cálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS na importação de serviços financeiros remunerados por margem.
 
 O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 328, § 1º, inciso I, e §§ 5º e 6º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 22ª Reunião Extraordinária, realizada em 11 de dezembro de 2026, nos termos do disposto no art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 Art. 1º Ficam fixados os seguintes fatores de redução e as respectivas margens presumidas, aplicáveis sobre o valor da receita auferida pelo fornecedor residente ou domiciliado no exterior nas importações de serviços financeiros remunerados por margem:
+
+*(Tabela do art. 1º)*
 
 | Modalidade de Serviço Financeiro Importado                           | Fator de Redução | Margem Presumida |
 |----------------------------------------------------------------------|------------------|------------------|

@@ -83,6 +83,8 @@ def salvar_se_mudou(caminho, conteudo, ignorar=r"^(baixado_em: .*|Gerado automat
 
 def texto_html(fragmento):
     t = re.sub(r"<br\s*/?>", "\n", fragmento or "", flags=re.I)
+    # Fechamento de link/estilo colado à pontuação ("...2020</a>, e") não deve virar "2020 , e".
+    t = re.sub(r"</(?:a|span|b|strong|i|em|u|font)>(?=[,.;:)])", "", t, flags=re.I)
     t = re.sub(r"<[^>]+>", " ", t)
     t = htmlmod.unescape(t)
     return re.sub(r"[ \t\u00a0]+", " ", t).strip()
@@ -428,6 +430,10 @@ def receita_md(id_ato):
         else:
             t = texto_html(bruto)
         if s.get("arquivoBinario"):
+            # Anexo rotulado só com o número do artigo (p.ex. a tabela do "Art. 1º"): o rótulo não vira
+            # uma segunda linha "Art. 1º", que confundiria a busca por artigo.
+            if re.fullmatch(r"Art\. \d+[ºo°]?\.?", t):
+                t = f"*(Tabela do {t.replace('Art.', 'art.')})*"
             t += "\n\n" + anexo_binario(s["arquivoBinario"], id_ato, s.get("idSegmento"))
         if not t:
             continue

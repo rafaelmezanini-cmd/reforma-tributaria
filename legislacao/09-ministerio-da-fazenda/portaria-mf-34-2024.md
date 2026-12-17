@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 34, de 11 de janeiro de 2024"
 publicacao: "Publicado(a) no DOU de 12/01/2024, seção 1, página 18"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria MF nº 34, de 11 de janeiro de 2024
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > Institui o Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo - PAT-RTC, composto pela Comissão de Sistematização, pelo Grupo de Análise Jurídica e por Grupos Técnicos, com vistas a subsidiar a elaboração dos anteprojetos de lei decorrentes da Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 
-O MINISTRO DE ESTADO DA FAZENDA substituto, no uso da atribuição que lhe confere o inciso I do parágrafo único do artigo 87 da Constituição Federal , resolve:
+O MINISTRO DE ESTADO DA FAZENDA substituto, no uso da atribuição que lhe confere o inciso I do parágrafo único do artigo 87 da Constituição Federal, resolve:
 
 #### CAPÍTULO I
 
@@ -26,9 +26,9 @@ DA INSTITUIÇÃO DO PAT-RTC
 
 Art. 1º Fica instituído, no âmbito do Ministério da Fazenda, o Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo (PAT-RTC).
 
-§ 1º O PAT-RTC terá como finalidade subsidiar a elaboração dos anteprojetos de lei decorrentes da reforma da tributação sobre o consumo, objeto da Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
+§ 1º O PAT-RTC terá como finalidade subsidiar a elaboração dos anteprojetos de lei decorrentes da reforma da tributação sobre o consumo, objeto da Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 
-§ 2º Os anteprojetos de que trata o §1º serão considerados como subsídios, a título de contribuição, para fins da elaboração, pelo Poder Executivo da União, dos projetos de lei a serem enviados ao Congresso Nacional nos termos do inciso II do art. 18 da Emenda Constitucional nº 132, de 2023 .
+§ 2º Os anteprojetos de que trata o §1º serão considerados como subsídios, a título de contribuição, para fins da elaboração, pelo Poder Executivo da União, dos projetos de lei a serem enviados ao Congresso Nacional nos termos do inciso II do art. 18 da Emenda Constitucional nº 132, de 2023.
 
 § 3º O PAT-RTC será composto pelas seguintes instâncias:
 
@@ -62,7 +62,7 @@ V - formular, com base nas sugestões elaboradas pelos Grupos Técnicos e nas re
 
 a) relatório conclusivo dos trabalhos do PAT-RTC;
 
-b) propostas dos anteprojetos de lei decorrentes da Emenda Constitucional nº 132, de 2023 ;
+b) propostas dos anteprojetos de lei decorrentes da Emenda Constitucional nº 132, de 2023;
 
 VI - decidir sobre questões relativas ao PAT-RTC não previstas nesta Portaria.
 
@@ -70,7 +70,7 @@ Art. 3º A Comissão de Sistematização do PAT-RTC será composta pelos seguint
 
 I - um da Secretaria Extraordinária da Reforma Tributária, que a coordenará;
 
-II - um da Advocacia Geral da União, nos termos do Art. 36, § 2º do Decreto nº 9.191, de 1º de novembro de 2017 ;
+II - um da Advocacia Geral da União, nos termos do Art. 36, § 2º do Decreto nº 9.191, de 1º de novembro de 2017;
 
 III - dois da União;
 

@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 05/10/2026, seção 1, página 50"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/07163240-sei-mgi-64901753-portaria-conjunta.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria Conjunta MF / CGIBS nº 14, de 2 de outubro de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-15"
 
 > Aprova a metodologia de cálculo da carga tributária para a fixação das alíquotas do Imposto sobre Bens e Serviços - IBS e da Contribuição sobre Bens e Serviços - CBS incidentes sobre os combustíveis sujeitos ao regime específico de que trata o art.172 da Lei Complementar nº 214, de 16 de janeiro de 2025.
 
-O MINISTRO DE ESTADO DA FAZENDA e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o inciso II do art. 87 da Constituição Federal e os incisos XI e XXII do § 1º do art. 2º da Lei Complementar nº 227, de 13 de janeiro de 2026 , bem como o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto no § 7º do art. 174 da Lei Complementar nº 214, de 16 de janeiro de 2025 , no § 1º do art. 471 do Decreto nº 12.955, de 29 de abril de 2026 e no § 2º do art. 473 da Resolução CGIBS nº 6, de 30 de abril de 2026,
+O MINISTRO DE ESTADO DA FAZENDA e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o inciso II do art. 87 da Constituição Federal e os incisos XI e XXII do § 1º do art. 2º da Lei Complementar nº 227, de 13 de janeiro de 2026, bem como o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto no § 7º do art. 174 da Lei Complementar nº 214, de 16 de janeiro de 2025, no § 1º do art. 471 do Decreto nº 12.955, de 29 de abril de 2026 e no § 2º do art. 473 da Resolução CGIBS nº 6, de 30 de abril de 2026,
 
 RESOLVEM:
 
@@ -27,7 +27,7 @@ RESOLVEM:
 
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1º Este Ato Conjunto aprova a metodologia de cálculo da carga tributária para a fixação das alíquotas do IBS e da CBS incidentes sobre os combustíveis relacionados no art. 172 da Lei Complementar nº 214, de 16 de janeiro de 2025 , e no art. 259 dos Regulamentos do IBS e da CBS.
+Art. 1º Este Ato Conjunto aprova a metodologia de cálculo da carga tributária para a fixação das alíquotas do IBS e da CBS incidentes sobre os combustíveis relacionados no art. 172 da Lei Complementar nº 214, de 16 de janeiro de 2025, e no art. 259 dos Regulamentos do IBS e da CBS.
 
 § 1º A metodologia aplica-se à fixação das alíquotas da CBS, para vigência a partir de 2027, e do IBS, para vigência a partir de 2029, bem como aos respectivos reajustes anuais, observado que as alíquotas serão uniformes em todo o território nacional, específicas por unidade de medida e diferenciadas por produto.
 
@@ -125,7 +125,7 @@ III - o valor resultante será atualizado a preços de 2029 mediante acréscimo 
 
 Art. 9º A carga tributária indireta de referência do IBS será calculada da seguinte forma:
 
-I - corresponderá ao montante do ICMS e do ISS, de que trata o inciso IV do art. 2º, incidentes sobre os bens e serviços adquiridos ao longo da cadeia de produção, importação, distribuição e comercialização de cada combustível e não recuperados como crédito, apurados para o ano de 2027 com base nos subsídios fornecidos pela União, pelos Estados, pelo Distrito Federal e pelos Municípios nos termos do § 9º do art. 174 da Lei Complementar nº 214, de 2025 , na escrituração contábil e fiscal dos contribuintes, nos documentos fiscais eletrônicos, nas informações divulgadas pela ANP, e em dados dos setores de produção, distribuição e comercialização de combustíveis, desde que validados pelo CGIBS, e dividido pela quantidade do respectivo combustível comercializada no País no mesmo ano, de modo a resultar na carga tributária indireta por unidade de medida;
+I - corresponderá ao montante do ICMS e do ISS, de que trata o inciso IV do art. 2º, incidentes sobre os bens e serviços adquiridos ao longo da cadeia de produção, importação, distribuição e comercialização de cada combustível e não recuperados como crédito, apurados para o ano de 2027 com base nos subsídios fornecidos pela União, pelos Estados, pelo Distrito Federal e pelos Municípios nos termos do § 9º do art. 174 da Lei Complementar nº 214, de 2025, na escrituração contábil e fiscal dos contribuintes, nos documentos fiscais eletrônicos, nas informações divulgadas pela ANP, e em dados dos setores de produção, distribuição e comercialização de combustíveis, desde que validados pelo CGIBS, e dividido pela quantidade do respectivo combustível comercializada no País no mesmo ano, de modo a resultar na carga tributária indireta por unidade de medida;
 
 II - os valores apurados serão reajustados pela variação do IPCA de janeiro de 2028 a julho de 2028; e
 
@@ -139,7 +139,7 @@ Art. 11. A alíquota do IBS resultante será distribuída entre a alíquota esta
 
 DOS BIOCOMBUSTÍVEIS E DO HIDROGÊNIO DE BAIXA EMISSÃO DE CARBONO
 
-Art. 12. Na fixação das alíquotas, será assegurada aos biocombustíveis e ao hidrogênio de baixa emissão de carbono tributação inferior à incidente sobre os combustíveis fósseis, de forma a garantir o diferencial competitivo estabelecido no art. 225, § 1º, inciso VIII, da Constituição Federal , observado que as alíquotas incidentes sobre os biocombustíveis não poderão ser inferiores a 40% (quarenta por cento) nem exceder a 90% (noventa por cento) da alíquota do combustível fóssil de comparação.
+Art. 12. Na fixação das alíquotas, será assegurada aos biocombustíveis e ao hidrogênio de baixa emissão de carbono tributação inferior à incidente sobre os combustíveis fósseis, de forma a garantir o diferencial competitivo estabelecido no art. 225, § 1º, inciso VIII, da Constituição Federal, observado que as alíquotas incidentes sobre os biocombustíveis não poderão ser inferiores a 40% (quarenta por cento) nem exceder a 90% (noventa por cento) da alíquota do combustível fóssil de comparação.
 
 Parágrafo único. A tributação reduzida de que trata este artigo será estabelecida considerando-se:
 
@@ -179,7 +179,7 @@ Art. 16. A União, os Estados, o Distrito Federal e os Municípios fornecerão a
 
 DO CALENDÁRIO E DAS DISPOSIÇÕES FINAIS
 
-Art. 17. As alíquotas serão fixadas e reajustadas no ano anterior ao de sua vigência e divulgadas, preferencialmente, até 30 de setembro de cada ano, observada, para a majoração, a anterioridade prevista pelo art. 150, caput, inciso III, alínea "c", e art. 195, § 6º, da Constituição Federal .
+Art. 17. As alíquotas serão fixadas e reajustadas no ano anterior ao de sua vigência e divulgadas, preferencialmente, até 30 de setembro de cada ano, observada, para a majoração, a anterioridade prevista pelo art. 150, caput, inciso III, alínea "c", e art. 195, § 6º, da Constituição Federal.
 
 Art. 18. Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
 

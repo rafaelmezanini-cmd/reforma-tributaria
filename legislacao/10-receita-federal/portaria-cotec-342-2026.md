@@ -9,7 +9,7 @@ epigrafe: "Portaria Cotec nº 342, de 12 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 13/11/2026, seção 1-B, página 10"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria Cotec nº 342, de 12 de novembro de 2026
@@ -18,15 +18,15 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre a publicação, em repositórios públicos do github.com, dos projetos de código-fonte "Calculadora de Tributos - Regime Regular", "Calculadora de Tributos - Simples Nacional" e "DANFSe Service", de titularidade da Secretaria Especial da Receita Federal do Brasil.
 
-A COORDENADORA-GERAL DE TECNOLOGIA E SEGURANÇA DA INFORMAÇÃO, no uso da atribuição que lhe confere o inciso III do art. 358 do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , com fundamento na Portaria Cotec nº 301, de 3 de junho de 2026, especialmente em seus arts. 2º, inciso VIII, 7º e 23, e tendo em vista os princípios da transparência, da publicidade administrativa, da interoperabilidade e da segurança da informação, resolve:
+A COORDENADORA-GERAL DE TECNOLOGIA E SEGURANÇA DA INFORMAÇÃO, no uso da atribuição que lhe confere o inciso III do art. 358 do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, com fundamento na Portaria Cotec nº 301, de 3 de junho de 2026, especialmente em seus arts. 2º, inciso VIII, 7º e 23, e tendo em vista os princípios da transparência, da publicidade administrativa, da interoperabilidade e da segurança da informação, resolve:
 
-Art. 1º Fica autorizada a conversão de privados para públicos e a consequente publicação, na organização "ReceitaFederal" da plataforma github.com ( https://github.com/ReceitaFederal ), dos seguintes repositórios institucionais de código-fonte, desenvolvidos no âmbito da Secretaria Especial da Receita Federal do Brasil:
+Art. 1º Fica autorizada a conversão de privados para públicos e a consequente publicação, na organização "ReceitaFederal" da plataforma github.com ( https://github.com/ReceitaFederal), dos seguintes repositórios institucionais de código-fonte, desenvolvidos no âmbito da Secretaria Especial da Receita Federal do Brasil:
 
-I - "Calculadora de Tributos - Regime Regular", API REST que realiza o cálculo da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo, no contexto da Reforma Tributária do Consumo e da Lei Complementar nº 214, de 16 de janeiro de 2025 , consulta as tabelas oficiais utilizadas no cálculo e gera e valida os grupos de tributação dos documentos fiscais eletrônicos, disponível em https://github.com/ReceitaFederal/calculadora-rtc-regime-regular ;
+I - "Calculadora de Tributos - Regime Regular", API REST que realiza o cálculo da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo, no contexto da Reforma Tributária do Consumo e da Lei Complementar nº 214, de 16 de janeiro de 2025, consulta as tabelas oficiais utilizadas no cálculo e gera e valida os grupos de tributação dos documentos fiscais eletrônicos, disponível em https://github.com/ReceitaFederal/calculadora-rtc-regime-regular;
 
-II - "Calculadora de Tributos - Simples Nacional", API REST que realiza o cálculo da CBS e do IBS, no contexto da Reforma Tributária do Consumo e da Lei Complementar nº 214, de 16 de janeiro de 2025 , nas operações submetidas ao regime do Simples Nacional, disponível em https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional ; e
+II - "Calculadora de Tributos - Simples Nacional", API REST que realiza o cálculo da CBS e do IBS, no contexto da Reforma Tributária do Consumo e da Lei Complementar nº 214, de 16 de janeiro de 2025, nas operações submetidas ao regime do Simples Nacional, disponível em https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional; e
 
-III - "DANFSe Service", serviço HTTP desenvolvido na linguagem Go para gerar o Documento Auxiliar da Nota Fiscal de Serviço eletrônica (DANFSe), em formato PDF, a partir do arquivo XML de uma Nota Fiscal de Serviço eletrônica (NFS-e), disponível em https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse .
+III - "DANFSe Service", serviço HTTP desenvolvido na linguagem Go para gerar o Documento Auxiliar da Nota Fiscal de Serviço eletrônica (DANFSe), em formato PDF, a partir do arquivo XML de uma Nota Fiscal de Serviço eletrônica (NFS-e), disponível em https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse.
 
 § 1º Os projetos de que tratam os incisos I e II destinam-se a empresas de tecnologia, desenvolvedores e contribuintes em geral.
 

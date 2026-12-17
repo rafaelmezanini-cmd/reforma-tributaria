@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 1398, de 20 de maio de 2026"
 publicacao: "Publicado(a) no DOU de 22/05/2026, seção 1, página 44"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria MF nº 1398, de 20 de maio de 2026
@@ -20,7 +20,7 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Retificado(a) em 2 de junho de 2026]
 
-O MINISTRO DE ESTADO DA FAZENDA, no uso das atribuições que lhe conferem o art. 87, parágrafo único, incisos I, II e IV da Constituição Federal , o art. 4º do Decreto nº 4.395, de 27 de setembro de 2002 , e art. 11, inciso I, do Decreto nº 10.829, de 5 de outubro de 2021 , e tendo em vista o disposto nos arts. 25 e 37 do Decreto nº 70.235, de 6 de março de 1972 , no art. 1º e 66 do Decreto nº 11.907, de 30 de janeiro de 2024 , resolve:
+O MINISTRO DE ESTADO DA FAZENDA, no uso das atribuições que lhe conferem o art. 87, parágrafo único, incisos I, II e IV da Constituição Federal, o art. 4º do Decreto nº 4.395, de 27 de setembro de 2002, e art. 11, inciso I, do Decreto nº 10.829, de 5 de outubro de 2021, e tendo em vista o disposto nos arts. 25 e 37 do Decreto nº 70.235, de 6 de março de 1972, no art. 1º e 66 do Decreto nº 11.907, de 30 de janeiro de 2024, resolve:
 
 Art. 1º O Anexo da Portaria MF nº 1.634, de 21 de dezembro de 2023, passa a vigorar com as seguintes alterações:
 
@@ -62,7 +62,7 @@ Da Coordenação de Assuntos Administrativos"
 
 ........................................
 
-IX - apreciar pedido de conselheiro relativo a justificativa de ausência às sessões, nos casos previstos na Lei nº 8.112, de 11 de dezembro de 1990 ;
+IX - apreciar pedido de conselheiro relativo a justificativa de ausência às sessões, nos casos previstos na Lei nº 8.112, de 11 de dezembro de 1990;
 
 X - promover licitações, processos de dispensa e de inexigibilidade de interesse exclusivo do CARF; e
 
@@ -104,7 +104,7 @@ XXI - penalidades pelo descumprimento de obrigações acessórias pelas pessoas 
 
 XXII - Contribuição Social sobre Bens e Serviços (CBS); e
 
-XXIII - Imposto Seletivo, de que trata o art. 153, caput, inciso VIII da Constituição Federal .
+XXIII - Imposto Seletivo, de que trata o art. 153, caput, inciso VIII da Constituição Federal.
 
 ........................................" (NR)
 
@@ -126,11 +126,11 @@ II - no caso de representantes dos Contribuintes, sobre brasileiros natos ou nat
 
 ........................................................
 
-II - Súmula Vinculante do Supremo Tribunal Federal, nos termos do art. 103-A da Constituição Federal ;
+II - Súmula Vinculante do Supremo Tribunal Federal, nos termos do art. 103-A da Constituição Federal;
 
-III - Súmula do Conselho Administrativo de Recursos Fiscais, nos termos do art. 25, §13, do Decreto nº 70.235, de 1972 ; ou
+III - Súmula do Conselho Administrativo de Recursos Fiscais, nos termos do art. 25, §13, do Decreto nº 70.235, de 1972; ou
 
-IV - decisão ou súmula da Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS, publicada nos termos do art. 323-G, § 5º, inciso IV, e do art. 323-H, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025 .
+IV - decisão ou súmula da Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS, publicada nos termos do art. 323-G, § 5º, inciso IV, e do art. 323-H, § 1º, da Lei Complementar nº 214, de 16 de janeiro de 2025.
 
 ........................................" (NR)
 

@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 26/10/2026, seção 1, página 35"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202610/26090508-20261019-atc-rfb-cgibs-nba-9-2026-assinado-29-as-261026-090221.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Técnico Conjunto RFB / CGIBS nº 9, de 20 de outubro de 2026
@@ -19,13 +19,13 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre os trabalhos conjuntos da Secretaria Especial da Receita Federal do Brasil e da Diretoria Executiva do Comitê Gestor do Imposto sobre Bens e Serviços, destinados à implementação da reforma tributária sobre o consumo.
 
-A SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL, representada pela Secretária Especial Adjunta da Receita Federal do Brasil, e a DIRETORIA EXECUTIVA DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e a Resolução CGIBS nº 17, de 30 de julho de 2026, e tendo em vista o disposto no art. 156-A e no art. 156-B, § 7º, da Constituição Federal e no art. 27, I, III, XXIII, XXIV e XXVII, da Lei Complementar nº 227, de 13 de janeiro de 2026 , resolvem:
+A SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL, representada pela Secretária Especial Adjunta da Receita Federal do Brasil, e a DIRETORIA EXECUTIVA DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de 2026, e tendo em vista o disposto no art. 156-A e no art. 156-B, § 7º, da Constituição Federal e no art. 27, I, III, XXIII, XXIV e XXVII, da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 #### CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
-Art. 1º Este Ato Técnico Conjunto disciplina a organização e o funcionamento dos trabalhos de cooperação entre a Secretaria Especial da Receita Federal do Brasil - RFB e a Diretoria Executiva do Comitê Gestor do Imposto sobre Bens e Serviços - DIREX, destinados à implementação da reforma tributária sobre o consumo, instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
+Art. 1º Este Ato Técnico Conjunto disciplina a organização e o funcionamento dos trabalhos de cooperação entre a Secretaria Especial da Receita Federal do Brasil - RFB e a Diretoria Executiva do Comitê Gestor do Imposto sobre Bens e Serviços - DIREX, destinados à implementação da reforma tributária sobre o consumo, instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 
 § 1º Para a execução dos trabalhos conjuntos, ficam instituídos Grupos de Trabalho Interinstitucionais - GTI, compostos por representantes da RFB e da DIREX, na forma deste Ato Técnico Conjunto.
 
@@ -33,7 +33,7 @@ Art. 1º Este Ato Técnico Conjunto disciplina a organização e o funcionamento
 
 Art. 2º São objetivos dos trabalhos de que trata este Ato Técnico Conjunto:
 
-I - estabelecer estratégias e diretrizes para a melhoria dos resultados e a solução de problemas relacionados à administração e à gestão do Imposto sobre Bens e Seviços - IBS, nos termos do art. 27, XXIV, da Lei Complementar nº 227, de 13 de janeiro de 2026 ;
+I - estabelecer estratégias e diretrizes para a melhoria dos resultados e a solução de problemas relacionados à administração e à gestão do Imposto sobre Bens e Seviços - IBS, nos termos do art. 27, XXIV, da Lei Complementar nº 227, de 13 de janeiro de 2026;
 
 II - promover a atuação integrada e coordenada da RFB e da DIREX, observadas as competências de cada instituição e a representatividade interfederativa;
 
@@ -47,7 +47,7 @@ I - atuação da RFB e da DIREX de forma autônoma e independente, sem subordina
 
 II - autonomia plena da RFB, da DIREX e dos entes federados para a organização e execução de atividades administrativas e operacionais no âmbito das competências de que trata este Ato Técnico Conjunto;
 
-III - compartilhamento de dados fiscais, cadastrais e tributários, nos termos dos arts. 59 e 62 da Lei Complementar nº 214, de 16 de janeiro de 2025 , inclusive mediante eventual implementação de soluções integradas, nos termos do art. 27, III, da Lei Complementar nº 227, de 2026 ; e
+III - compartilhamento de dados fiscais, cadastrais e tributários, nos termos dos arts. 59 e 62 da Lei Complementar nº 214, de 16 de janeiro de 2025, inclusive mediante eventual implementação de soluções integradas, nos termos do art. 27, III, da Lei Complementar nº 227, de 2026; e
 
 IV - compartilhamento e intercâmbio de modelos, códigos e padrões utilizados nas aplicações, de maneira a garantir a autonomia dos fornecedores, da RFB e da DIREX, com vistas a viabilizar a operação dos sistemas em qualquer ambiente de tecnologia da informação, independentemente do fornecedor.
 
@@ -199,7 +199,7 @@ d) coerência;
 
 e) padronização; e
 
-f) observância da técnica legislativa aplicável a atos normativos, de que tratam a Lei Complementar nº 95, de 26 de fevereiro de 1998 , e o Decreto nº 12.002, de 22 de abril de 2024 ;
+f) observância da técnica legislativa aplicável a atos normativos, de que tratam a Lei Complementar nº 95, de 26 de fevereiro de 1998, e o Decreto nº 12.002, de 22 de abril de 2024;
 
 II - elaborar propostas de alteração e de consolidação de atos normativos em vigor, observado o disposto no inciso I; e
 

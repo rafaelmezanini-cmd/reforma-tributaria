@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 754, de 6 de novembro de 2026"
 publicacao: "Publicado(a) no DOU de 09/11/2026, seção 1-A, página 18"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 754, de 6 de novembro de 2026
@@ -20,13 +20,13 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Retificado(a) em 16 de novembro de 2026]
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e tendo em vista o disposto na Lei Complementar nº 214, de 16 de janeiro de 2025 , e no Decreto nº 12.955, de 29 de abril de 2026 ,resolve:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista o disposto na Lei Complementar nº 214, de 16 de janeiro de 2025, e no Decreto nº 12.955, de 29 de abril de 2026,resolve:
 
-Art. 1º Esta Portaria dispõe sobre o acesso às soluções de interoperabilidade de dados da Secretaria Especial da Receita Federal do Brasil disponibilizadas no ambiente nacional de compartilhamento de dados previsto na Lei Complementar nº 214, de 16 de janeiro de 2025 , e no Decreto nº 12.955, de 29 de abril de 2026 .
+Art. 1º Esta Portaria dispõe sobre o acesso às soluções de interoperabilidade de dados da Secretaria Especial da Receita Federal do Brasil disponibilizadas no ambiente nacional de compartilhamento de dados previsto na Lei Complementar nº 214, de 16 de janeiro de 2025, e no Decreto nº 12.955, de 29 de abril de 2026.
 
 Parágrafo único. Poderão ter acesso às soluções de que trata o caput as administrações tributárias estaduais, distrital e municipais e o Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
 
-Art. 2º O requerimento de acesso deverá ser protocolado exclusivamente por meio de serviço digital disponível no portal Serviços da Receita Federal ( https://servicos.receitafederal.gov.br ).
+Art. 2º O requerimento de acesso deverá ser protocolado exclusivamente por meio de serviço digital disponível no portal Serviços da Receita Federal ( https://servicos.receitafederal.gov.br).
 
 § 1º Devem ser anexados ao requerimento o(s) termo(s) de responsabilidade assinado(s) digitalmente pelo(s) gestor(es) de acesso indicado(s) pelo órgão para administrar o acesso de usuários aos dados compartilhados por meio do ambiente de interoperabilidade.
 
@@ -34,7 +34,7 @@ Art. 2º O requerimento de acesso deverá ser protocolado exclusivamente por mei
 
 § 3º A assinatura de que trata o parágrafo primeiro poderá ser realizada por meio da identidade digital prata ou ouro da plataforma gov.br, prevista Portaria SEDGGME nº 2.154, de 23 de fevereiro de 2021, ou certificado digital válido de pessoa física (e-CPF).
 
-§ 4º O requerimento deve ser assinado digitalmente pela entidade requerente, pelo representante perante o CNPJ, ou representante digital autorizado na forma da Instrução Normativa RFB nº 2.320, de 6 de abril de 2026 .
+§ 4º O requerimento deve ser assinado digitalmente pela entidade requerente, pelo representante perante o CNPJ, ou representante digital autorizado na forma da Instrução Normativa RFB nº 2.320, de 6 de abril de 2026.
 
 Art. 3º O não cumprimento dos requisitos estabelecidos pelo art. 2º implicará indeferimento automático do pedido, sem prejuízo de novo requerimento, observado o disposto nesta Portaria.
 

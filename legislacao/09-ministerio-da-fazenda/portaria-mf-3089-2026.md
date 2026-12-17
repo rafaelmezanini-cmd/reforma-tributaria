@@ -9,7 +9,7 @@ epigrafe: "Portaria MF nº 3089, de 16 de outubro de 2026"
 publicacao: "Publicado(a) no DOU de 19/10/2026, seção 1, página 104"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria MF nº 3089, de 16 de outubro de 2026
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > Designa os representantes da Secretaria Especial da Receita Federal do Brasil no Comitê de Harmonização das Administrações Tributárias de que tratam os arts. 455 e 456 do Decreto nº 12.955, de 29 de abril de 2026, e delega ao Secretário Especial da Receita Federal do Brasil a competência de que trata o art. 453, caput, inciso III, do referido Decreto.
 
-O MINISTRO DE ESTADO DA FAZENDA, no uso das atribuições que lhe conferem o art. 87, parágrafo único, inciso I, da Constituição , e o art. 453, caput, inciso III, do Decreto nº 12.955, de 29 de abril de 2026 , resolve:
+O MINISTRO DE ESTADO DA FAZENDA, no uso das atribuições que lhe conferem o art. 87, parágrafo único, inciso I, da Constituição, e o art. 453, caput, inciso III, do Decreto nº 12.955, de 29 de abril de 2026, resolve:
 
 Art. 1º Ficam designados os membros, titulares e suplentes, representantes da Secretaria Especial da Receita Federal do Brasil, no Comitê de Harmonização das Administrações Tributárias, constantes do Anexo.
 

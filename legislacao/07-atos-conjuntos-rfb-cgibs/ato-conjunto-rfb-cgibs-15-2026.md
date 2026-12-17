@@ -5,16 +5,17 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155141"
 id_ato_receita: 155141
-epigrafe: "Ato Conjunto RFB nº 15, de 14 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 15/12/2026, seção 1E, página 15"
+epigrafe: "Ato Conjunto RFB / CGIBS nº 15, de 14 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 15/12/2026, seção 1-A, página 15"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-16"
+pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf"
+baixado_em: "2026-12-17"
 ---
 
-# Ato Conjunto RFB nº 15, de 14 de dezembro de 2026
+# Ato Conjunto RFB / CGIBS nº 15, de 14 de dezembro de 2026
 
-*Publicado(a) no DOU de 15/12/2026, seção 1E, página 15*
+*Publicado(a) no DOU de 15/12/2026, seção 1-A, página 15*
 
 > Dispõe sobre regime transitório de recolhimento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) aplicável aos períodos de apuração de janeiro a outubro de 2027.
 

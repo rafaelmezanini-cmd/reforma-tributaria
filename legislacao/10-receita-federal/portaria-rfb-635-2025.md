@@ -9,7 +9,7 @@ epigrafe: "Portaria RFB nº 635, de 31 de dezembro de 2025"
 publicacao: "Publicado(a) no DOU de 31/12/2025, seção 1-A, página 3"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Portaria RFB nº 635, de 31 de dezembro de 2025
@@ -20,25 +20,25 @@ baixado_em: "2026-12-15"
 
 **Histórico:** [Retificado(a) em 14 de janeiro de 2026] [Alterado(a) pelo(a) Portaria RFB nº 727, de 3 de setembro de 2026]
 
-A SECRETÁRIA ESPECIAL DA RECEITA FEDERAL DO BRASIL, SUBSTITUTA, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e tendo em vista o disposto nos arts. 155, caput, inciso II, e 156-A da Constituição Federal , no art. 12 da Emenda Constitucional nº 132, de 20 de dezembro de 2023 , no art. 128 do Ato das Disposições Constitucionais Transitórias , no art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional , e nos arts. 384 a 390 da Lei Complementar nº 214, de 16 de janeiro de 2025 , resolve:
+A SECRETÁRIA ESPECIAL DA RECEITA FEDERAL DO BRASIL, SUBSTITUTA, no uso da atribuição que lhe confere o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista o disposto nos arts. 155, caput, inciso II, e 156-A da Constituição Federal, no art. 12 da Emenda Constitucional nº 132, de 20 de dezembro de 2023, no art. 128 do Ato das Disposições Constitucionais Transitórias, no art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, e nos arts. 384 a 390 da Lei Complementar nº 214, de 16 de janeiro de 2025, resolve:
 
 #### CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
-Art. 1º Esta Portaria dispõe sobre a habilitação dos titulares de benefícios onerosos relativos ao imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação - ICMS à compensação financeira decorrente da redução do nível desses benefícios, de que trata o art. 128 do Ato das Disposições Constitucionais Transitórias - ADCT , prevista para o período entre 1º de janeiro de 2029 e 31 de dezembro de 2032.
+Art. 1º Esta Portaria dispõe sobre a habilitação dos titulares de benefícios onerosos relativos ao imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação - ICMS à compensação financeira decorrente da redução do nível desses benefícios, de que trata o art. 128 do Ato das Disposições Constitucionais Transitórias - ADCT, prevista para o período entre 1º de janeiro de 2029 e 31 de dezembro de 2032.
 
-Parágrafo único. A compensação financeira referida no caput, prevista no art. 12 da Emenda Constitucional nº 132, de 20 de dezembro de 2023 , será efetivada somente após o início da redução do nível de benefícios onerosos relativos ao ICMS e a demonstração da repercussão econômica suportada por seus titulares devidamente habilitados perante a Secretaria Especial da Receita Federal do Brasil.
+Parágrafo único. A compensação financeira referida no caput, prevista no art. 12 da Emenda Constitucional nº 132, de 20 de dezembro de 2023, será efetivada somente após o início da redução do nível de benefícios onerosos relativos ao ICMS e a demonstração da repercussão econômica suportada por seus titulares devidamente habilitados perante a Secretaria Especial da Receita Federal do Brasil.
 
 Art. 2º Para fins do disposto nesta Portaria, consideram-se:
 
 I - benefícios onerosos: as repercussões econômicas oriundas de isenções, incentivos e benefícios fiscais ou financeiro-fiscais concedidos por prazo certo e sob condição, conforme ato ou norma concessiva da unidade federada;
 
-II - titulares de benefícios onerosos relativos ao ICMS: as pessoas que detêm o direito à fruição de benefícios onerosos relativos ao referido imposto, desde que adimplentes em relação às condições para sua fruição, observado os requisitos previstos no art. 384, parágrafo único, da Lei Complementar nº 214, de 16 de janeiro de 2025 ;
+II - titulares de benefícios onerosos relativos ao ICMS: as pessoas que detêm o direito à fruição de benefícios onerosos relativos ao referido imposto, desde que adimplentes em relação às condições para sua fruição, observado os requisitos previstos no art. 384, parágrafo único, da Lei Complementar nº 214, de 16 de janeiro de 2025;
 
 III - prazo certo: o prazo estabelecido para a fruição do benefício oneroso, observada a data limite de 31 de dezembro de 2032;
 
-IV - condição: as contrapartidas exigidas do titular do benefício, na forma do art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional , das quais resultem ônus ou restrições à sua atividade, entre elas aquelas que:
+IV - condição: as contrapartidas exigidas do titular do benefício, na forma do art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, das quais resultem ônus ou restrições à sua atividade, entre elas aquelas que:
 
 a) tenham por finalidade a implementação ou expansão de empreendimento econômico vinculado a processos de transformação ou industrialização aptos à agregação de valor;
 
@@ -98,17 +98,17 @@ II - na operação total ou parcialmente desonerada de ICMS, enquanto for possí
 
 DOS BENEFÍCIOS ONEROSOS ALCANÇADOS PELO DISPOSTO NO ART. 128 DO ADCT
 
-Art. 3º A Secretaria Especial da Receita Federal do Brasil realizará o exame de programas ou outros instrumentos relacionados a benefícios onerosos concedidos mediante ato ou norma dos estados ou do Distrito Federal para fins de enquadramento na hipótese de compensação prevista no art. 12, § 2º, da Emenda Constitucional nº 132, de 20 de dezembro de 2023 .
+Art. 3º A Secretaria Especial da Receita Federal do Brasil realizará o exame de programas ou outros instrumentos relacionados a benefícios onerosos concedidos mediante ato ou norma dos estados ou do Distrito Federal para fins de enquadramento na hipótese de compensação prevista no art. 12, § 2º, da Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 
 § 1º Para fins do enquadramento a que se refere o caput, o programa ou instrumento deverá, cumulativamente:
 
-I - conter previsão de concessão de incentivo ou benefício fiscal ou financeiro-fiscal relativo ao ICMS sujeito à redução no período compreendido entre 1º de janeiro de 2029 e 31 de dezembro de 2032, em decorrência do disposto no art. 128 do ADCT , que não seja:
+I - conter previsão de concessão de incentivo ou benefício fiscal ou financeiro-fiscal relativo ao ICMS sujeito à redução no período compreendido entre 1º de janeiro de 2029 e 31 de dezembro de 2032, em decorrência do disposto no art. 128 do ADCT, que não seja:
 
-a) destinado à manutenção ou ao incremento das atividades comerciais, se decorrente do disposto no § 2º-A do art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017 ;
+a) destinado à manutenção ou ao incremento das atividades comerciais, se decorrente do disposto no § 2º-A do art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017;
 
-b) destinado às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura, se decorrente do disposto no § 2º-A do art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017 ;
+b) destinado às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura, se decorrente do disposto no § 2º-A do art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017;
 
-c) destinado à manutenção ou ao incremento das atividades portuária e aeroportuária vinculadas ao comércio internacional, se decorrente do disposto no § 2º-A do art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017 ; e
+c) destinado à manutenção ou ao incremento das atividades portuária e aeroportuária vinculadas ao comércio internacional, se decorrente do disposto no § 2º-A do art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017; e
 
 d) concedido para a Zona Franca de Manaus ou para as áreas de livre comércio localizadas nos seguintes municípios:
 
@@ -122,19 +122,19 @@ d) concedido para a Zona Franca de Manaus ou para as áreas de livre comércio l
 
 5. Macapá e Santana, no Estado do Amapá;
 
-II - ter sido instituído até 31 de maio de 2023 inclusive aquele objeto de migração para outro programa ou benefício oneroso instituído pela legislação estadual ou distrital até 20 de dezembro de 2023, nos termos do art. 384, parágrafo único, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025 , o qual também deverá observar o disposto neste artigo, sem prejuízo de ulteriores prorrogações ou renovações;
+II - ter sido instituído até 31 de maio de 2023 inclusive aquele objeto de migração para outro programa ou benefício oneroso instituído pela legislação estadual ou distrital até 20 de dezembro de 2023, nos termos do art. 384, parágrafo único, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025, o qual também deverá observar o disposto neste artigo, sem prejuízo de ulteriores prorrogações ou renovações;
 
 III - ter sido:
 
-a) instituído em conformidade com a lei complementar a que se refere o art. 155, § 2º, inciso XII, alínea "g", da Constituição Federal ;
+a) instituído em conformidade com a lei complementar a que se refere o art. 155, § 2º, inciso XII, alínea "g", da Constituição Federal;
 
-b) reinstituído em conformidade com a Lei Complementar nº 160, de 7 de agosto de 2017 , ou
+b) reinstituído em conformidade com a Lei Complementar nº 160, de 7 de agosto de 2017, ou
 
 c) instituído por adesão a benefício fiscal oneroso concedido ou prorrogado por outra unidade federada da mesma região, conforme previsto na cláusula décima terceira do Convênio ICMS nº 190, de 15 de dezembro de 2017;
 
 IV - apresentar prazo certo para a fruição dos incentivos e benefícios fiscais ou financeiro-fiscais relativos ao ICMS ou regramento relativo à forma de sua determinação conforme ato concessivo; e
 
-V - conter exigência de cumprimento de condição prevista no ato concessivo ou na norma instituidora dos incentivos e benefícios fiscais ou financeiro-fiscais ou em norma correlata, nos termos do art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional .
+V - conter exigência de cumprimento de condição prevista no ato concessivo ou na norma instituidora dos incentivos e benefícios fiscais ou financeiro-fiscais ou em norma correlata, nos termos do art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
 
 § 2º No caso de benefício oneroso reinstituído ou instituído por adesão, de que trata o inciso III, alíneas "b" e "c", do § 1º, respectivamente, cujo prazo de concessão seja indeterminado ou posterior a 31 de dezembro de 2032, considera-se essa data como marco final do prazo certo de concessão.
 
@@ -154,7 +154,7 @@ DA HABILITAÇÃO À COMPENSAÇÃO FINANCEIRA
 
 Dos requerentes e requisitos
 
-Art. 4º Poderá requerer a habilitação à compensação financeira de que trata o art. 384 da Lei Complementar nº 214, de 16 de janeiro de 2025 , a pessoa física ou jurídica titular de benefício oneroso concedido nos termos do art. 3º.
+Art. 4º Poderá requerer a habilitação à compensação financeira de que trata o art. 384 da Lei Complementar nº 214, de 16 de janeiro de 2025, a pessoa física ou jurídica titular de benefício oneroso concedido nos termos do art. 3º.
 
 Art. 5º São requisitos para a concessão da habilitação a que se refere o art. 4º:
 
@@ -168,7 +168,7 @@ a) ato emitido pela unidade federada até 31 de maio de 2023;
 
 b) ato autoaplicável em vigor em 31 de maio de 2023; ou
 
-c) ato emitido no caso de migração, realizada até 16 de abril de 2025, de benefício oneroso concedido até 31 de maio de 2023 para outra modalidade de benefício oneroso instituída pela legislação estadual ou distrital até 20 de dezembro de 2023, nos termos do art. 384, parágrafo único, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025 ;
+c) ato emitido no caso de migração, realizada até 16 de abril de 2025, de benefício oneroso concedido até 31 de maio de 2023 para outra modalidade de benefício oneroso instituída pela legislação estadual ou distrital até 20 de dezembro de 2023, nos termos do art. 384, parágrafo único, inciso II, da Lei Complementar nº 214, de 16 de janeiro de 2025;
 
 IV - o ato normativo ou concessivo do benefício oneroso deve:
 
@@ -176,17 +176,17 @@ a) estabelecer expressamente as condições a serem observadas pelo beneficiári
 
 b) estabelecer a fruição do benefício até a data de 31 de dezembro de 2032; e
 
-c) prever a produção de efeitos no período compreendido entre 1º de janeiro de 2029 e 31 de dezembro de 2032, ou em parte dele, nos termos do art. 384, caput, da Lei Complementar nº 214, de 16 de janeiro de 2025 ;
+c) prever a produção de efeitos no período compreendido entre 1º de janeiro de 2029 e 31 de dezembro de 2032, ou em parte dele, nos termos do art. 384, caput, da Lei Complementar nº 214, de 16 de janeiro de 2025;
 
-V - a documentação comprobatória correspondente aos atos concessivos dos benefícios onerosos, conforme previsto no art. 3º, caput, inciso II, da Lei Complementar nº 160, de 7 de agosto de 2017 , deve ter sido registrada e depositada na Secretaria Executiva do Conselho Nacional de Política Fazendária - Confaz, quando aplicável;
+V - a documentação comprobatória correspondente aos atos concessivos dos benefícios onerosos, conforme previsto no art. 3º, caput, inciso II, da Lei Complementar nº 160, de 7 de agosto de 2017, deve ter sido registrada e depositada na Secretaria Executiva do Conselho Nacional de Política Fazendária - Confaz, quando aplicável;
 
 VI - o titular do benefício oneroso deve cumprir, tempestivamente, as condições exigidas por seu ato concessivo;
 
 VII - o titular do benefício oneroso deve atender aos seguintes requisitos, cuja inobservância se constitui em impedimento legal à fruição de benefícios fiscais:
 
-a) regularidade quanto ao disposto no art. 60 da Lei nº 9.069, de 29 de junho de 1995 , no art. 6º, caput, inciso II, da Lei nº 10.522, de 19 de julho de 2002 , e no art. 27 da Lei nº 8.036, de 11 de maio de 1990 ; e
+a) regularidade quanto ao disposto no art. 60 da Lei nº 9.069, de 29 de junho de 1995, no art. 6º, caput, inciso II, da Lei nº 10.522, de 19 de julho de 2002, e no art. 27 da Lei nº 8.036, de 11 de maio de 1990; e
 
-b) inexistência das sanções previstas no art. 12 da Lei nº 8.429, de 2 de junho de 1992 , no art. 10 da Lei nº 9.605, de 12 de fevereiro de 1998 , e no art. 19, caput, inciso IV, da Lei nº 12.846, de 1º de agosto de 2013 ; e
+b) inexistência das sanções previstas no art. 12 da Lei nº 8.429, de 2 de junho de 1992, no art. 10 da Lei nº 9.605, de 12 de fevereiro de 1998, e no art. 19, caput, inciso IV, da Lei nº 12.846, de 1º de agosto de 2013; e
 
 VIII - o titular do benefício oneroso deve apresentar regularidade cadastral perante o Cadastro Nacional da Pessoa Jurídica - CNPJ.
 
@@ -196,11 +196,11 @@ Parágrafo único. Para fins de cumprimento do requisito previsto no inciso VI d
 
 Do requerimento
 
-Art. 6º A habilitação à compensação financeira deverá ser requerida pelo titular do benefício oneroso entre 1º de janeiro de 2026 e 31 de dezembro de 2028 por meio de serviço digital disponível no Centro Virtual de Atendimento - e-CAC, da Secretaria Especial da Receita Federal do Brasil, observado o disposto na Instrução Normativa RFB nº 2.066, de 24 de fevereiro de 2022 .
+Art. 6º A habilitação à compensação financeira deverá ser requerida pelo titular do benefício oneroso entre 1º de janeiro de 2026 e 31 de dezembro de 2028 por meio de serviço digital disponível no Centro Virtual de Atendimento - e-CAC, da Secretaria Especial da Receita Federal do Brasil, observado o disposto na Instrução Normativa RFB nº 2.066, de 24 de fevereiro de 2022.
 
 § 1º Deverá ser apresentado um requerimento de habilitação para cada espécie de benefício fiscal objeto de solicitação da compensação financeira de que trata o art. 384 da Lei Complementar nº 214, de 26 de janeiro de 2025.
 
-§ 2º A formalização do requerimento de habilitação deve ser precedida de adesão ao Domicílio Tributário Eletrônico - DTE de que trata a Instrução Normativa RFB nº 2.022, de 16 de abril de 2021 .
+§ 2º A formalização do requerimento de habilitação deve ser precedida de adesão ao Domicílio Tributário Eletrônico - DTE de que trata a Instrução Normativa RFB nº 2.022, de 16 de abril de 2021.
 
 Art. 7º No requerimento de habilitação, deverão ser informados, entre outros elementos:
 
@@ -210,7 +210,7 @@ II - a unidade federada concedente do benefício fiscal;
 
 III - a data do ato concessivo do benefício fiscal e de sua migração, se for o caso, bem como as eventuais prorrogações ou renovações;
 
-IV - as datas do registro e do depósito previstos no do art. 3º, caput, inciso II, da Lei Complementar nº 160, de 7 de agosto de 2017 , quando cabível, bem como as datas dos atos referentes a eventuais prorrogações, renovações ou migração;
+IV - as datas do registro e do depósito previstos no do art. 3º, caput, inciso II, da Lei Complementar nº 160, de 7 de agosto de 2017, quando cabível, bem como as datas dos atos referentes a eventuais prorrogações, renovações ou migração;
 
 V - a espécie do benefício fiscal;
 
@@ -266,7 +266,7 @@ III - cancelada, na hipótese de o requerente deixar de atender aos requisitos d
 
 DISPOSIÇÕES FINAIS
 
-Art. 12. É facultado ao interessado apresentar recurso administrativo, submetido ao rito estabelecido nos arts. 56 a 59 da Lei nº 9.784, de 29 de janeiro de 1999 , no prazo de dez dias, contado da ciência da notificação do indeferimento, da suspensão ou do cancelamento da habilitação.
+Art. 12. É facultado ao interessado apresentar recurso administrativo, submetido ao rito estabelecido nos arts. 56 a 59 da Lei nº 9.784, de 29 de janeiro de 1999, no prazo de dez dias, contado da ciência da notificação do indeferimento, da suspensão ou do cancelamento da habilitação.
 
 Art. 13. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

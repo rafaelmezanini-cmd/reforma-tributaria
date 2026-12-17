@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 24/08/2026, seção 1-A, página 30"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202608/24185346-20260821-ato-tecnico-conjunto-n-2-assinado-cgibs.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Técnico Conjunto Sufis / CGIBS nº 2, de 21 de agosto de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-15"
 
 > Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica.
 
-O SUBSECRETÁRIO DE FISCALIZAÇÃO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL, a COORDENADORA-GERAL DE FISCALIZAÇÃO, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IBS e o DIRETOR DE INFORMAÇÕES ECONÔMICO-FISCAIS DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto nos arts. 112 e 116, incisos I e II, do Decreto nº 12.955, de 29 de abril de 2026 , e nos arts. 112 e 116, incisos I e II, da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10265.235595/2026-11, resolvem:
+O SUBSECRETÁRIO DE FISCALIZAÇÃO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL, a COORDENADORA-GERAL DE FISCALIZAÇÃO, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IBS e o DIRETOR DE INFORMAÇÕES ECONÔMICO-FISCAIS DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto nos arts. 112 e 116, incisos I e II, do Decreto nº 12.955, de 29 de abril de 2026, e nos arts. 112 e 116, incisos I e II, da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10265.235595/2026-11, resolvem:
 
 Art. 1º Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à CBS e ao IBS, referente:
 
@@ -63,7 +63,7 @@ b) Manual de Orientação ao Contribuinte (MOC) - Anexo I - Leiaute e Regras de 
 
 c) Tabela de Códigos da NFe ABI - versão 1.00a.
 
-Parágrafo único. A documentação técnica a que se referem os incisos do caput deste artigo será disponibilizada nos sítios eletrônicos https://dfe-portal.svrs.rs.gov.br e https://www.nfe.fazenda.gov.br .
+Parágrafo único. A documentação técnica a que se referem os incisos do caput deste artigo será disponibilizada nos sítios eletrônicos https://dfe-portal.svrs.rs.gov.br e https://www.nfe.fazenda.gov.br.
 
 Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto Sobre Bens e Serviços - CGIBS.
 

@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 13/08/2026, seção 1-A, página 2"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 5, de 12 de agosto de 2026
@@ -19,9 +19,9 @@ baixado_em: "2026-12-15"
 
 > Regulamenta o Programa Nacional de Conformidade Tributária no ano de 2026.
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020 , e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 471-A a 471-C da Lei Complementar nº 214, de 16 de janeiro de 2025 , resolvem:
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL E O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 471-A a 471-C da Lei Complementar nº 214, de 16 de janeiro de 2025, resolvem:
 
-Art. 1º Este Ato Conjunto regulamenta, para o ano de 2026, o Programa Nacional de Conformidade Tributária - PNCT, instituído pelos arts. 471-A a 471-C da Lei Complementar nº 214, de 16 de janeiro de 2025 , com o objetivo de assegurar a adaptação assistida dos sujeitos passivos às obrigações de emissão de documentos fiscais.
+Art. 1º Este Ato Conjunto regulamenta, para o ano de 2026, o Programa Nacional de Conformidade Tributária - PNCT, instituído pelos arts. 471-A a 471-C da Lei Complementar nº 214, de 16 de janeiro de 2025, com o objetivo de assegurar a adaptação assistida dos sujeitos passivos às obrigações de emissão de documentos fiscais.
 
 Parágrafo único. O PNCT permitirá aos sujeitos passivos enquadrados no Programa a fruição das garantias constantes do art. 2º, § 2º, deste Ato Conjunto.
 
@@ -39,9 +39,9 @@ IV - indicar e manter profissional da contabilidade responsável pela conformida
 
 § 2º As intimações e as comunicações a que se referem os incisos II e III do § 1º:
 
-I - não excluem a espontaneidade do sujeito passivo enquadrado no PNCT, desde que se limitem às ações de cruzamento de dados ou de monitoramento de que trata o art. 329 da Lei Complementar nº 214, de 2025 , e não configurem início de procedimento fiscal, nos termos do art. 328 da mesma Lei Complementar; e
+I - não excluem a espontaneidade do sujeito passivo enquadrado no PNCT, desde que se limitem às ações de cruzamento de dados ou de monitoramento de que trata o art. 329 da Lei Complementar nº 214, de 2025, e não configurem início de procedimento fiscal, nos termos do art. 328 da mesma Lei Complementar; e
 
-II - não afastam a fruição do prazo de sessenta dias a que se refere o art. 348, § 3º, da Lei Complementar nº 214, de 2025 .
+II - não afastam a fruição do prazo de sessenta dias a que se refere o art. 348, § 3º, da Lei Complementar nº 214, de 2025.
 
 Art. 3º A Secretaria Especial da Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS poderão compartilhar as comunicações relativas a omissões, inconsistências e divergências apuradas nos documentos fiscais com o profissional da contabilidade regularmente registrado em Conselho Regional de Contabilidade e indicado pelo sujeito passivo na forma do § 1º, desde que expressamente autorizado, nos limites dos poderes outorgados e observado o sigilo fiscal, para orientação e cumprimento do disposto no art. 2º.
 

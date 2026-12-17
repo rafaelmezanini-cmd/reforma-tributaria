@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 192, de 4 de agosto de 2026"
 publicacao: "Publicado(a) no DOU de 10/08/2026, seção 1-A, página 8"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-15"
+baixado_em: "2026-12-17"
 ---
 
 # Resolução CGSN nº 192, de 4 de agosto de 2026
@@ -18,7 +18,7 @@ baixado_em: "2026-12-15"
 
 > Altera a Resolução CGSN nº 11, de 23 de julho de 2007, que sobre a arrecadação do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional).
 
-O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006 , o Decreto nº 6.038, de 7 de fevereiro de 2007 , e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024 , resolve:
+O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024, resolve:
 
 Art. 1º A Resolução CGSN nº 11, de 23 de julho de 2007, passa a vigorar com as seguintes alterações:
 

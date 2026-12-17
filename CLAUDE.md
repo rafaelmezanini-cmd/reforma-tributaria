@@ -36,6 +36,8 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      nº 11 (valor de mercado de imóveis — redutor de ajuste), nº 13 (atualização pelo IPCA),
      nº 14 (fatores de redução/margens presumidas na importação de serviços financeiros) e
      **nº 15 (prazos de recolhimento da CBS e do IBS de janeiro a outubro de 2027 e saldo estimado)**.
+   - Compensação e uso de créditos da CBS → LC 214 (arts. 27, 45, 53 e 378), LC 239/2026, IN RFB 2.355/2026 e
+     Parecer Cosit nº 23/2026 (pasta 10: débitos e créditos da CBS não se compensam com outros tributos federais).
    - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13).
    - Imposto Seletivo em 2027 → MP 1.399/2026 (conteúdo incorporado ao PL 6.155/2026, enviado à sanção
      em 11/12/2026 — verificar a lei resultante) e EC 143/2026 (ADCT, arts. 126 e 126-A).
@@ -69,7 +71,7 @@ legislacao/
   07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 15/2026
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 15/2026
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
-  10-receita-federal/         Portarias RFB, INs, ADI ligadas à reforma
+  10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
   11-simples-nacional/        Resoluções CGSN (opção pelo regime regular do IBS/CBS)
   12-guias-orientativos/      Guia do CGIBS (não normativo)
   13-senado-federal/          Resolução do Senado nº 61/2026 (alíquota de referência da CBS para 2027)

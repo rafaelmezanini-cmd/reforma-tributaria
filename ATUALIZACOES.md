@@ -5,7 +5,7 @@ A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade 
 
 ## 2026-12-18
 
-Rotina diária: 7 normas novas (o catálogo passou de 117 para 124), além da CF e do ADCT consolidados com a EC 143.
+Rotina diária: 8 normas novas (o catálogo passou de 117 para 125), além da CF e do ADCT consolidados com a EC 143.
 
 **Imposto Seletivo — Lei 15.588/2026** (nova pasta `02-leis-ordinarias`)
 - **Lei 15.588, de 15/12/2026** (DOU de 16/12/2026; retificação no DOU de 17/12/2026). É o PL 6.155/2026 sancionado sem vetos, que incorporou a MP 1.399/2026.
@@ -29,7 +29,11 @@ Rotina diária: 7 normas novas (o catálogo passou de 117 para 124), além da CF
 
 **Deixados de fora** (registrados em `scripts/ignorados.json`): Portaria MF 3.709/2026 (regimento da RFB) e ADI RFB 7/2026 (perdimento de mercadorias).
 
-**Falhas de hoje**: o site da Câmara respondeu com erro (HTTP 403/504) em 17 normas. Elas não foram reprocessadas e os textos de ontem continuam valendo. A rotina de amanhã tenta de novo.
+**Falhas de hoje (resolvidas à tarde)**: de manhã, o site da Câmara respondeu com erro (HTTP 403/504) em 17 normas. Às 19h50 (UTC) todas foram reprocessadas com sucesso, sem mudança de texto.
+
+**Complemento da tarde**
+- **ADI RFB 9/2026** (DOU de 18/12/2026): habilitações, coabilitações e autorizações expedidas com base no PIS/Cofins e no IPI continuam eficazes a partir de 1º/1/2027 para os benefícios e regimes especiais da CBS e do IS, sem novo pedido. Vale para Repetro-Industrialização, Reporto, Reidi, Rehidro, Padis, RET da incorporação imobiliária e Recine. Também valem as autorizações de compra de veículos com isenção de IPI (taxistas e PcD), para a alíquota zero da CBS e do IS (LC 214, arts. 149 e 420).
+- Ato Técnico Conjunto 16/2026: anotado o link da NT 2025.002 v1.61 (NF-e/NFC-e) publicada pelo CGIBS.
 
 **Ferramentas**
 - Nova fonte `senado` no script: publicação original, anexos e retificações do Senado, para leis que a Câmara ainda não indexou.

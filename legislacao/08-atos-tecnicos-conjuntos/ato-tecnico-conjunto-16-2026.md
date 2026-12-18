@@ -9,6 +9,7 @@ epigrafe: "Ato Técnico Conjunto Sufis / CGIBS nº 16, de 15 de dezembro de 2026
 publicacao: "Publicado(a) no DOU de 17/12/2026, seção 1-D, página 67"
 vigente: true
 visao: "vigente"
+nota: "A documentação técnica aprovada (NT 2025.002 v1.61 — RTC NF-e/NFC-e, IBS/CBS/IS) foi publicada pelo CGIBS em: https://cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf"
 baixado_em: "2026-12-18"
 ---
 

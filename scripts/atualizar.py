@@ -14,6 +14,8 @@ Fontes:
   url_html  -> HTML direto (ex.: Constituição atualizada da Câmara)
   cgibs_pdf -> PDF do portal cgibs.gov.br (convertido com pdftotext)
   receita   -> Sistema de Normas da Receita Federal (texto vigente/compilado via API pública)
+  senado    -> Senado Federal (publicação original + anexos + retificações), para normas que a Câmara
+               ainda não indexou; trocar por "camara" quando o texto consolidado estiver disponível
 
 Requisitos: python3, pandoc, pdftotext (poppler-utils), python3-bs4 e markdownify (opcional).
 """
@@ -300,6 +302,8 @@ def html_para_md(html_bytes):
     # remove links internos da Câmara mantendo o texto das anotações "(Redação dada pela ...)"
     md = re.sub(r"\[(\*?\([^\]]*?\)\*?)\]\(https?://[^)]*camara\.leg\.br[^)]*\)", r"\1", md)
     md = re.sub(r"\[([^\]]+)\]\(https?://www2\.camara\.leg\.br/legin[^)]*\)", r"\1", md)
+    # links do Senado/LexML para outras normas (textos obtidos no Senado): mantém só o texto
+    md = re.sub(r"\[([^\]]+)\]\(https?://(?:normas\.leg\.br|www\.lexml\.gov\.br)[^)]*\)", r"\1", md)
     md = re.sub(r"^\*\*CÂMARA DOS DEPUTADOS\*\*\s*$|^Centro de Documentação e Informação\s*$", "", md, flags=re.M)
     return limpar_md(md), atualizado
 
@@ -451,6 +455,58 @@ def receita_md(id_ato):
 
 
 # ----------------------------------------------------------------------------- processamento
+# ----------------------------------------------------------------------------- Senado Federal (normas)
+SENADO_DETALHE = "https://legis.senado.leg.br/dadosabertos/legislacao/{id}"
+SENADO_PUB = "https://legis.senado.leg.br/norma/{id}/publicacao/{bin}"
+
+
+def senado_corpo(html_bytes):
+    """A página de publicação do Senado traz o texto da norma como documento HTML aninhado dentro do
+    layout do portal (div#conteudoPrincipal). Devolve só esse documento."""
+    from bs4 import BeautifulSoup
+    sopa = BeautifulSoup(html_bytes.decode("utf-8", "ignore") if isinstance(html_bytes, bytes) else html_bytes,
+                         "html.parser")
+    cont = sopa.find(id="conteudoPrincipal")
+    corpos = cont.find_all("body") if cont else []
+    if not corpos:
+        raise RuntimeError("texto da norma não encontrado na página do Senado")
+    return '<html><head><meta charset="utf-8"></head><body>' + corpos[-1].decode_contents() + "</body></html>"
+
+
+def senado_md(item):
+    """Texto de publicação original do Senado (lei + anexos + retificações), para normas que a Câmara
+    ainda não indexou. Item: {"fonte": "senado", "id_senado": <código da norma no Senado>}."""
+    ids = item["id_senado"]
+    d = json.loads(baixar(SENADO_DETALHE.format(id=ids), headers={"Accept": "application/json"}))
+    doc = d["DetalheDocumento"]["documentos"]["documento"]
+    doc = doc[0] if isinstance(doc, list) else doc
+    pubs = (doc.get("publicacoes") or {}).get("publicacao") or []
+    pubs = [pubs] if isinstance(pubs, dict) else pubs
+    ordem = {"PUB": 0, "ANX": 1, "RET": 2}
+    pubs = sorted([p for p in pubs if p.get("idBinario") and p.get("tipo") in ordem],
+                  key=lambda p: (ordem[p["tipo"]], int(p.get("numeroIdentificacao") or 0), p.get("id")))
+    if not any(p["tipo"] == "PUB" for p in pubs):
+        raise RuntimeError("publicação original não encontrada no Senado")
+    partes, publicacao, retificacoes = [], None, []
+    for p in pubs:
+        raw = baixar(SENADO_PUB.format(id=ids, bin=p["idBinario"]))
+        salvar(os.path.join(DIR_ORIG, "senado", f"{item['id']}-{p['tipo'].lower()}-{p['idBinario']}.html"), raw)
+        md, _ = html_para_md(senado_corpo(raw))
+        if p["tipo"] == "PUB":
+            publicacao = f"{p.get('fonte', '').strip()}, p. {p.get('pagina')}".replace("  ", " ")
+        elif p["tipo"] == "RET":
+            retificacoes.append(p.get("fonte", "").strip())
+            md = re.sub(r"^\s*RETIFICA[ÇC][ÃA]O\s*\n", "", md, count=1)
+            md = f"## RETIFICAÇÃO ({' '.join(p.get('fonte', 'DOU').split())})\n\n" + md
+        partes.append(md.strip())
+    ident = doc.get("identificacao") or {}
+    extra = {"ementa": doc.get("ementa"), "url_fonte": f"https://legis.senado.leg.br/norma/{ids}",
+             "url_lexml": ident.get("urlDocumento"), "id_senado": ids,
+             "tipo_texto": "publicação original (Senado Federal), sem consolidação",
+             "publicacao": " ".join((publicacao or "").split()), "retificacoes": retificacoes}
+    return "\n\n".join(partes) + "\n", extra
+
+
 def processar(item):
     cat_dir = os.path.join(DIR_LEG, item["categoria"])
     destino = os.path.join(cat_dir, item["id"] + ".md")
@@ -527,6 +583,8 @@ def processar(item):
                 except Exception:  # noqa: BLE001
                     pass
             extra["pdf_cgibs"] = item["pdf_cgibs"]
+    elif fonte == "senado":
+        md, extra = senado_md(item)
     else:
         raise RuntimeError(f"fonte desconhecida: {fonte}")
     mudou = salvar_se_mudou(destino, cabecalho(item, extra) + md)
@@ -546,6 +604,7 @@ def gerar_indice(catalogo, resultados):
     nomes = {
         "01-constituicao": "Constituição e Emenda Constitucional",
         "02-leis-complementares": "Leis Complementares",
+        "02-leis-ordinarias": "Leis ordinárias (Imposto Seletivo 2027 — Lei 15.588/2026)",
         "03-medidas-provisorias": "Medidas Provisórias",
         "04-decretos": "Decretos (Regulamento da CBS)",
         "05-cgibs-resolucoes": "Resoluções do Comitê Gestor do IBS (inclui o Regulamento do IBS)",
@@ -559,7 +618,7 @@ def gerar_indice(catalogo, resultados):
         "13-senado-federal": "Senado Federal (Resoluções — alíquotas de referência)",
         "90-correlatas": "Legislação correlata",
     }
-    rotulo = {"camara": "Câmara", "url_html": "Câmara", "camara_cf": "Câmara", "cgibs_pdf": "CGIBS", "receita": "Receita"}
+    rotulo = {"camara": "Câmara", "url_html": "Câmara", "camara_cf": "Câmara", "cgibs_pdf": "CGIBS", "receita": "Receita", "senado": "Senado"}
     atual = None
     for it in catalogo:
         if it["categoria"] != atual:
@@ -576,7 +635,7 @@ def gerar_indice(catalogo, resultados):
     salvar_se_mudou(os.path.join(ROOT, "INDICE.md"), "\n".join(linhas) + "\n")
 
 
-SUMARIO_IDS = ["lc-214-2025", "lc-227-2026", "mp-1399-2026", "decreto-12955-2026",
+SUMARIO_IDS = ["lc-214-2025", "lc-227-2026", "lei-15588-2026", "mp-1399-2026", "decreto-12955-2026",
                "resolucao-cgibs-06-2026-regulamento-ibs", "ec-132-2023"]
 
 
@@ -634,7 +693,8 @@ SENADO_CAMARA = {"EMC": "Emenda Constitucional", "LCP": "Lei Complementar", "LEI
 RE_REFORMA = re.compile(
     r"(\bIBS\b|\bCBS\b|Bens e Servi[çc]os|Imposto Seletivo|Comit[êe] Gestor do Imposto|reforma tribut[áa]ria|"
     r"Lei Complementar n[ºo°]? ?(214|227|235)\b|Emenda Constitucional n[ºo°]? ?132\b|Decreto n[ºo°]? ?12\.?955|"
-    r"al[íi]quota de refer[êe]ncia|split payment|devolu[çc][ãa]o personalizada|cashback|Fundo de Compensa[çc][ãa]o de Benef[íi]cios)",
+    r"al[íi]quota de refer[êe]ncia|split payment|devolu[çc][ãa]o personalizada|cashback|Fundo de Compensa[çc][ãa]o de Benef[íi]cios|"
+    r"legisla[çc][ãa]o tribut[áa]ria)",
     re.I)
 
 

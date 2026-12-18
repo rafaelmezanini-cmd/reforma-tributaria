@@ -1,7 +1,7 @@
 # Repositório de Legislação da Reforma Tributária — instruções para o Claude
 
 Este repositório reúne o **texto integral** da legislação da Reforma Tributária do consumo
-(EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, regulamentos da CBS e do IBS, atos do Comitê Gestor,
+(EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, Lei 15.588/2026 (Imposto Seletivo), regulamentos da CBS e do IBS, atos do Comitê Gestor,
 atos conjuntos RFB/CGIBS, resolução do Senado com a alíquota de referência, portarias etc.), convertido
 para Markdown e pesquisável. É atualizado por uma rotina diária (ver "Atualização" e `ATUALIZACOES.md`).
 
@@ -35,20 +35,26 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      dos 18 documentos fiscais eletrônicos). Outros: nº 9 (PNCT 2027), nº 10 (remessas internacionais/RTS),
      nº 11 (valor de mercado de imóveis — redutor de ajuste), nº 13 (atualização pelo IPCA),
      nº 14 (fatores de redução/margens presumidas na importação de serviços financeiros) e
-     **nº 15 (prazos de recolhimento da CBS e do IBS de janeiro a outubro de 2027 e saldo estimado)**.
+     **nº 15 (prazos de recolhimento da CBS e do IBS de janeiro a outubro de 2027 e saldo estimado)**,
+     nº 16 (retorno de bens ao País/consignação), nº 17 (drawback-suspensão) e nº 18 (transferência de bens do Reporto).
    - Compensação e uso de créditos da CBS → LC 214 (arts. 27, 45, 53 e 378), LC 239/2026, IN RFB 2.355/2026 e
      Parecer Cosit nº 23/2026 (pasta 10: débitos e créditos da CBS não se compensam com outros tributos federais).
    - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13).
-   - Imposto Seletivo em 2027 → MP 1.399/2026 (conteúdo incorporado ao PL 6.155/2026, enviado à sanção
-     em 11/12/2026 — verificar a lei resultante) e EC 143/2026 (ADCT, arts. 126 e 126-A).
+   - Imposto Seletivo em 2027 → **Lei 15.588/2026, Capítulo IV (arts. 17 a 34) e Anexos I a VI** (Regime de
+     Implementação Gradual; efeitos a partir de 2/2/2027 — art. 40, III), que incorporou a MP 1.399/2026; e
+     ADCT, arts. 126 e 126-A (redação da EC 143/2026: o IS só é cobrado quando produzirem efeito essas alíquotas;
+     até lá continua o IPI sobre esses produtos).
+   - Crédito presumido em 2027 (percentuais) → Portarias Conjuntas MF/CGIBS nº 16/2026 (transportador autônomo de
+     carga) e nº 17/2026 (produtor rural e produtor rural integrado), pasta 09.
 5. **Verifique vigência e alterações**: os textos consolidados da Câmara trazem anotações como
    "(Redação dada pela Lei Complementar nº 227, de 13/1/2026)", "(Revogado pela ...)",
    "(Parágrafo acrescido pela ...)". Atente para datas de produção de efeitos
    (LC 214, art. 544; ADCT, arts. 124 a 138; Regulamento do IBS, art. 617; Regulamento da CBS, arts. finais).
-   Na CF e no ADCT, o campo `atualizado_ate_ec` diz até qual emenda o texto da Câmara está consolidado;
-   emendas posteriores (p.ex. EC 143/2026, que alterou o art. 126 e criou o art. 126-A do ADCT) estão em arquivo próprio.
-6. **Hierarquia**: CF/ADCT (EC 132, EC 143) > Lei Complementar (LC 214, alterada pelas LC 227 e 235) >
-   Medida Provisória > Resolução do Senado (alíquotas de referência) / Decreto / Resolução CGIBS >
+   Na CF e no ADCT, o campo `atualizado_ate_ec` diz até qual emenda o texto da Câmara está consolidado
+   (desde 18/12/2026, até a EC 143/2026); emendas posteriores a esse número ficam em arquivo próprio.
+6. **Hierarquia**: CF/ADCT (EC 132, EC 143) > Lei Complementar (LC 214, alterada pelas LC 227, 235 e 239) >
+   Lei ordinária (alíquotas do IS — Lei 15.588/2026) / Medida Provisória > Resolução do Senado (alíquotas de
+   referência) / Decreto / Resolução CGIBS >
    Atos Conjuntos, Portarias, INs.
    Em caso de conflito aparente, aponte-o.
 7. **Se a resposta não estiver nos textos** do repositório, diga isso claramente, indique o que
@@ -62,14 +68,15 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
 
 ```
 legislacao/
-  01-constituicao/            CF/88 atualizada, ADCT atualizado, EC 132/2023, EC 143/2026
+  01-constituicao/            CF/88 e ADCT atualizados (até a EC 143), EC 132/2023, EC 143/2026
   02-leis-complementares/     LC 214/2025 (consolidada), LC 227/2026 (consolidada), LC 235/2026, LC 239/2026
-  03-medidas-provisorias/     MP 1.399/2026 (Imposto Seletivo 2027)
+  02-leis-ordinarias/         Lei 15.588/2026 (Imposto Seletivo 2027; texto original do Senado, com anexos e retificação)
+  03-medidas-provisorias/     MP 1.399/2026 (Imposto Seletivo 2027; incorporada à Lei 15.588/2026)
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 14/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 15/2026
-  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 15/2026
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 18/2026
+  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 16/2026
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
   11-simples-nacional/        Resoluções CGSN (opção pelo regime regular do IBS/CBS)
@@ -97,7 +104,8 @@ python3 -I scripts/atualizar.py --so lc-214-2025   # só uma norma
 ```
 
 Para incluir uma norma nova, acrescente um item em `scripts/catalogo.json` (fontes: `camara`,
-`camara_cf`, `url_html`, `cgibs_pdf`, `receita`; atos da Receita aceitam `"retificacoes": [idAto]`) e
+`camara_cf`, `url_html`, `cgibs_pdf`, `receita`, `senado` (texto original do Senado, para normas que a
+Câmara ainda não indexou); atos da Receita aceitam `"retificacoes": [idAto]`) e
 rode o script. Item analisado e deixado de fora: registre a chave em `scripts/ignorados.json`.
 Registre cada atualização em `ATUALIZACOES.md`. Hosts usados: www2.camara.leg.br,
 www.camara.leg.br, cgibs.gov.br, normas.receita.fazenda.gov.br, normasinternet2.receita.fazenda.gov.br,

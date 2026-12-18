@@ -36,6 +36,7 @@ li{margin:4px 0}
 NOMES = {
     "01-constituicao": "Constituição, ADCT e Emendas Constitucionais (EC 132/2023 e EC 143/2026)",
     "02-leis-complementares": "Leis Complementares",
+    "02-leis-ordinarias": "Leis ordinárias (Imposto Seletivo 2027)",
     "03-medidas-provisorias": "Medidas Provisórias",
     "04-decretos": "Decretos (Regulamento da CBS)",
     "05-cgibs-resolucoes": "Resoluções do Comitê Gestor do IBS (nº 6 = Regulamento do IBS)",

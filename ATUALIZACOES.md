@@ -3,6 +3,38 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-18
+
+Rotina diária: 7 normas novas (o catálogo passou de 117 para 124), além da CF e do ADCT consolidados com a EC 143.
+
+**Imposto Seletivo — Lei 15.588/2026** (nova pasta `02-leis-ordinarias`)
+- **Lei 15.588, de 15/12/2026** (DOU de 16/12/2026; retificação no DOU de 17/12/2026). É o PL 6.155/2026 sancionado sem vetos, que incorporou a MP 1.399/2026.
+- O **Capítulo IV (arts. 17 a 34) e os Anexos I a VI** trazem o *Regime de Implementação Gradual do Imposto Seletivo*: alíquotas de veículos, aeronaves, embarcações, fumígenos, bebidas alcoólicas e açucaradas, concursos de prognósticos (0,5%), importação, apuração e extinção dos débitos.
+- Esse capítulo produz efeitos **a partir de 2/2/2027** (art. 40, III) e vale até a lei com as alíquotas de 2028, cujo projeto deve ser enviado até 31/5/2027 (arts. 31 e 40, parágrafo único).
+- A lei também institui a CIDE-Digital e eleva a CSLL dos bancos.
+- O texto vem do Senado Federal (publicação original + anexos + retificação), porque a Câmara ainda não o indexou. A retificação só corrige "CO€" para "CO₂".
+
+**Constituição**
+- A Câmara publicou a **CF e o ADCT consolidados até a EC 143/2026**. O ADCT já traz o art. 126 com a nova redação e o art. 126-A. A CF agora vem do HTML (antes, do PDF).
+
+**Atos Conjuntos RFB/CGIBS** (DOU de 17/12/2026)
+- **AC 16/2026**: justificação do retorno de bens materiais ao País e prazo máximo de retorno de bens enviados em consignação (não incidência da CBS e do IBS).
+- **AC 17/2026**: dispensa de habilitação para a suspensão da CBS e do IBS no drawback-suspensão.
+- **AC 18/2026**: autorização para transferir bens do Reporto antes de cinco anos.
+- **Ato Técnico Conjunto 16/2026**: documentação técnica da NF-e (modelo 55) e da NFC-e (modelo 65).
+
+**Ministério da Fazenda / CGIBS** (DOU de 17/12/2026)
+- **Portaria Conjunta MF/CGIBS 16/2026**: crédito presumido de 2027 na contratação de transportador autônomo de carga pessoa física não contribuinte ou MEI, de **4,48% (CBS) e 0,054% (IBS)**.
+- **Portaria Conjunta MF/CGIBS 17/2026**: percentuais de 2027 do crédito presumido nas aquisições de produtor rural e produtor rural integrado não contribuintes (tabela no Anexo I).
+
+**Deixados de fora** (registrados em `scripts/ignorados.json`): Portaria MF 3.709/2026 (regimento da RFB) e ADI RFB 7/2026 (perdimento de mercadorias).
+
+**Falhas de hoje**: o site da Câmara respondeu com erro (HTTP 403/504) em 17 normas. Elas não foram reprocessadas e os textos de ontem continuam valendo. A rotina de amanhã tenta de novo.
+
+**Ferramentas**
+- Nova fonte `senado` no script: publicação original, anexos e retificações do Senado, para leis que a Câmara ainda não indexou.
+- A descoberta no Senado agora também pega leis cuja ementa diz só "altera a legislação tributária". Foi assim que a Lei 15.588 tinha escapado.
+
 ## 2026-12-17
 
 Rotina diária: 1 ato novo (o catálogo passou de 116 para 117).

@@ -14,12 +14,12 @@
   "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 1, de 22/12/2025 — Obrigações acessórias do IBS e da CBS em 2026"
  },
  "cf-1988-texto-atualizado": {
-  "url_fonte": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20142.pdf",
-  "titulo_gerado": "Constituição Federal de 1988 — texto atualizado (até a EC 142)"
+  "url_fonte": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20143.html",
+  "titulo_gerado": "Constituição Federal de 1988 — texto atualizado (até a EC 143)"
  },
  "adct-1988-texto-atualizado": {
-  "url_fonte": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/Constituicao.ADCT%20de%201988_%20EC%20142.html",
-  "titulo_gerado": "ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até a EC 142)"
+  "url_fonte": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/Constituicao.ADCT%20de%201988_%20EC%20143.html",
+  "titulo_gerado": "ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até a EC 143)"
  },
  "ec-132-2023": {
   "url_fonte": "https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-norma-pl.html",
@@ -542,5 +542,39 @@
   "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155173",
   "vigente": true,
   "titulo_gerado": "Parecer Cosit nº 23, de 28/10/2026 — Extinção de débitos e utilização de créditos da CBS: vedada a compensação com outros tributos federais (arts. 73 e 74 da Lei 9.430/1996 inaplicáveis à CBS)"
+ },
+ "lei-15588-2026": {
+  "url_fonte": "https://legis.senado.leg.br/norma/44661902",
+  "titulo_gerado": "Lei nº 15.588, de 15/12/2026 — Imposto Seletivo: Regime de Implementação Gradual (Capítulo IV, arts. 17 a 34; alíquotas a partir de 2/2/2027); também institui a CIDE-Digital e eleva a CSLL dos bancos (origem: PL 6.155/2026, que incorporou a MP 1.399/2026)"
+ },
+ "ato-conjunto-rfb-cgibs-16-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155211",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 16, de 15/12/2026 — Justificação do retorno de bens materiais ao País e prazo máximo de retorno de bens enviados em consignação (não incidência da CBS e do IBS)"
+ },
+ "ato-conjunto-rfb-cgibs-17-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155212",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026 — Dispensa de habilitação para a suspensão da CBS e do IBS no drawback-suspensão (arts. 161, § 19, II, dos regulamentos)"
+ },
+ "ato-conjunto-rfb-cgibs-18-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155213",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 18, de 15/12/2026 — Autorização para transferir bens do Reporto antes de cinco anos (arts. 186, § 3º, dos regulamentos)"
+ },
+ "ato-tecnico-conjunto-16-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155223",
+  "vigente": true,
+  "titulo_gerado": "Ato Técnico Conjunto Sufis/CGIBS nº 16, de 15/12/2026 — Documentação técnica da NF-e (modelo 55) e da NFC-e (modelo 65)"
+ },
+ "portaria-conjunta-mf-cgibs-16-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155226",
+  "vigente": true,
+  "titulo_gerado": "Portaria Conjunta MF/CGIBS nº 16, de 16/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS na contratação de transportador autônomo de carga pessoa física não contribuinte ou MEI"
+ },
+ "portaria-conjunta-mf-cgibs-17-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155225",
+  "vigente": true,
+  "titulo_gerado": "Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS nas aquisições de produtor rural ou produtor rural integrado não contribuinte"
  }
 }

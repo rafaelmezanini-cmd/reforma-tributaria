@@ -1,6 +1,6 @@
 # Sumário estrutural das normas principais
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-15.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-18.
 Cada item mostra o primeiro artigo da divisão e a **linha** no arquivo (use-a como `offset` ao ler o arquivo).
 
 
@@ -369,6 +369,35 @@ Arquivo: [`legislacao/02-leis-complementares/lc-227-2026.md`](legislacao/02-leis
     - CAPÍTULO IV — DO PROGRAMA NACIONAL DE CONFORMIDADE TRIBUTÁRIA — Art. 471-A (linha 4907)
 - ANEXO XXI — (Lei Complementar nº 123, de 14 de dezembro de 2006) (linha 5385)
 - ANEXO IV — ................................................................................................................................ — Art. 175 (linha 5389)
+
+## Lei nº 15.588, de 15/12/2026 — Imposto Seletivo: Regime de Implementação Gradual (Capítulo IV, arts. 17 a 34; alíquotas a partir de 2/2/2027); também institui a CIDE-Digital e eleva a CSLL dos bancos (origem: PL 6.155/2026, que incorporou a MP 1.399/2026)
+
+Arquivo: [`legislacao/02-leis-ordinarias/lei-15588-2026.md`](legislacao/02-leis-ordinarias/lei-15588-2026.md)
+
+    - CAPÍTULO I — DA CIDE-DIGITAL — Art. 1º (linha 26)
+    - CAPÍTULO II — DO TRATAMENTO DAS DIFERENÇAS TEMPORÁRIAS ORIUNDAS DE PERDAS RELATIVAS AOS CRÉDITOS INADIMPLIDOS — Art. 14 (linha 186)
+    - CAPÍTULO III — DAS ALTERAÇÕES NA LEGISLAÇÃO DA CONTRIBUIÇÃO SOCIAL SOBRE O LUCRO — Art. 16 (linha 260)
+    - CAPÍTULO IV — DO REGIME DE IMPLEMENTAÇÃO GRADUAL DO IMPOSTO SELETIVO (linha 274)
+      - Seção I — Disposições preliminares — Art. 17 (linha 278)
+      - Seção II — Dos Veículos, das Aeronaves, das Embarcações, dos Produtos Fumígenos, das Bebidas Alcoólicas, das Bebidas Açucaradas e dos Bens Minerais Extraídos — Art. 19 (linha 288)
+      - Seção III — Dos Concursos de Prognósticos — Art. 23 (linha 438)
+      - Seção IV — Da Importação de Bens Materiais e das Lojas Francas — Art. 24 (linha 444)
+      - Seção V — Do Cancelamento do Documento Fiscal — Art. 27 (linha 492)
+      - Seção VI — Da Apuração Assistida — Art. 28 (linha 500)
+      - Seção VII — da extinção dos débitos — Art. 30 (linha 538)
+      - Seção VIII — Disposições Finais — Art. 31 (linha 554)
+    - CAPÍTULO V — DAS DEMAIS ALTERAÇÕES NA LEGISLAÇÃO (linha 568)
+      - Seção I — Da arrecadação das contribuições para terceiros — Art. 35 (linha 572)
+      - Seção II — Da tributação de títulos isentos — Art. 36 (linha 602)
+      - Seção III — Dos estoques de bebidas frias na transição para a CBS — Art. 39 (linha 634)
+    - CAPÍTULO VI — DISPOSIÇÕES FINAIS — Art. 40 (linha 646)
+- ANEXO I — ALÍQUOTAS-BASE PREVISTAS PARA OS VEÍCULOS (linha 672)
+- ANEXO II — AJUSTES DE ALÍQUOTAS PREVISTOS PARA OS VEÍCULOS CLASSIFICADOS NA POSIÇÃO 87.03 DA NCM/SH (linha 681)
+- ANEXO III — AJUSTES DE ALÍQUOTAS PREVISTOS PARA OS VEÍCULOS CLASSIFICADOS NAS POSIÇÕES 8704.21, 8704.31 E NOS CÓDIGOS 8704.41.00, 8704.51.00, 8704.60.00 e 8704.90.00 DA NCM/SH (linha 733)
+- ANEXO IV — ALÍQUOTAS APLICÁVEIS ÀS BEBIDAS AÇUCARADAS, ÀS BEBIDAS ALCOÓLICAS E AOS PRODUTOS FUMÍGENOS (linha 781)
+- ANEXO V — ALÍQUOTAS APLICÁVEIS AOS VEÍCULOS, ÀS AERONAVES E ÀS EMBARCAÇÕES (linha 800)
+- ANEXO VI — REDUÇÕES DE ALÍQUOTAS NAS OPERAÇÕES REALIZADAS PELOS PEQUENOS PRODUTORES (linha 812)
+- RETIFICAÇÃO (Diário Oficial da União de 17/12/2026) (linha 822)
 
 ## Medida Provisória nº 1.399, de 04/11/2026 — Alíquotas e normas do Imposto Seletivo para 2027 (Regime de Implementação Gradual)
 

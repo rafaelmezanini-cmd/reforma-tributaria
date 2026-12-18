@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-17. Total: 117 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-18. Total: 124 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -9,8 +9,8 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 
 | Norma | Arquivo | Fonte | Situação |
 |---|---|---|---|
-| Constituição Federal de 1988 — texto atualizado (até a EC 142) | [cf-1988-texto-atualizado.md](legislacao/01-constituicao/cf-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20142.pdf) |  |
-| ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até a EC 142) | [adct-1988-texto-atualizado.md](legislacao/01-constituicao/adct-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/Constituicao.ADCT%20de%201988_%20EC%20142.html) |  |
+| Constituição Federal de 1988 — texto atualizado (até a EC 143) | [cf-1988-texto-atualizado.md](legislacao/01-constituicao/cf-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/ConstituicaoTextoAtualizado_EC%20143.html) |  |
+| ADCT — Ato das Disposições Constitucionais Transitórias, texto atualizado (até a EC 143) | [adct-1988-texto-atualizado.md](legislacao/01-constituicao/adct-1988-texto-atualizado.md) | [Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988/arquivos/Constituicao.ADCT%20de%201988_%20EC%20143.html) |  |
 | Emenda Constitucional nº 132, de 20/12/2023 — Reforma Tributária | [ec-132-2023.md](legislacao/01-constituicao/ec-132-2023.md) | [Câmara](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-norma-pl.html) | Não consta revogação expressa |
 | Emenda Constitucional nº 143, de 11/12/2026 — altera o art. 126 e acrescenta o art. 126-A ao ADCT (transição de 2027: CBS, IPI e início do Imposto Seletivo), entre outros temas | [ec-143-2026.md](legislacao/01-constituicao/ec-143-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-143-11-dezembro-2026-800475-norma-pl.html) | Não consta revogação expressa |
 
@@ -22,6 +22,12 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Lei Complementar nº 227, de 13/01/2026 — Comitê Gestor do IBS, processo administrativo do IBS, distribuição da arrecadação; altera a LC 214 (texto consolidado) | [lc-227-2026.md](legislacao/02-leis-complementares/lc-227-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-norma-pl.html) | Não consta revogação expressa |
 | Lei Complementar nº 235, de 27/08/2026 — Renúncias de receita (choque no mercado de energia); altera os arts. 82 e 174 da LC 214/2025 | [lc-235-2026.md](legislacao/02-leis-complementares/lc-235-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-235-27-agosto-2026-799870-norma-pl.html) | Não consta revogação expressa |
 | Lei Complementar nº 239, de 24/11/2026 — instrumentos de gestão fiscal; altera as LCs 200, 176, 235 e 224 (inclui compensação de créditos de PIS/Cofins com débitos da CBS e limite do regime do art. 106 da LC 214) | [lc-239-2026.md](legislacao/02-leis-complementares/lc-239-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-239-24-novembro-2026-800224-norma-pl.html) | Não consta revogação expressa |
+
+## Leis ordinárias (Imposto Seletivo 2027 — Lei 15.588/2026)
+
+| Norma | Arquivo | Fonte | Situação |
+|---|---|---|---|
+| Lei nº 15.588, de 15/12/2026 — Imposto Seletivo: Regime de Implementação Gradual (Capítulo IV, arts. 17 a 34; alíquotas a partir de 2/2/2027); também institui a CIDE-Digital e eleva a CSLL dos bancos (origem: PL 6.155/2026, que incorporou a MP 1.399/2026) | [lei-15588-2026.md](legislacao/02-leis-ordinarias/lei-15588-2026.md) | [Senado](https://legis.senado.leg.br/norma/44661902) |  |
 
 ## Medidas Provisórias
 
@@ -106,6 +112,9 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 13/2026 — Atualização monetária (IPCA) dos valores dos regulamentos da CBS e do IBS | [ato-conjunto-rfb-cgibs-13-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-13-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155113) | vigente |
 | Ato Conjunto RFB/CGIBS nº 14, de 14/12/2026 — Fatores de redução e margens presumidas da base de cálculo da CBS e do IBS na importação de serviços financeiros | [ato-conjunto-rfb-cgibs-14-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-14-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155140) | vigente |
 | Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026 — Regime transitório de recolhimento da CBS e do IBS (períodos de apuração de janeiro a outubro de 2027) | [ato-conjunto-rfb-cgibs-15-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-15-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155141) | vigente |
+| Ato Conjunto RFB/CGIBS nº 16, de 15/12/2026 — Justificação do retorno de bens materiais ao País e prazo máximo de retorno de bens enviados em consignação (não incidência da CBS e do IBS) | [ato-conjunto-rfb-cgibs-16-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155211) | vigente |
+| Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026 — Dispensa de habilitação para a suspensão da CBS e do IBS no drawback-suspensão (arts. 161, § 19, II, dos regulamentos) | [ato-conjunto-rfb-cgibs-17-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155212) | vigente |
+| Ato Conjunto RFB/CGIBS nº 18, de 15/12/2026 — Autorização para transferir bens do Reporto antes de cinco anos (arts. 186, § 3º, dos regulamentos) | [ato-conjunto-rfb-cgibs-18-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-18-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155213) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -126,6 +135,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Técnico Conjunto RFB/CGIBS nº 13/2026 (DF-e, NFS-e e DeRE) | [ato-tecnico-conjunto-13-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-13-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154819) | vigente |
 | Ato Técnico Conjunto RFB/CGIBS nº 14/2026 | [ato-tecnico-conjunto-14-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-14-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154934) | vigente |
 | Ato Técnico Conjunto RFB/CGIBS nº 15/2026 (NFS-e) | [ato-tecnico-conjunto-15-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-15-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155075) | vigente |
+| Ato Técnico Conjunto Sufis/CGIBS nº 16, de 15/12/2026 — Documentação técnica da NF-e (modelo 55) e da NFC-e (modelo 65) | [ato-tecnico-conjunto-16-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155223) | vigente |
 
 ## Ministério da Fazenda (Portarias e Portarias Conjuntas MF/CGIBS)
 
@@ -139,6 +149,8 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Portaria MF nº 34/2024 — Programa de Assessoramento Técnico à Implementação da Reforma (PAT-RTC) | [portaria-mf-34-2024.md](legislacao/09-ministerio-da-fazenda/portaria-mf-34-2024.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135658) | vigente |
 | Portaria MF nº 1.577/2024 — PAT-RTC 2 (segunda fase) | [portaria-mf-1577-2024.md](legislacao/09-ministerio-da-fazenda/portaria-mf-1577-2024.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140816) | vigente |
 | Portaria MF nº 3.543, de 30/11/2026 — Substitui o Anexo da Portaria MF nº 3.074/2026 (alíquotas da CBS sobre combustíveis) | [portaria-mf-3543-2026.md](legislacao/09-ministerio-da-fazenda/portaria-mf-3543-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154804) | vigente |
+| Portaria Conjunta MF/CGIBS nº 16, de 16/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS na contratação de transportador autônomo de carga pessoa física não contribuinte ou MEI | [portaria-conjunta-mf-cgibs-16-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155226) | vigente |
+| Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS nas aquisições de produtor rural ou produtor rural integrado não contribuinte | [portaria-conjunta-mf-cgibs-17-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155225) | vigente |
 
 ## Receita Federal (Portarias, INs, ADI)
 

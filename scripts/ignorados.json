@@ -80,7 +80,9 @@
   "vide:lc-128-2008",
   "vide:decreto-6451-2008",
   "vide:lc-127-2007",
-  "vide:decreto-6038-2007"
+  "vide:decreto-6038-2007",
+  "receita:155227",
+  "receita:155209"
  ],
  "motivos": {
   "receita:155003": "IN RFB 2.353/2026 — anexo da Dirbi; não trata de IBS/CBS",
@@ -162,6 +164,8 @@
   "vide:lc-128-2008": "analisado em 2026-12-15: fora do escopo da reforma do consumo ou anterior/irrelevante",
   "vide:decreto-6451-2008": "analisado em 2026-12-15: fora do escopo da reforma do consumo ou anterior/irrelevante",
   "vide:lc-127-2007": "analisado em 2026-12-15: fora do escopo da reforma do consumo ou anterior/irrelevante",
-  "vide:decreto-6038-2007": "analisado em 2026-12-15: fora do escopo da reforma do consumo ou anterior/irrelevante"
+  "vide:decreto-6038-2007": "analisado em 2026-12-15: fora do escopo da reforma do consumo ou anterior/irrelevante",
+  "receita:155227": "Portaria MF 3.709/2026 — Regimento Interno da RFB; não trata de IBS/CBS (analisado em 2026-12-18)",
+  "receita:155209": "ADI RFB 7/2026 — prazos do contencioso de perdimento de mercadorias; fora da reforma do consumo (analisado em 2026-12-18)"
  }
 }

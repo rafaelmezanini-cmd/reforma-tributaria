@@ -76,7 +76,7 @@ legislacao/
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 14/2026
   07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 18/2026
-  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 16/2026
+  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 17/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment)
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
   11-simples-nacional/        Resoluções CGSN (opção pelo regime regular do IBS/CBS)

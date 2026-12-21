@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-18. Total: 125 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-21. Total: 126 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -136,6 +136,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Técnico Conjunto RFB/CGIBS nº 14/2026 | [ato-tecnico-conjunto-14-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-14-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154934) | vigente |
 | Ato Técnico Conjunto RFB/CGIBS nº 15/2026 (NFS-e) | [ato-tecnico-conjunto-15-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-15-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155075) | vigente |
 | Ato Técnico Conjunto Sufis/CGIBS nº 16, de 15/12/2026 — Documentação técnica da NF-e (modelo 55) e da NFC-e (modelo 65) | [ato-tecnico-conjunto-16-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155223) | vigente |
+| Ato Técnico Conjunto Suara/CGIBS nº 17, de 17/12/2026 — Documentação técnica da Plataforma Pública do Split Payment | [ato-tecnico-conjunto-17-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155256) | vigente |
 
 ## Ministério da Fazenda (Portarias e Portarias Conjuntas MF/CGIBS)
 

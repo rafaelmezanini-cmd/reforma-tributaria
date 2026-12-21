@@ -3,6 +3,23 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-21
+
+Rotina diária: 1 norma nova (o catálogo passou de 125 para 126). Nos dias 19 e 20/12 não houve norma nova.
+
+**Ato Técnico Conjunto Suara/CGIBS nº 17, de 17/12/2026** (DOU de 21/12/2026)
+- Aprova a documentação técnica da **Plataforma Pública do Split Payment** para a CBS e o IBS:
+  - Guia Introdutório 1.0.0;
+  - Manual de Integração 1.2.0;
+  - Documento OpenAPI 1.2.0;
+  - Manuais de Operações, de Segurança e de Tempos 1.1.0.
+- Os documentos ficam em consumo.tributos.gov.br e cgibs.gov.br.
+- Versões novas só podem corrigir erros materiais ou ajustar redação e formatação (art. 2º).
+
+**Portaria Conjunta MF/CGIBS 17/2026**
+- A Receita republicou o Anexo II (lista de bens por grupo) em um arquivo novo. O conteúdo é o mesmo.
+- Ajustei o conversor para que a nota de rodapé da tabela (café arábica/conilon) continue fora da tabela. Nenhum outro texto mudou.
+
 ## 2026-12-18
 
 Rotina diária: 8 normas novas (o catálogo passou de 117 para 125), além da CF e do ADCT consolidados com a EC 143.

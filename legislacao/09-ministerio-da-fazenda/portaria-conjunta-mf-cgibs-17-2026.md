@@ -9,7 +9,7 @@ epigrafe: "Portaria Conjunta MF / CGIBS nº 17, de 17 de dezembro de 2026"
 publicacao: "Publicado(a) no DOU de 17/12/2026, seção 1-D, página 16"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-18"
+baixado_em: "2026-12-21"
 ---
 
 # Portaria Conjunta MF / CGIBS nº 17, de 17 de dezembro de 2026
@@ -110,4 +110,4 @@ FLAVIO CESAR MENDES DE OLIVEIRA
 | 4     | Suínos vivos, exceto reprodutores de raça pura, produção própria                 | 0103.91.00 e 0103.92.00                                                                                     |
 | 4     | Tomate                                                                           | 0702.00.00                                                                                                  |
 
-[*] O café arábica (Grupo 1) e o café conilon (Grupo 3) têm a mesma classificação; a distinção é feita pela descrição do bem, informada no documento fiscal (art. 2º, § 1º).
+\[\*\] O café arábica (Grupo 1) e o café conilon (Grupo 3) têm a mesma classificação; a distinção é feita pela descrição do bem, informada no documento fiscal (art. 2º, § 1º).

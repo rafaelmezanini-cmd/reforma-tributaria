@@ -224,12 +224,16 @@ def simplificar_tabelas(s):
         return s
     sopa = BeautifulSoup(s, "html.parser")
     for tab in reversed(sopa.find_all("table")):
-        grade, pend = [], {}
+        grade, pend, nota = [], {}, []
         for tr in tab.find_all("tr"):
             if tr.find_parent("table") is not tab:
                 continue
             linha, col = [], 0
             celulas = [c for c in tr.find_all(["td", "th"]) if c.find_parent("tr") is tr]
+            # linha de uma célula só, mesclada em várias colunas: guarda o colspan para,
+            # se for a última linha da tabela (nota de rodapé), tirá-la da tabela
+            nota.append(int(celulas[0].get("colspan", 1) or 1) if len(celulas) == 1
+                        and str(celulas[0].get("colspan", "1")).isdigit() else 0)
             for c in celulas:
                 while (col in pend) and pend[col][0] > 0:
                     linha.append(pend[col][1]); pend[col][0] -= 1; col += 1
@@ -248,10 +252,16 @@ def simplificar_tabelas(s):
                 linha.append(pend[col][1]); pend[col][0] -= 1; col += 1
             if any(x for x in linha):
                 grade.append(linha)
+            else:
+                nota.pop()
         if not grade:
             tab.decompose()
             continue
         n = max(len(l) for l in grade)
+        rodape = []
+        while len(grade) > 2 and n > 1 and nota and nota[-1] >= n:
+            rodape.insert(0, grade.pop()[0])
+            nota.pop()
         nova = sopa.new_tag("table")
         for i, l in enumerate(grade):
             tr = sopa.new_tag("tr")
@@ -261,6 +271,10 @@ def simplificar_tabelas(s):
                 tr.append(td)
             nova.append(tr)
         tab.replace_with(nova)
+        for txt in reversed(rodape):
+            p = sopa.new_tag("p")
+            p.string = txt
+            nova.insert_after(p)
     return str(sopa)
 
 

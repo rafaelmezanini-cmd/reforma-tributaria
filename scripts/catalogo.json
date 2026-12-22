@@ -61,6 +61,13 @@
    "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-239-24-novembro-2026-800224-norma-pl.html"
   },
   {
+   "id": "lc-242-2026",
+   "titulo": "Lei Complementar nº 242, de 18/12/2026 — tratamento tributário das receitas de Parcerias para o Desenvolvimento Produtivo (PDP) no SUS e dos recursos de fomento cultural; altera a LC 214/2025",
+   "categoria": "02-leis-complementares",
+   "fonte": "camara",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-242-18-dezembro-2026-800535-norma-pl.html"
+  },
+  {
    "id": "lei-15588-2026",
    "titulo": "Lei nº 15.588, de 15/12/2026 — Imposto Seletivo: Regime de Implementação Gradual (Capítulo IV, arts. 17 a 34; alíquotas a partir de 2/2/2027); também institui a CIDE-Digital e eleva a CSLL dos bancos (origem: PL 6.155/2026, que incorporou a MP 1.399/2026)",
    "categoria": "02-leis-ordinarias",
@@ -525,6 +532,46 @@
    "fonte": "receita",
    "idAto": 155213,
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-19-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 19, de 18/12/2026 — Componentes da base de cálculo da CBS e do IBS na importação de bens materiais (art. 80, caput, XIII, dos regulamentos)",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155278,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-20-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 20, de 18/12/2026 — Alocação de créditos da CBS e do IBS na incorporação imobiliária e no parcelamento do solo; vedação de créditos sobre contrapartidas do redutor de ajuste",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155276,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-21-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 21, de 18/12/2026 — Recálculo da CBS e do IBS na alienação de unidades de incorporação imobiliária ou parcelamento do solo quando o redutor de ajuste usou valor estimado",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155279,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-22-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 22, de 18/12/2026 — Laudo de avaliação da deficiência e do TEA e reconhecimento da redução a zero da CBS e do IBS na aquisição de automóveis",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155274,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-23-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 23, de 18/12/2026 — Base de cálculo da CBS e do IBS nos seguros de ramos elementares e de pessoas sem cobertura por sobrevivência (art. 319, § 5º, I, dos regulamentos)",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155277,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf"
   },
   {
    "id": "ato-tecnico-conjunto-01-2026",

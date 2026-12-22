@@ -3,6 +3,41 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-22
+
+Rotina diária: 6 normas novas (o catálogo passou de 126 para 132).
+
+**Lei Complementar nº 242, de 18/12/2026** (DOU de 18/12/2026, edição extra B)
+- Vigência (art. 8º): os arts. 4º e 6º, na publicação; os demais, inclusive as alterações da LC 214, **a partir de 1º/1/2027**. O art. 3º altera a LC 214:
+  - **art. 10-A (novo)** — no transporte aéreo regular de passageiros, a alíquota do IBS e da CBS é a vigente na **emissão do bilhete**, mesmo com pagamento antecipado. Não há complemento nem restituição por mudança posterior de alíquota.
+  - **art. 12, § 8º, e art. 80, § 1º, III** — transporte internacional de passageiros:
+    - pela regra geral, a base de cálculo é metade do valor da ida e volta;
+    - havendo reciprocidade do país de destino, o transporte é tratado como exportação na sua totalidade.
+  - **art. 170, § 2º** — novos percentuais de crédito presumido na compra de resíduos sólidos:
+    - IBS: de 1,7% em 2029 até 17% a partir de 2033;
+    - CBS: 9,5% a partir de 2027.
+  - **art. 170-A (novo)** — diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços de coleta por **coletores incentivados**.
+  - **arts. 283, parágrafo único, 284 e 287** — aviação:
+    - crédito na hospedagem de tripulantes e passageiros;
+    - novo conceito de transporte aéreo regional;
+    - vedação de crédito ao adquirente da passagem aérea regional com alíquota reduzida.
+- O art. 1º trata do IRPJ e da CSLL sobre investimentos em PDP do SUS; o art. 2º, do IRPJ/CSLL, do IRPF e do Simples sobre recursos de fomento cultural; o art. 5º, da CBS na Copa do Mundo Feminina de 2027.
+- **Atenção:** o texto consolidado da LC 214 na Câmara (atualizado em 21/12/2026) ainda traz só "(Vide Lei Complementar nº 242...)" nesses dispositivos, sem a nova redação. Ela deve ser lida em `lc-242-2026.md`.
+
+**Atos Conjuntos RFB/CGIBS nº 19 a 23, de 18/12/2026** (DOU de 21/12/2026)
+- **nº 19** — taxas que também integram a base da CBS e do IBS na importação de bens materiais (TCIF/TS da Suframa, taxas do Inmetro, TFPC, taxas agropecuárias). São informadas na Duimp/DIR.
+- **nº 20** — incorporação imobiliária e parcelamento do solo:
+  - CIB próprio por empreendimento;
+  - alocação de créditos por NF-e ABI (modelo 77) do tipo "Alocação de Créditos";
+  - vedação de crédito sobre as contrapartidas que integram o redutor de ajuste.
+- **nº 21** — recálculo da CBS e do IBS na venda de unidades quando o redutor de ajuste usou valor estimado. O recálculo é feito até o último dia útil do mês seguinte ao da conclusão da obra (habite-se) e, depois, todo ano em dezembro, para a estimativa do terreno. Os valores são atualizados pelo IPCA, e o redutor já atribuído não muda.
+- **nº 22** — laudo de avaliação PcD/TEA e reconhecimento da redução a zero da CBS e do IBS na compra de automóveis:
+  - pedidos de isenção de IPI pendentes em 31/12/2026 são convertidos;
+  - o ato produz efeitos até 31/12/2027.
+- **nº 23** — seguros de ramos elementares e de pessoas sem cobertura por sobrevivência: as receitas financeiras de ativos garantidores de provisões técnicas entram na base proporcionalmente ao período em que o ativo foi garantidor (art. 319, § 5º, I, dos regulamentos).
+- O visualizador da Receita (normasinternet2) recusou acesso (HTTP 403) durante toda a rotina. Por isso, os textos dos ACs 19 a 23 vieram **provisoriamente do PDF do DOU publicado pelo CGIBS** (`tipo_texto: "provisório..."`). Na próxima execução com a Receita no ar, eles serão substituídos.
+- O conversor passou a desistir logo de um ato da Receita bloqueado (403) e, com isso, a rotina não estoura mais o tempo. Os textos já existentes da Receita foram preservados.
+
 ## 2026-12-21
 
 Rotina diária: 1 norma nova (o catálogo passou de 125 para 126). Nos dias 19 e 20/12 não houve norma nova.

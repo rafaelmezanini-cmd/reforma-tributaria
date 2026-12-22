@@ -1,6 +1,6 @@
 ---
 name: reforma-tributaria
-description: Consulta a legislação oficial da Reforma Tributária do consumo (EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, LC 235/2026, Lei 15.588/2026 (Imposto Seletivo 2027), MP 1.399/2026, Regulamento da CBS - Decreto 12.955/2026 consolidado, Regulamento do IBS - Resolução CGIBS 6/2026 e alterações (Res. 13 e 23/2026), resolução do Senado com a alíquota de referência da CBS 2027, resoluções e portarias do Comitê Gestor, atos conjuntos RFB/CGIBS, portarias MF/RFB, resoluções CGSN). Use SEMPRE que o usuário perguntar sobre reforma tributária, IBS, CBS, Imposto Seletivo, Comitê Gestor/CGIBS, split payment, créditos, alíquotas, reduções de alíquota, regimes diferenciados ou específicos, Simples Nacional no IBS/CBS, cashback/devolução personalizada, transição 2026-2033, documentos fiscais (NF-e, NFS-e etc.) com IBS/CBS, obrigações acessórias, compensação de benefícios de ICMS ou qualquer dispositivo dessas normas. As respostas devem ser fundamentadas nos textos e citar artigo e norma.
+description: Consulta a legislação oficial da Reforma Tributária do consumo (EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, LC 235/2026, LC 239/2026, LC 242/2026, Lei 15.588/2026 (Imposto Seletivo 2027), MP 1.399/2026, Regulamento da CBS - Decreto 12.955/2026 consolidado, Regulamento do IBS - Resolução CGIBS 6/2026 e alterações (Res. 13 e 23/2026), resolução do Senado com a alíquota de referência da CBS 2027, resoluções e portarias do Comitê Gestor, atos conjuntos RFB/CGIBS, portarias MF/RFB, resoluções CGSN). Use SEMPRE que o usuário perguntar sobre reforma tributária, IBS, CBS, Imposto Seletivo, Comitê Gestor/CGIBS, split payment, créditos, alíquotas, reduções de alíquota, regimes diferenciados ou específicos, Simples Nacional no IBS/CBS, cashback/devolução personalizada, transição 2026-2033, documentos fiscais (NF-e, NFS-e etc.) com IBS/CBS, obrigações acessórias, compensação de benefícios de ICMS ou qualquer dispositivo dessas normas. As respostas devem ser fundamentadas nos textos e citar artigo e norma.
 ---
 
 # Consulta à legislação da Reforma Tributária
@@ -29,8 +29,15 @@ skill, quando instalada como pacote): `INDICE.md`, `SUMARIO.md` e a pasta `legis
      (AC 1/2025; AC 4/2026 alterado pelo AC 7/2026; AC 12/2026 = regras de emissão dos 18 DF-e;
      AC 9 = PNCT 2027; AC 10 = remessas internacionais; AC 11 = valor de mercado de imóveis;
      AC 13 = atualização monetária pelo IPCA; AC 14 = fatores de redução na importação de serviços
-     financeiros; AC 15 = prazos de recolhimento da CBS/IBS de jan. a out. de 2027 e saldo estimado)
+     financeiros; AC 15 = prazos de recolhimento da CBS/IBS de jan. a out. de 2027 e saldo estimado;
+     AC 16 = retorno de bens; AC 17 = drawback; AC 18 = Reporto; AC 19 = taxas na base da importação;
+     AC 20 e 21 = incorporação imobiliária/parcelamento do solo (alocação de créditos e recálculo);
+     AC 22 = automóveis PcD/TEA; AC 23 = seguros, receitas de ativos garantidores)
      e `legislacao/08-atos-tecnicos-conjuntos/`.
+   - **LC 242/2026** (efeitos em 1º/1/2027) alterou a LC 214 (arts. 10-A, 12 § 8º, 80 § 1º III, 170 § 2º,
+     170-A, 283, 284 e 287 — aviação, transporte internacional, resíduos sólidos). Enquanto o texto
+     consolidado da LC 214 trouxer só "(Vide Lei Complementar nº 242...)", leia a nova redação em
+     `legislacao/02-leis-complementares/lc-242-2026.md` (art. 3º).
    - Alíquota de referência da CBS 2027: `legislacao/13-senado-federal/resolucao-senado-61-2026.md`.
    - Imposto Seletivo 2027: `legislacao/02-leis-ordinarias/lei-15588-2026.md` (Capítulo IV, arts. 17
      a 34, e Anexos I a VI; efeitos a partir de 2/2/2027; incorporou a MP 1.399/2026) e ADCT, arts. 126

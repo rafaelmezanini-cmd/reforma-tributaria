@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-21. Total: 126 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-22. Total: 132 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -22,6 +22,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Lei Complementar nº 227, de 13/01/2026 — Comitê Gestor do IBS, processo administrativo do IBS, distribuição da arrecadação; altera a LC 214 (texto consolidado) | [lc-227-2026.md](legislacao/02-leis-complementares/lc-227-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-norma-pl.html) | Não consta revogação expressa |
 | Lei Complementar nº 235, de 27/08/2026 — Renúncias de receita (choque no mercado de energia); altera os arts. 82 e 174 da LC 214/2025 | [lc-235-2026.md](legislacao/02-leis-complementares/lc-235-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-235-27-agosto-2026-799870-norma-pl.html) | Não consta revogação expressa |
 | Lei Complementar nº 239, de 24/11/2026 — instrumentos de gestão fiscal; altera as LCs 200, 176, 235 e 224 (inclui compensação de créditos de PIS/Cofins com débitos da CBS e limite do regime do art. 106 da LC 214) | [lc-239-2026.md](legislacao/02-leis-complementares/lc-239-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-239-24-novembro-2026-800224-norma-pl.html) | Não consta revogação expressa |
+| Lei Complementar nº 242, de 18/12/2026 — tratamento tributário das receitas de Parcerias para o Desenvolvimento Produtivo (PDP) no SUS e dos recursos de fomento cultural; altera a LC 214/2025 | [lc-242-2026.md](legislacao/02-leis-complementares/lc-242-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-242-18-dezembro-2026-800535-norma-pl.html) | Não consta revogação expressa |
 
 ## Leis ordinárias (Imposto Seletivo 2027 — Lei 15.588/2026)
 
@@ -115,6 +116,11 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 16, de 15/12/2026 — Justificação do retorno de bens materiais ao País e prazo máximo de retorno de bens enviados em consignação (não incidência da CBS e do IBS) | [ato-conjunto-rfb-cgibs-16-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155211) | vigente |
 | Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026 — Dispensa de habilitação para a suspensão da CBS e do IBS no drawback-suspensão (arts. 161, § 19, II, dos regulamentos) | [ato-conjunto-rfb-cgibs-17-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155212) | vigente |
 | Ato Conjunto RFB/CGIBS nº 18, de 15/12/2026 — Autorização para transferir bens do Reporto antes de cinco anos (arts. 186, § 3º, dos regulamentos) | [ato-conjunto-rfb-cgibs-18-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-18-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155213) | vigente |
+| Ato Conjunto RFB/CGIBS nº 19, de 18/12/2026 — Componentes da base de cálculo da CBS e do IBS na importação de bens materiais (art. 80, caput, XIII, dos regulamentos) | [ato-conjunto-rfb-cgibs-19-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-19-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155278) |  |
+| Ato Conjunto RFB/CGIBS nº 20, de 18/12/2026 — Alocação de créditos da CBS e do IBS na incorporação imobiliária e no parcelamento do solo; vedação de créditos sobre contrapartidas do redutor de ajuste | [ato-conjunto-rfb-cgibs-20-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-20-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155276) |  |
+| Ato Conjunto RFB/CGIBS nº 21, de 18/12/2026 — Recálculo da CBS e do IBS na alienação de unidades de incorporação imobiliária ou parcelamento do solo quando o redutor de ajuste usou valor estimado | [ato-conjunto-rfb-cgibs-21-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-21-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155279) |  |
+| Ato Conjunto RFB/CGIBS nº 22, de 18/12/2026 — Laudo de avaliação da deficiência e do TEA e reconhecimento da redução a zero da CBS e do IBS na aquisição de automóveis | [ato-conjunto-rfb-cgibs-22-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-22-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155274) |  |
+| Ato Conjunto RFB/CGIBS nº 23, de 18/12/2026 — Base de cálculo da CBS e do IBS nos seguros de ramos elementares e de pessoas sem cobertura por sobrevivência (art. 319, § 5º, I, dos regulamentos) | [ato-conjunto-rfb-cgibs-23-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-23-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155277) |  |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 

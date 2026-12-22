@@ -1,7 +1,7 @@
 # Repositório de Legislação da Reforma Tributária — instruções para o Claude
 
 Este repositório reúne o **texto integral** da legislação da Reforma Tributária do consumo
-(EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, Lei 15.588/2026 (Imposto Seletivo), regulamentos da CBS e do IBS, atos do Comitê Gestor,
+(EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, LC 242/2026, Lei 15.588/2026 (Imposto Seletivo), regulamentos da CBS e do IBS, atos do Comitê Gestor,
 atos conjuntos RFB/CGIBS, resolução do Senado com a alíquota de referência, portarias etc.), convertido
 para Markdown e pesquisável. É atualizado por uma rotina diária (ver "Atualização" e `ATUALIZACOES.md`).
 
@@ -36,7 +36,17 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      nº 11 (valor de mercado de imóveis — redutor de ajuste), nº 13 (atualização pelo IPCA),
      nº 14 (fatores de redução/margens presumidas na importação de serviços financeiros) e
      **nº 15 (prazos de recolhimento da CBS e do IBS de janeiro a outubro de 2027 e saldo estimado)**,
-     nº 16 (retorno de bens ao País/consignação), nº 17 (drawback-suspensão) e nº 18 (transferência de bens do Reporto).
+     nº 16 (retorno de bens ao País/consignação), nº 17 (drawback-suspensão), nº 18 (transferência de bens do Reporto),
+     nº 19 (taxas que integram a base da CBS/IBS na importação de bens materiais), nº 20 (alocação de créditos na
+     incorporação imobiliária e no parcelamento do solo), nº 21 (recálculo quando o redutor de ajuste usou valor
+     estimado), nº 22 (laudo PcD/TEA e redução a zero na compra de automóveis) e nº 23 (seguros: receitas financeiras
+     de ativos garantidores de provisões técnicas na base de cálculo).
+   - **LC 242/2026** (efeitos em 1º/1/2027, art. 8º, II) alterou a LC 214: art. 10-A (alíquota da passagem aérea
+     fixada na emissão do bilhete), art. 12, § 8º, e art. 80, § 1º, III (transporte internacional de passageiros),
+     art. 170, § 2º (novos percentuais de crédito presumido de resíduos sólidos; CBS 9,5% a partir de 2027),
+     art. 170-A (diferimento para coletores incentivados), arts. 283, parágrafo único, 284 e 287 (aviação regional).
+     **Atenção:** em 22/12/2026 o texto consolidado da LC 214 na Câmara só trazia "(Vide Lei Complementar nº 242...)"
+     nesses pontos, sem a nova redação; leia a redação em `legislacao/02-leis-complementares/lc-242-2026.md` (art. 3º).
    - Compensação e uso de créditos da CBS → LC 214 (arts. 27, 45, 53 e 378), LC 239/2026, IN RFB 2.355/2026 e
      Parecer Cosit nº 23/2026 (pasta 10: débitos e créditos da CBS não se compensam com outros tributos federais).
    - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13).
@@ -52,7 +62,7 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
    (LC 214, art. 544; ADCT, arts. 124 a 138; Regulamento do IBS, art. 617; Regulamento da CBS, arts. finais).
    Na CF e no ADCT, o campo `atualizado_ate_ec` diz até qual emenda o texto da Câmara está consolidado
    (desde 18/12/2026, até a EC 143/2026); emendas posteriores a esse número ficam em arquivo próprio.
-6. **Hierarquia**: CF/ADCT (EC 132, EC 143) > Lei Complementar (LC 214, alterada pelas LC 227, 235 e 239) >
+6. **Hierarquia**: CF/ADCT (EC 132, EC 143) > Lei Complementar (LC 214, alterada pelas LC 227, 235, 239 e 242) >
    Lei ordinária (alíquotas do IS — Lei 15.588/2026) / Medida Provisória > Resolução do Senado (alíquotas de
    referência) / Decreto / Resolução CGIBS >
    Atos Conjuntos, Portarias, INs.
@@ -69,13 +79,13 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
 ```
 legislacao/
   01-constituicao/            CF/88 e ADCT atualizados (até a EC 143), EC 132/2023, EC 143/2026
-  02-leis-complementares/     LC 214/2025 (consolidada), LC 227/2026 (consolidada), LC 235/2026, LC 239/2026
+  02-leis-complementares/     LC 214/2025 (consolidada), LC 227/2026 (consolidada), LC 235/2026, LC 239/2026, LC 242/2026
   02-leis-ordinarias/         Lei 15.588/2026 (Imposto Seletivo 2027; texto original do Senado, com anexos e retificação)
   03-medidas-provisorias/     MP 1.399/2026 (Imposto Seletivo 2027; incorporada à Lei 15.588/2026)
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 14/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 18/2026
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 23/2026
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 17/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment)
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
@@ -105,7 +115,9 @@ python3 -I scripts/atualizar.py --so lc-214-2025   # só uma norma
 
 Para incluir uma norma nova, acrescente um item em `scripts/catalogo.json` (fontes: `camara`,
 `camara_cf`, `url_html`, `cgibs_pdf`, `receita`, `senado` (texto original do Senado, para normas que a
-Câmara ainda não indexou); atos da Receita aceitam `"retificacoes": [idAto]`) e
+Câmara ainda não indexou); atos da Receita aceitam `"retificacoes": [idAto]` e `"pdf_cgibs"` — se o
+visualizador da Receita estiver fora do ar, um ato novo entra provisoriamente com o texto do PDF do DOU publicado
+pelo CGIBS (`tipo_texto: "provisório..."`) e é substituído na próxima execução com a Receita no ar) e
 rode o script. Item analisado e deixado de fora: registre a chave em `scripts/ignorados.json`.
 Registre cada atualização em `ATUALIZACOES.md`. Hosts usados: www2.camara.leg.br,
 www.camara.leg.br, cgibs.gov.br, normas.receita.fazenda.gov.br, normasinternet2.receita.fazenda.gov.br,

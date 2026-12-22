@@ -29,6 +29,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -56,6 +57,11 @@ def baixar(url, data=None, headers=None, tentativas=4, timeout=180):
             req = urllib.request.Request(url, data=data, headers=h)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
+        except urllib.error.HTTPError as e:
+            ult = e
+            if e.code in (403, 404, 410):  # bloqueio ou inexistente: repetir não adianta
+                break
+            time.sleep(2 * (i + 1))
         except Exception as e:  # noqa: BLE001
             ult = e
             time.sleep(2 * (i + 1))
@@ -415,17 +421,40 @@ def anexo_binario(info, id_ato, id_seg):
     return aviso + f" (tipo {info.get('idTipoArquivo')})"
 
 
+RECEITA_FALHAS_SEGUIDAS = 0  # se o visualizador da Receita estiver bloqueando, para de insistir
+
+
+def receita_fora(item):
+    """True se o ato não pôde ser obtido no visualizador da Receita (guarda o resultado para reuso)."""
+    try:
+        RECEITA_CACHE[item["idAto"]] = receita_md(item["idAto"])
+        return False
+    except Exception:  # noqa: BLE001
+        return True
+
+
+RECEITA_CACHE = {}
+
+
 def receita_md(id_ato):
-    dados = None
+    global RECEITA_FALHAS_SEGUIDAS
+    if RECEITA_FALHAS_SEGUIDAS >= 3:
+        raise RuntimeError("visualizador da Receita indisponível nesta execução (3 falhas seguidas); texto anterior preservado")
+    dados, erro = None, None
     for visao in ("vigente", "multivigente", "original"):
         try:
-            dados = json.loads(baixar(RECEITA_API.format(id=id_ato, visao=visao)))
+            dados = json.loads(baixar(RECEITA_API.format(id=id_ato, visao=visao), tentativas=2))
             if dados.get("outrosSegmentos") or dados.get("ementas"):
                 break
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            erro = e
+            if "HTTP Error 403" in str(e):  # bloqueio do servidor: as outras visões também falham
+                break
             continue
     if not dados:
-        raise RuntimeError(f"ato {id_ato} indisponível na Receita")
+        RECEITA_FALHAS_SEGUIDAS += 1
+        raise RuntimeError(f"ato {id_ato} indisponível na Receita ({erro})")
+    RECEITA_FALHAS_SEGUIDAS = 0
     try:
         from markdownify import markdownify as mdf
     except Exception:  # noqa: BLE001
@@ -575,8 +604,18 @@ def processar(item):
         if len(md) < 400:
             md += "\n\n[ATENÇÃO: PDF digitalizado ou sem texto extraível — consultar o original.]\n"
         extra = {"url_fonte": item["url"], "arquivo_original": os.path.relpath(cam, ROOT)}
+    elif fonte == "receita" and not os.path.exists(destino) and item.get("pdf_cgibs") and receita_fora(item):
+        # Norma nova, mas o visualizador da Receita está fora do ar: usa provisoriamente o PDF do DOU
+        # publicado pelo CGIBS. Na próxima execução com a Receita no ar, o texto é substituído.
+        nome = os.path.basename(urllib.parse.urlparse(item["pdf_cgibs"]).path)
+        cam = os.path.join(DIR_ORIG, "cgibs", nome)
+        salvar(cam, baixar(item["pdf_cgibs"]))
+        md = pdf_para_md(cam)
+        extra = {"url_fonte": RECEITA_VIEW.format(id=item["idAto"]), "id_ato_receita": item["idAto"],
+                 "pdf_cgibs": item["pdf_cgibs"],
+                 "tipo_texto": "provisório: extraído do PDF do DOU publicado pelo CGIBS (a Receita estava indisponível)"}
     elif fonte == "receita":
-        md, meta, dados = receita_md(item["idAto"])
+        md, meta, dados = RECEITA_CACHE.pop(item["idAto"], None) or receita_md(item["idAto"])
         salvar(os.path.join(DIR_ORIG, "receita", f"{item['id']}.json"), json.dumps(dados, ensure_ascii=False))
         for id_ret in item.get("retificacoes") or []:
             try:

@@ -19,12 +19,13 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 | LC 227/2026 (consolidada) | Comitê Gestor do IBS, processo administrativo do IBS, distribuição da arrecadação; altera a LC 214 |
 | LC 235/2026 | Altera os arts. 82 e 174 da LC 214 |
 | LC 239/2026 | Gestão fiscal; compensação de créditos de PIS/Cofins com débitos da CBS; limite do regime do art. 106 da LC 214 |
+| LC 242/2026 | Altera a LC 214 a partir de 2027: alíquota da passagem aérea na emissão do bilhete (art. 10-A), transporte internacional de passageiros, crédito presumido e diferimento de resíduos sólidos (arts. 170 e 170-A), aviação regional; também PDP/SUS e fomento cultural |
 | Lei 15.588/2026 | Imposto Seletivo: Regime de Implementação Gradual (Cap. IV e Anexos I a VI; efeitos a partir de 2/2/2027); também CIDE-Digital e CSLL dos bancos |
 | MP 1.399/2026 | Alíquotas do Imposto Seletivo para 2027 (conteúdo incorporado à Lei 15.588/2026) |
 | Decreto 12.955/2026 (consolidado) | Regulamento da CBS (alterado pelos Decretos 13.075, 13.133 e 13.194/2026) |
 | Resolução CGIBS 6/2026 | Regulamento do IBS (alterado pelas Resoluções CGIBS 13/2026 e 23/2026) |
 | Resolução do Senado 61/2026 | Alíquota de referência da CBS para 2027 (10,5%) e redutor das compras governamentais |
-| Atos Conjuntos RFB/CGIBS 1/2025 a 18/2026 | Obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA, serviços financeiros importados, prazos de recolhimento em 2027, retorno de bens, drawback, Reporto |
+| Atos Conjuntos RFB/CGIBS 1/2025 a 23/2026 | Obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA, serviços financeiros importados, prazos de recolhimento em 2027, retorno de bens, drawback, Reporto, base na importação, incorporação imobiliária (créditos e recálculo), automóveis PcD/TEA, seguros |
 | Atos Técnicos Conjuntos 1 a 17/2026 | Notas técnicas dos DF-e, split payment, DeRE, Duimp, NFS-e etc. |
 | Portarias MF/CGIBS, MF, RFB; Resoluções CGSN | Metodologia de alíquotas, CBS sobre combustíveis, percentuais de crédito presumido em 2027, piloto RTC-CBS, Simples Nacional |
 | INs, ADIs e Parecer Cosit da Receita | Restituição/compensação da CBS (IN 2.355), crédito presumido do Simples (ADI 10), compensação só entre débitos e créditos da CBS (Parecer Cosit 23) |

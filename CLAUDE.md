@@ -84,12 +84,13 @@ legislacao/
   03-medidas-provisorias/     MP 1.399/2026 (Imposto Seletivo 2027; incorporada à Lei 15.588/2026)
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
-  06-cgibs-portarias/         Portarias CGIBS nº 1 a 14/2026
+  06-cgibs-portarias/         Portarias CGIBS nº 1 a 15/2026
   07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 23/2026
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 17/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment)
   09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
-  11-simples-nacional/        Resoluções CGSN (opção pelo regime regular do IBS/CBS)
+  11-simples-nacional/        Resoluções CGSN 186, 190, 192, 194, 196 e 199/2026 (opção pelo regime regular do IBS/CBS;
+                              IBS/CBS no PGDAS-D e na apuração assistida; tabelas de 2027-2028 e de 2029)
   12-guias-orientativos/      Guia do CGIBS (não normativo)
   13-senado-federal/          Resolução do Senado nº 61/2026 (alíquota de referência da CBS para 2027)
   90-correlatas/              LC 123/2006, LC 225/2026, LC 236/2026, Lei 15.270/2025 (IR)

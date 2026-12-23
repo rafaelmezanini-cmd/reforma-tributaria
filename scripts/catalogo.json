@@ -387,6 +387,13 @@
    "url": "https://cgibs.gov.br/upload/arquivos/202612/01174345-portaria-14-2026-sigef.pdf"
   },
   {
+   "id": "portaria-cgibs-15-2026",
+   "titulo": "Portaria CGIBS nº 15/2026 — Comissão de Ética",
+   "categoria": "06-cgibs-portarias",
+   "fonte": "cgibs_pdf",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf"
+  },
+  {
    "id": "ato-conjunto-rfb-cgibs-01-2025",
    "titulo": "Ato Conjunto RFB/CGIBS nº 1, de 22/12/2025 — Obrigações acessórias do IBS e da CBS em 2026",
    "categoria": "07-atos-conjuntos-rfb-cgibs",
@@ -937,6 +944,13 @@
    "categoria": "11-simples-nacional",
    "fonte": "receita",
    "idAto": 154694
+  },
+  {
+   "id": "resolucao-cgsn-199-2026",
+   "titulo": "Resolução CGSN nº 199/2026 — Altera as Resoluções CGSN 140/2018 e 196/2026",
+   "categoria": "11-simples-nacional",
+   "fonte": "receita",
+   "idAto": 155314
   },
   {
    "id": "guia-cgibs-impactos-administrativos",

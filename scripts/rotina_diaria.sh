@@ -24,7 +24,7 @@ echo "== Descoberta de atos novos ($HOJE)" | tee -a "$LOG"
 python3 -I scripts/atualizar.py --descobrir 2>&1 | tee -a "$LOG"
 
 echo "== Atualização do catálogo" | tee -a "$LOG"
-python3 -I scripts/atualizar.py > dist/atualizar-$HOJE.log 2>&1
+python3 -I -u scripts/atualizar.py > dist/atualizar-$HOJE.log 2>&1
 STATUS=$?
 grep -E "NOVO/ALTERADO|FALHA|falhas|alterado:" "dist/atualizar-$HOJE.log" | tee -a "$LOG"
 

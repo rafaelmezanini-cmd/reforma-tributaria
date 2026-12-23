@@ -3,6 +3,23 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-23
+
+Rotina diária: 2 normas novas (o catálogo passou de 132 para 134).
+
+**Resolução CGSN nº 199, de 18/12/2026** (DOU de 22/12/2026, edição extra). Produz efeitos a partir de 1º/1/2027 (art. 5º).
+- Altera a Resolução CGSN 140/2018:
+  - **art. 45-B, §§ 1º e 2º** — recolhimento de IBS/CBS informado no PGDAS-D para dedução: a confissão de dívida corresponde aos valores apurados antes da dedução, e o valor é informado no período da operação;
+  - **art. 144-H (novo)** — em 2027, contribuinte desenquadrado do Simei ou com opção efetivada retroativamente usa a 1ª faixa dos Anexos (e fator "r" de 0,28) até formar a RBT12 e a FS12, com ajuste posterior;
+  - **art. 144-I (novo)** — a ME/EPP deve ajustar as apurações assistidas da CBS e do IBS quando o documento fiscal faltar ou trouxer informação ausente, incorreta ou divergente;
+  - **art. 144-J (novo)** — a autenticação gov.br só será exigida a partir de 5/4/2027.
+- Dá nova redação à tabela do Anexo I (comércio) a partir de 2029 e ao Anexo V (serviços com fator "r" abaixo de 28%) para 2027–2028, com a partilha da CBS e do IBS.
+- Revoga alterações feitas pela Resolução CGSN 196/2026 (art. 4º).
+
+**Portaria CGIBS nº 15, de 22/12/2026** — designa os membros da Comissão de Ética do CGIBS (mandato até 31/3/2027). É ato administrativo, incluído para manter completa a série de portarias.
+
+**Atos Conjuntos RFB/CGIBS nº 19 a 23/2026** — o visualizador da Receita voltou ao ar. O texto provisório, tirado do PDF do DOU, foi substituído pelo texto oficial da Receita (DOU de 21/12/2026, seção 1-A). O conteúdo não mudou.
+
 ## 2026-12-22
 
 Rotina diária: 6 normas novas (o catálogo passou de 126 para 132).

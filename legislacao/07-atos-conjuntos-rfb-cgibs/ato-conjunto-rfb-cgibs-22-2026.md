@@ -5,43 +5,45 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155274"
 id_ato_receita: 155274
+epigrafe: "Ato Conjunto RFB / CGIBS nº 22, de 18 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 21/12/2026, seção 1-A, página 2"
+vigente: true
+visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf"
-tipo_texto: "provisório: extraído do PDF do DOU publicado pelo CGIBS (a Receita estava indisponível)"
-baixado_em: "2026-12-22"
+baixado_em: "2026-12-23"
 ---
 
-ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026
-Dispõe sobre o laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do espectro autista e sobre o reconhecimento do direito às reduções a zero das alíquotas da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na aquisição de automóveis.
+# Ato Conjunto RFB / CGIBS nº 22, de 18 de dezembro de 2026
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
-GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 151, § 1º, e 153 da Lei Complementar nº 214, de 16 de janeiro de 2025, nos arts. 227, § 1º, e 229 do Decreto nº 12.955, de 29 de abril de 2026, e nos arts. 227, § 1º, e 229 da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+*Publicado(a) no DOU de 21/12/2026, seção 1-A, página 2*
 
-RESOLVEM:
+> Dispõe sobre o laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do espectro autista e sobre o reconhecimento do direito às reduções a zero das alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS na aquisição de automóveis.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 151, § 1º, e 153 da Lei Complementar nº 214, de 16 de janeiro de 2025, nos arts. 227, § 1º, e 229 do Decreto nº 12.955, de 29 de abril de 2026, e nos arts. 227, § 1º, e 229 da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 Art. 1º Este Ato Conjunto disciplina:
 
 I - o modelo e os requisitos do laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do espectro autista, de que tratam os arts. 227, § 1º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
 
-II - os procedimentos para requerimento e reconhecimento do direito às reduções de alíquotas da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na aquisição de automóveis de passageiros, de que tratam os arts. 229 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+II - os procedimentos para requerimento e reconhecimento do direito às reduções de alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS na aquisição de automóveis de passageiros, de que tratam os arts. 229 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
-Art. 2º A comprovação da deficiência física, visual, auditiva ou mental, ou da condição de pessoa com transtorno do espectro autista, será realizada mediante apresentação de laudo de avaliação emitido conforme os modelos disponibilizados no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços — CGIBS e da Secretaria Especial da Receita Federal do Brasil — RFB.
+Art. 2º A comprovação da deficiência física, visual, auditiva ou mental, ou da condição de pessoa com transtorno do espectro autista, será realizada mediante apresentação de laudo de avaliação emitido conforme os modelos disponibilizados no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS e da Secretaria Especial da Receita Federal do Brasil - RFB.
 
 § 1º O laudo de avaliação de que trata o caput deverá ser emitido:
-1 de 3
 
 I - por fornecedor de serviço público de saúde;
 
-II - por fornecedor de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde – SUS; ou
+II - por fornecedor de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde - SUS; ou
 
-III - pelo Departamento de Trânsito – Detran ou por suas clínicas credenciadas.
+III - pelo Departamento de Trânsito - Detran ou por suas clínicas credenciadas.
 
 § 2º Os modelos de laudo de avaliação de que trata o caput contemplarão, obrigatoriamente, campos para o preenchimento das seguintes informações:
 
-I - nome completo e número de inscrição no Cadastro de Pessoas Físicas – CPF do interessado;
+I - nome completo e número de inscrição no Cadastro de Pessoas Físicas - CPF do interessado;
 
-II - identificação do estabelecimento emissor mediante inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ e, quando se tratar de estabelecimento de saúde, no Cadastro Nacional de Estabelecimentos de Saúde – CNES;
+II - identificação do estabelecimento emissor mediante inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ e, quando se tratar de estabelecimento de saúde, no Cadastro Nacional de Estabelecimentos de Saúde - CNES;
 
-III - descrição clínica da deficiência ou condição e a classificação diagnóstica correspondente, inclusive códigos da Classificação Internacional de Doenças – CID-10 ou CID-11, quando aplicáveis;
+III - descrição clínica da deficiência ou condição e a classificação diagnóstica correspondente, inclusive códigos da Classificação Internacional de Doenças - CID-10 ou CID-11, quando aplicáveis;
 
 IV - indicação expressa quanto ao caráter permanente ou temporário da deficiência; e
 
@@ -57,8 +59,7 @@ II - com caráter temporário, deverão conter a data de validade.
 
 Art. 3º O requerimento para reconhecimento do direito às reduções de alíquotas da CBS e do IBS será formalizado pelo interessado por meio de sistema eletrônico, que atenderá à administração tributária estadual ou distrital de domicílio do requerente e à Secretaria Especial da Receita Federal do Brasil, instruído:
 
-I - com documentação comprobatória do atendimento aos requisitos previstos nos arts.
-225, caput, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; ou
+I - com documentação comprobatória do atendimento aos requisitos previstos nos arts. 225, caput, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; ou
 
 II - com o laudo de avaliação de que trata o art. 2º e demais documentos comprobatórios do atendimento aos requisitos, nas hipóteses previstas nos arts. 225, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
@@ -67,8 +68,6 @@ II - com o laudo de avaliação de que trata o art. 2º e demais documentos comp
 § 2º O compartilhamento de que trata o § 1º ocorrerá de forma imediata e contínua, incluindo as informações relativas aos requerimentos, às decisões e às autorizações emitidas.
 
 Art. 4º Reconhecido o direito, a administração tributária estadual ou distrital de domicílio do requerente e a Secretaria Especial da Receita Federal do Brasil emitirão autorização eletrônica para aquisição do veículo.
-
-2 de 3
 
 § 1º Na ausência de manifestação expressa, o reconhecimento do direito pela administração tributária estadual ou distrital do domicílio do requerente será efetivado tacitamente, em relação ao IBS, no prazo de dez dias úteis contados da decisão favorável em relação à CBS.
 
@@ -80,22 +79,14 @@ Art. 4º Reconhecido o direito, a administração tributária estadual ou distri
 
 Art. 5º A Secretaria Especial da Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços, no âmbito de suas competências, poderão editar atos complementares necessários à execução deste Ato Conjunto.
 
-Art. 6º Os requerimentos admitidos para reconhecimento do direito à isenção do Imposto sobre Produtos Industrializados – IPI, pendentes de análise em 31 de dezembro de 2026, serão convertidos em requerimento para reconhecimento do direito às reduções de alíquotas da CBS e do IBS.
+Art. 6º Os requerimentos admitidos para reconhecimento do direito à isenção do Imposto sobre Produtos Industrializados - IPI, pendentes de análise em 31 de dezembro de 2026, serão convertidos em requerimento para reconhecimento do direito às reduções de alíquotas da CBS e do IBS.
 
-Art. 7º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços — CGIBS, produzindo efeitos até 31 de dezembro de 2027.
-
-FLAVIO CESAR Assinado de forma digital por FLAVIO
-MENDES DE
-CESAR MENDES DE
-OLIVEIRA:3905 OLIVEIRA:39055043168
-Dados: 2026.12.18 15:53:32 -04'00' 5043168 Assinatura digital
-
-Assinatura digital
+Art. 7º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, produzindo efeitos até 31 de dezembro de 2027.
 
 ROBINSON SAKIYAMA BARREIRINHAS
+
 Secretário Especial da Receita Federal do Brasil
 
 FLÁVIO CESAR MENDES DE OLIVEIRA
-Presidente do Comitê Gestor do Imposto sobre Bens e Serviços
 
-3 de 3
+Presidente do Comitê Gestor do Imposto sobre Bens e Serviços

@@ -5,23 +5,27 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155279"
 id_ato_receita: 155279
+epigrafe: "Ato Conjunto RFB / CGIBS nº 21, de 18 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 21/12/2026, seção 1-A, página 1"
+vigente: true
+visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf"
-tipo_texto: "provisório: extraído do PDF do DOU publicado pelo CGIBS (a Receita estava indisponível)"
-baixado_em: "2026-12-22"
+baixado_em: "2026-12-23"
 ---
 
-ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026
-Dispõe sobre o procedimento de recálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas.
+# Ato Conjunto RFB / CGIBS nº 21, de 18 de dezembro de 2026
 
-O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
-GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 375 e 375-A do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+*Publicado(a) no DOU de 21/12/2026, seção 1-A, página 1*
 
-RESOLVEM:
+> Dispõe sobre o procedimento de recálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 375 e 375-A do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
 #### CAPÍTULO I
+
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1º Este Ato Conjunto disciplina o procedimento para o recálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas, relativamente:
+Art. 1º Este Ato Conjunto disciplina o procedimento para o recálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas, relativamente:
 
 I - às contrapartidas de ordem urbanística e ambiental:
 
@@ -31,8 +35,6 @@ b) cujo pagamento ainda não tiver ocorrido; e
 
 II - ao valor de aquisição do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, quando correspondente a percentual do valor de venda das unidades imobiliárias resultantes do processo de incorporação imobiliária ou de parcelamento do solo.
 
-1 de 5
-
 Parágrafo único. O recálculo relativo à estimativa prevista no inciso II do caput deste artigo aplica-se às aquisições de imóveis realizadas por contribuinte sujeito ao regime regular da CBS e do IBS:
 
 I - até 31 de dezembro de 2026, independentemente de o alienante estar sujeito a esse regime, quando o valor de aquisição utilizado para compor o redutor de ajuste ainda não estiver definitivamente determinado nessa data por depender das vendas ou dos recebimentos futuros relativos às unidades imobiliárias resultantes do empreendimento; e
@@ -41,7 +43,7 @@ II - a partir de 1º de janeiro de 2027, de alienante que não seja contribuinte
 
 Art. 2º O recálculo da CBS e do IBS de que trata este Ato Conjunto será realizado pelo contribuinte nas seguintes ocasiões:
 
-I - até o último dia útil do mês seguinte ao da conclusão da obra, caracterizada pela emissão do “habite-se”, do termo de verificação de obra ou de documento equivalente, com relação às estimativas previstas no art. 1º, caput, incisos I e II; e
+I - até o último dia útil do mês seguinte ao da conclusão da obra, caracterizada pela emissão do "habite-se", do termo de verificação de obra ou de documento equivalente, com relação às estimativas previstas no art. 1º, caput, incisos I e II; e
 
 II - anualmente, até o último dia útil do mês de dezembro de cada exercício, a partir do ano seguinte ao do recálculo previsto no inciso I do caput deste artigo, com relação à estimativa prevista no art. 1º, caput, inciso II.
 
@@ -52,6 +54,7 @@ Art. 3º O recálculo da CBS e do IBS de que trata o art. 2º não altera o valo
 Parágrafo único. As diferenças de CBS e de IBS apuradas no recálculo serão objeto de recolhimento complementar, de apropriação como crédito ou de restituição, conforme o caso, na forma dos arts. 4º e 6º.
 
 #### CAPÍTULO II
+
 DO RECÁLCULO NA CONCLUSÃO DA OBRA
 
 Art. 4º No recálculo relativo à conclusão da obra previsto no art. 2º, caput, inciso I:
@@ -64,7 +67,7 @@ b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreen
 
 II - os valores recolhidos a maior poderão ser apropriados como crédito de CBS e de IBS ou restituídos:
 
-a) caso o valor estimado seja inferior ao efetivamente incorrido, com relação às contrapartidas de ordem urbanística e ambiental; ou 2 de 5
+a) caso o valor estimado seja inferior ao efetivamente incorrido, com relação às contrapartidas de ordem urbanística e ambiental; ou
 
 b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja inferior ao decorrente da aplicação do percentual de que trata o art. 1º, caput, inciso II, sobre essas parcelas.
 
@@ -72,9 +75,10 @@ b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreen
 
 § 2º Caso a contrapartida tenha sido substituída ou convertida em outra obrigação urbanística ou ambiental, devidamente formalizada perante o órgão público competente, os valores efetivamente incorridos com a execução da obrigação substituta até a conclusão da obra serão considerados no recálculo.
 
-Art. 5º O recálculo relativo à conclusão da obra será realizado somente por ocasião da entrega final do empreendimento de incorporação ou parcelamento do solo, não se aplicando à hipótese de emissão de “habite-se”, de termo de verificação de obra ou de documento equivalente relativos à entrega parcial.
+Art. 5º O recálculo relativo à conclusão da obra será realizado somente por ocasião da entrega final do empreendimento de incorporação ou parcelamento do solo, não se aplicando à hipótese de emissão de "habite-se", de termo de verificação de obra ou de documento equivalente relativos à entrega parcial.
 
 #### CAPÍTULO III
+
 DO RECÁLCULO ANUAL
 
 Art. 6º O recálculo previsto no art. 2º, caput, inciso II, aplica-se à CBS e ao IBS incidentes sobre as parcelas da alienação das unidades imobiliárias pagas após a data de conclusão da obra, até a apuração do valor efetivamente incorrido na aquisição do imóvel de que trata o art. 1º, caput, inciso II, observando-se o seguinte:
@@ -84,23 +88,21 @@ I - caso o valor estimado do imóvel sobre o qual está sendo realizado o empree
 II - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja inferior ao decorrente da aplicação do percentual de que trata o art. 1º, caput, inciso II, sobre essas parcelas, o valor recolhido a maior poderá ser apropriado como crédito de CBS e de IBS ou restituído.
 
 #### CAPÍTULO IV
+
 DA ATUALIZAÇÃO E DOS ACRÉSCIMOS MORATÓRIOS
 
-Art. 7º Para fins do disposto nos arts. 4º e 6º, deverão ser atualizados pelo Índice Nacional de Preços ao Consumidor Amplo – IPCA até o mês anterior ao do recálculo:
+Art. 7º Para fins do disposto nos arts. 4º e 6º, deverão ser atualizados pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA até o mês anterior ao do recálculo:
 
 I - os valores das estimativas previstas no art. 1º, caput, incisos I e II, a partir do mês seguinte ao da formação do redutor de ajuste do qual fazem parte;
 
 II - os gastos com bens e serviços incorridos na execução das contrapartidas, a partir do mês subsequente ao da realização do gasto; e
 
-3 de 5
-
 III - os valores decorrentes da aplicação dos percentuais do valor de venda das unidades imobiliárias, a partir do mês subsequente ao da alienação de cada unidade.
 
-Art. 8º O pagamento das diferenças de tributo previstas no art. 4º, caput, inciso I, e no art.
-6º, caput, inciso I, após a data do vencimento, será efetuado com os acréscimos de que tratam os arts.
-27, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 8º O pagamento das diferenças de tributo previstas no art. 4º, caput, inciso I, e no art. 6º, caput, inciso I, após a data do vencimento, será efetuado com os acréscimos de que tratam os arts. 27, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 #### CAPÍTULO V
+
 DA OPERACIONALIZAÇÃO E COMPROVAÇÃO DOS AJUSTES
 
 Art. 9º Para fins do disposto nos arts. 4º e 6º, observados os prazos previstos no art. 2º, o contribuinte deverá emitir os documentos fiscais nos termos do art. 195 do Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026.
@@ -124,33 +126,21 @@ V - a documentação relativa à aquisição do imóvel sobre o qual está sendo
 VI - outra documentação idônea correspondente.
 
 #### CAPÍTULO VI
+
 DAS DISPOSIÇÕES GERAIS E FINAIS
 
 Art. 12. A produção de efeitos do disposto no art. 4º, caput, inciso II, e no art. 6º, caput, inciso II, fica condicionada ao cumprimento do requisito estabelecido nos arts. 38, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, cuja verificação pelas administrações tributárias poderá ocorrer em momento posterior.
 
 Art. 13. É vedada a apropriação de créditos de CBS e de IBS sobre os bens e serviços adquiridos para a realização das contrapartidas de que trata o art. 1º, caput, inciso I, que tenham sido incluídas no valor inicial do redutor de ajuste.
-4 de 5
 
 Parágrafo único. O disposto no caput não se aplica aos gastos incorridos com bens e serviços adquiridos para a realização das contrapartidas após o recálculo de que trata o art. 2º, caput, inciso I, com relação aos quais ficam asseguradas a apropriação e a utilização dos créditos correspondentes de CBS e de IBS, nos termos dos arts. 375-A, § 6º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 Art. 14. Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
 
-FLAVIO CESAR Assinado de forma digital por FLAVIO
-MENDES DE
-CESAR MENDES DE
-OLIVEIRA:39055 OLIVEIRA:39055043168
-Dados: 2026.12.18 043168 15:52:46 -04'00'
-
-Assinatura digital
-
-Assinatura digital
-
 ROBINSON SAKIYAMA BARREIRINHAS
-
-FLAVIO CESAR MENDES DE OLIVEIRA
 
 Secretário Especial da Receita Federal do Brasil
 
-Presidente do Comitê Gestor do Imposto sobre Bens e Serviços
+FLAVIO CESAR MENDES DE OLIVEIRA
 
-5 de 5
+Presidente do Comitê Gestor do Imposto sobre Bens e Serviços

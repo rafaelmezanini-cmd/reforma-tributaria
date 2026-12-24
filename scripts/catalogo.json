@@ -581,6 +581,38 @@
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf"
   },
   {
+   "id": "ato-conjunto-rfb-cgibs-24-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 24, de 22/12/2026 — Habilitação para suspensão da CBS e do IBS no fornecimento a empresa comercial exportadora e de produtos agropecuários in natura para industrialização destinada à exportação",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155341,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-25-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026 — Limites e parâmetros percentuais sobre o valor de referência de imóveis para o valor de mercado na locação, cessão, arrendamento e direitos reais não onerosos ou abaixo do mercado",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155344,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-26-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 26, de 22/12/2026 — Suspensão da CBS e do IBS na aquisição de hidrocarbonetos líquidos não combustíveis e gás natural, inclusive nafta, por centrais petroquímicas",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155342,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-27-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026 — Altera o Ato Conjunto RFB/CGIBS nº 4/2026 (datas de início da obrigatoriedade dos documentos fiscais eletrônicos)",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155343,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+  },
+  {
    "id": "ato-tecnico-conjunto-01-2026",
    "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 1/2026 — Ratificação das Notas Técnicas dos DF-e",
    "categoria": "08-atos-tecnicos-conjuntos",
@@ -789,6 +821,13 @@
    "categoria": "09-ministerio-da-fazenda",
    "fonte": "receita",
    "idAto": 155225
+  },
+  {
+   "id": "portaria-conjunta-stn-rfb-18-2026",
+   "titulo": "Portaria Conjunta STN/RFB nº 18, de 21/12/2026 — Pré-autorização de pagamentos no Siafi no âmbito da reforma tributária do consumo",
+   "categoria": "09-ministerio-da-fazenda",
+   "fonte": "receita",
+   "idAto": 155339
   },
   {
    "id": "portaria-rfb-763-2026",

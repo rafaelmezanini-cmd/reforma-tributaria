@@ -32,7 +32,9 @@ skill, quando instalada como pacote): `INDICE.md`, `SUMARIO.md` e a pasta `legis
      financeiros; AC 15 = prazos de recolhimento da CBS/IBS de jan. a out. de 2027 e saldo estimado;
      AC 16 = retorno de bens; AC 17 = drawback; AC 18 = Reporto; AC 19 = taxas na base da importação;
      AC 20 e 21 = incorporação imobiliária/parcelamento do solo (alocação de créditos e recálculo);
-     AC 22 = automóveis PcD/TEA; AC 23 = seguros, receitas de ativos garantidores)
+     AC 22 = automóveis PcD/TEA; AC 23 = seguros, receitas de ativos garantidores; AC 24 = habilitação
+     para suspensão na exportação indireta; AC 25 = valor de mercado de imóveis; AC 26 = suspensão para
+     centrais petroquímicas; AC 27 = altera o AC 4, datas de emissão dos DF-e em 1º/3/2027)
      e `legislacao/08-atos-tecnicos-conjuntos/`.
    - **LC 242/2026** (efeitos em 1º/1/2027) alterou a LC 214 (arts. 10-A, 12 § 8º, 80 § 1º III, 170 § 2º,
      170-A, 283, 284 e 287 — aviação, transporte internacional, resíduos sólidos). Enquanto o texto

@@ -105,11 +105,15 @@ NIVEL = {"LIVRO": "##", "TÍTULO": "###", "TITULO": "###", "CAPÍTULO": "####", 
 
 def marcar_titulos(linhas):
     """Transforma LIVRO/TÍTULO/CAPÍTULO/Seção/Anexo em cabeçalhos Markdown (facilita navegação e busca)."""
-    out = []
+    out, bloco = [], False
     for ln in linhas:
+        if ln.startswith("```"):  # não mexe no interior de blocos de código (tabelas com leiaute preservado)
+            bloco = not bloco
+            out.append(ln)
+            continue
         s = ln.strip().strip("*").strip()
         m = RE_TITULO.match(s)
-        if m and len(s) < 220 and not s.endswith(";") and "......" not in s:
+        if m and not bloco and len(s) < 220 and not s.endswith(";") and "......" not in s:
             chave = m.group(1).upper().replace("Ç", "C").replace("Ã", "A").replace("Í", "I")
             chave = {"TITULO": "TITULO", "CAPITULO": "CAPITULO", "SECAO": "SECAO", "SUBSECAO": "SUBSECAO"}.get(chave, chave)
             nivel = {"LIVRO": "##", "TITULO": "###", "CAPITULO": "####", "SECAO": "#####",
@@ -128,6 +132,9 @@ def limpar_md(md):
             continue
         # recuo feito com espaços não separáveis (comum nas páginas da Câmara) atrapalha buscas como "^Art\. 1º"
         ln = re.sub(r"^[ \u00a0]*\u00a0[ \u00a0]*(?=\S)", "", ln)
+        # "Art.3ºA fruição" / "§ 3ºA nova" (espaços perdidos na fonte) -> "Art. 3º A fruição", para a busca "^Art\. 3º"
+        ln = re.sub(r"^Art\.(?=\d)", "Art. ", ln)
+        ln = re.sub(r"^((?:Art\.|§) \d+º)(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ](?:[a-zà-ü]| ))", r"\1 ", ln)  # não toca "§ 1ºA." (= § 1º-A)
         linhas.append(ln.rstrip())
     md = "\n".join(marcar_titulos(linhas))
     md = re.sub(r"\n{3,}", "\n\n", md)
@@ -373,6 +380,21 @@ def refluir(txt):
 
 
 # ----------------------------------------------------------------------------- Receita Federal
+def pdf_anexo_md(cam):
+    """Anexo em PDF da Receita. Se for basicamente uma tabela (muitas linhas curtas, uma célula por linha
+    no texto corrido), guarda o leiaute do pdftotext num bloco de texto, preservando as colunas;
+    senão, converte como texto normativo (pdf_para_md)."""
+    corrido = subprocess.run(["pdftotext", cam, "-"], capture_output=True, text=True).stdout
+    linhas = [l.strip() for l in corrido.splitlines() if l.strip()]
+    curtas = sum(1 for l in linhas if len(l) < 25)
+    if len(linhas) >= 20 and curtas / len(linhas) > 0.6:
+        lay = subprocess.run(["pdftotext", "-layout", cam, "-"], capture_output=True, text=True).stdout
+        lay = "\n".join(l.rstrip() for l in lay.replace("\f", "\n").splitlines())
+        lay = re.sub(r"\n{3,}", "\n\n", lay).strip("\n")
+        return "```text\n" + lay + "\n```"
+    return pdf_para_md(cam)
+
+
 def anexo_binario(info, id_ato, id_seg):
     """Converte anexos embutidos (base64) da API da Receita: HTML -> Markdown, PDF -> texto."""
     import base64
@@ -399,7 +421,7 @@ def anexo_binario(info, id_ato, id_seg):
     rotulo = f"**[{nome}]**\n\n" if nome else ""
     if raw[:4] == b"%PDF":
         salvar(base + ".pdf", raw)
-        return rotulo + pdf_para_md(base + ".pdf")
+        return rotulo + pdf_anexo_md(base + ".pdf")
     if raw[:2] == b"PK" and nome.lower().endswith((".docx", ".odt")):
         ext = os.path.splitext(nome)[1].lower()
         salvar(base + ext, raw)

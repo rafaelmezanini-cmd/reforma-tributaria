@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 03/08/2026, seção 1-A, página 3"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202608/01153321-am-ato-tecnico-conjunto-rfb-e-cgibs-ratificacao-nts-dfes-revisao-assinado.pdf"
-baixado_em: "2026-12-17"
+baixado_em: "2026-12-24"
 ---
 
 # Ato Técnico Conjunto Sufis / CGIBS nº 1, de 31 de julho de 2026
@@ -21,7 +21,7 @@ baixado_em: "2026-12-17"
 
 A SUBSECRETÁRIA DE FISCALIZAÇÃO DA RECEITA FEDERAL DO BRASIL e o DIRETOR EXECUTIVO DO COMITÊ GESTOR DO IBS, no uso das atribuições que lhes conferem, respectivamente, o art. 357, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de 2026, com fundamento no disposto nos arts. 112, caput, 126 e 151 do Decreto nº 12.955, de 29 de abril de 2026, e nos arts. 112, caput, 126 e 151 da Resolução CGIBS nº 6, de 30 de abril de 2026, e tendo em vista o teor do e-processo nº 10265.300933/2026-94, resolvem:
 
-Art.1º Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à CBS e ao IBS, referente:
+Art. 1º Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à CBS e ao IBS, referente:
 
 I à Nota Fiscal Eletrônica - NF-e, modelo 55, e à Nota Fiscal de Consumidor Eletrônica - NFC-e, modelo 65:
 
@@ -41,7 +41,7 @@ V à Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom, model
 
 Parágrafo Único. A documentação a que se referem os incisos do caput deste artigo será disponibilizada nos sítios eletrônicos https://dfe-portal.svrs.rs.gov.br, https://www.cte.fazenda.gov.br e https://www.nfe.fazenda.gov.br.
 
-Art.2º Fica ratificada a documentação técnica a seguir indicada, cujas especificações se aplicam à CBS e ao IBS, referente:
+Art. 2º Fica ratificada a documentação técnica a seguir indicada, cujas especificações se aplicam à CBS e ao IBS, referente:
 
 I à Nota Fiscal Eletrônica - NF-e, modelo 55, e à Nota Fiscal de Consumidor Eletrônica - NFC-e, modelo 65:
 
@@ -69,7 +69,7 @@ VII à Nota Fiscal de Água e Saneamento Eletrônica - NFAg, modelo 75: Nota Té
 
 Parágrafo Único. A documentação a que se referem os incisos do caput deste artigo está disponível nos sítios eletrônicos https://dfe-portal.svrs.rs.gov.br, https://www.cte.fazenda.gov.br e https://www.nfe.fazenda.gov.br.
 
-Art.3º Fica ratificada a documentação técnica a seguir indicada, referente à Nota Fiscal de Serviços Eletrônica - NFS-e, cujas especificações se aplicam à CBS e ao IBS:
+Art. 3º Fica ratificada a documentação técnica a seguir indicada, referente à Nota Fiscal de Serviços Eletrônica - NFS-e, cujas especificações se aplicam à CBS e ao IBS:
 
 I Nota Técnica SE/CGNFS-e nº 009, versão 1.0; e
 
@@ -77,7 +77,7 @@ II Nota Técnica SE/CGNFS-e nº 008 versão 1.02.
 
 Parágrafo Único. A documentação a que se referem os incisos do caput deste artigo está disponível no sítio eletrônico https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica.
 
-Art.4º Este ato técnico conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
+Art. 4º Este ato técnico conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
 
 ANDREA COSTA CHAVES
 

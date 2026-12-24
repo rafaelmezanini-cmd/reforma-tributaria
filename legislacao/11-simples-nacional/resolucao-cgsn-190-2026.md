@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 190, de 4 de agosto de 2026"
 publicacao: "Publicado(a) no DOU de 10/08/2026, seção 1-A, página 1"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-17"
+baixado_em: "2026-12-24"
 ---
 
 # Resolução CGSN nº 190, de 4 de agosto de 2026
@@ -662,3729 +662,1182 @@ Art. 6º
 
 **[Anexo I.pdf]**
 
-## ANEXO I da Resolução CGSN nº 140, de 22 de maio de 2018 Alíquotas e Partilha do Simples Nacional - Comércio (Vigência: 1º/1/2027 a 31/12/2028) Para os anos-calendário 2027 e 2028 Receita Bruta em 12 Meses (em R$)
+```text
+                       ANEXO I da Resolução CGSN nº 140, de 22 de maio de 2018
 
-Alíquota Nominal
+                            Alíquotas e Partilha do Simples Nacional - Comércio
 
-Valor a Deduzir (em R$)
+                                    (Vigência: 1º/1/2027 a 31/12/2028)
 
-1ª Faixa
+                                   Para os anos-calendário 2027 e 2028
 
-Até 180.000,00
+Receita Bruta em 12 Meses (em R$)                   Alíquota Nominal       Valor a Deduzir (em R$)
 
-4,00%
+1ª Faixa   Até 180.000,00                           4,00%                  -
 
--
+2ª Faixa   De 180.000,01 a 360.000,00               7,30%                  5.940,00
 
-2ª Faixa
+3ª Faixa   De 360.000,01 a 720.000,00               9,50%                  13.860,00
 
-De 180.000,01 a 360.000,00
+4ª Faixa   De 720.000,01 a 1.800.000,00             10,70%                 22.500,00
 
-7,30%
+5ª Faixa   De 1.800.000,01 a 3.600.000,00           14,30%                 87.300,00
 
-5.940,00
+6ª Faixa   De 3.600.000,01 a 4.800.000,00           18,90%                 378.000,00
 
-3ª Faixa
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ            CSLL           CBS            CPP              ICMS         IBS
 
-De 360.000,01 a 720.000,00
+1ª Faixa        5,50%           3,50%          15,33%         41,50%           34,00%       0,17%
 
-9,50%
+2ª Faixa        5,50%           3,50%          15,33%         41,50%           34,00%       0,17%
 
-13.860,00
+3ª Faixa        5,50%           3,50%          15,33%         42,00%           33,50%       0,17%
 
-4ª Faixa
+4ª Faixa        5,50%           3,50%          15,33%         42,00%           33,50%       0,17%
 
-De 720.000,01 a 1.800.000,00
+5ª Faixa        5,50%           3,50%          15,33%         42,00%           33,50%       0,17%
 
-10,70%
+6ª Faixa        13,58%          10,06%         34,02%         42,34%           -            -
 
-22.500,00
+Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela
+que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme
+segue, respectivamente:
 
-5ª Faixa
+ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 33,50%
 
-De 1.800.000,01 a 3.600.000,00
+IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 0,17%
 
-14,30%
+                                Alíquotas do Simples Nacional - Comércio
 
-87.300,00
+                                           (Vigência: 1º/1/2029)
 
-6ª Faixa
+                                      A partir do ano-calendário 2029
 
-De 3.600.000,01 a 4.800.000,00
+Receita Bruta em 12 Meses (em R$)                   Alíquota Nominal      Valor a Deduzir (em R$)
 
-18,90%
+1ª Faixa   Até 180.000,00                           4,00%                 -
 
-378.000,00
+2ª Faixa   De 180.000,01 a 360.000,00               7,30%                 5.940,00
 
-Percentual de Repartição dos Tributos Faixas
-IRPJ
+3ª Faixa   De 360.000,01 a 720.000,00               9,50%                 13.860,00
 
-CSLL
+4ª Faixa   De 720.000,01 a 1.800.000,00             10,70%                22.500,00
 
-CBS
+5ª Faixa   De 1.800.000,01 a 3.600.000,00           14,30%                87.300,00
 
-CPP
+6ª Faixa   De 3.600.000,01 a 4.800.000,00           18,90%                378.000,00
 
-ICMS
+                                Partilha do Simples Nacional - Comércio
 
-IBS
+                                   (Vigência: 1º/1/2029 a 31/12/2029)
 
-1ª Faixa
+                                       Para o ano-calendário 2029
 
-5,50%
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ           CSLL            CBS             CPP            ICMS          IBS
 
-3,50%
+1ª Faixa        5,50%          3,50%           15,50%          41,50%         30,60%        3,40%
 
-15,33%
+2ª Faixa        5,50%          3,50%           15,50%          41,50%         30,60%        3,40%
 
-41,50%
+3ª Faixa        5,50%          3,50%           15,50%          42,00%         30,15%        3,35%
 
-34,00%
+4ª Faixa        5,50%          3,50%           15,50%          42,00%         30,15%        3,35%
 
-0,17%
+5ª Faixa        5,50%          3,50%           15,50%          42,00%         30,15%        3,35%
 
-2ª Faixa
+6ª Faixa        13,50%         10,00%          34,40%          42,10%         -             -
 
-5,50%
+Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela
+que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme
+segue, respectivamente:
 
-3,50%
+ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 30,15%
 
-15,33%
+IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 3,35%
 
-41,50%
+                                Partilha do Simples Nacional - Comércio
 
-34,00%
+                                   (Vigência: 1º/1/2030 a 31/12/2030)
 
-0,17%
+                                       Para o ano-calendário 2030
 
-3ª Faixa
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ           CSLL            CBS            CPP              ICMS           IBS
 
-5,50%
+1ª Faixa        5,50%          3,50%           15,50%         41,50%           27,20%         6,80%
 
-3,50%
+2ª Faixa        5,50%          3,50%           15,50%         41,50%           27,20%         6,80%
 
-15,33%
+3ª Faixa        5,50%          3,50%           15,50%         42,00%           26,80%         6,70%
 
-42,00%
+4ª Faixa        5,50%          3,50%           15,50%         42,00%           26,80%         6,70%
 
-33,50%
+5ª Faixa        5,50%          3,50%           15,50%         42,00%           26,80%         6,70%
 
-0,17%
+6ª Faixa        13,50%         10,00%          34,40%         42,10%           -              -
 
-4ª Faixa
+Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela
+que não ultrapassar o sublimite, os percentuais efetivos destes impostos serão calculados conforme segue,
+respectivamente:
 
-5,50%
+ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 26,80%
 
-3,50%
+IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 6,70%
 
-15,33%
+                                Partilha do Simples Nacional - Comércio
 
-42,00%
+                                   (Vigência: 1º/1/2031 a 31/12/2031)
 
-33,50%
+                                       Para o ano-calendário 2031
 
-0,17%
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ          CSLL            CBS           CPP            ICMS           IBS
 
-5ª Faixa
+1ª Faixa        5,50%         3,50%           15,50%        41,50%         23,80%         10,20%
 
-5,50%
+2ª Faixa        5,50%         3,50%           15,50%        41,50%         23,80%         10,20%
 
-3,50%
+3ª Faixa        5,50%         3,50%           15,50%        42,00%         23,45%         10,05%
 
-15,33%
+4ª Faixa        5,50%         3,50%           15,50%        42,00%         23,45%         10,05%
 
-42,00%
+5ª Faixa        5,50%         3,50%           15,50%        42,00%         23,45%         10,05%
 
-33,50%
-
-0,17%
-
-6ª Faixa
-
-13,58%
-
-10,06%
-
-34,02%
-
-42,34%
-
--
-
--
-
-Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 33,50% IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 0,17%
-
-Alíquotas do Simples Nacional - Comércio
-
-(Vigência: 1º/1/2029) A partir do ano-calendário 2029 Receita Bruta em 12 Meses (em R$)
-
-Alíquota Nominal
-
-Valor a Deduzir (em R$)
-
-1ª Faixa
-
-Até 180.000,00
-
-4,00%
-
--
-
-2ª Faixa
-
-De 180.000,01 a 360.000,00
-
-7,30%
-
-5.940,00
-
-3ª Faixa
-
-De 360.000,01 a 720.000,00
-
-9,50%
-
-13.860,00
-
-4ª Faixa
-
-De 720.000,01 a 1.800.000,00
-
-10,70%
-
-22.500,00
-
-5ª Faixa
-
-De 1.800.000,01 a 3.600.000,00
-
-14,30%
-
-87.300,00
-
-6ª Faixa
-
-De 3.600.000,01 a 4.800.000,00
-
-18,90%
-
-378.000,00
-
-Partilha do Simples Nacional - Comércio (Vigência: 1º/1/2029 a 31/12/2029) Para o ano-calendário 2029 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ICMS
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-30,60%
-
-3,40%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-30,60%
-
-3,40%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-30,15%
-
-3,35%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-30,15%
-
-3,35%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-30,15%
-
-3,35%
-
-6ª Faixa
-
-13,50%
-
-10,00%
-
-34,40%
-
-42,10%
-
--
-
--
-
-Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 30,15% IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 3,35%
-
-Partilha do Simples Nacional - Comércio
-
-(Vigência: 1º/1/2030 a 31/12/2030) Para o ano-calendário 2030 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ICMS
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-27,20%
-
-6,80%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-27,20%
-
-6,80%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-26,80%
-
-6,70%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-26,80%
-
-6,70%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-26,80%
-
-6,70%
-
-6ª Faixa
-
-13,50%
-
-10,00%
-
-34,40%
-
-42,10%
-
--
-
--
-
-Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, os percentuais efetivos destes impostos serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 26,80% IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 6,70%
-
-Partilha do Simples Nacional - Comércio (Vigência: 1º/1/2031 a 31/12/2031) Para o ano-calendário 2031 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ICMS
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-23,80%
-
-10,20%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-23,80%
-
-10,20%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-23,45%
-
-10,05%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-23,45%
-
-10,05%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-23,45%
-
-10,05%
-
-6ª Faixa
-
-13,50%
-
-10,00%
-
-34,40%
-
-42,10%
-
--
-
--
+6ª Faixa        13,50%        10,00%          34,40%        42,10%         -              -
 
 Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela
 
-que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 23,45% IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 10,05%
+que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme
+segue, respectivamente:
 
-Partilha do Simples Nacional - Comércio (Vigência: 1º/1/2032 a 31/12/2032) Para o ano-calendário 2032 Percentual de Repartição dos Tributos Faixas
-IRPJ
+ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 23,45%
 
-CSLL
+IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 10,05%
 
-CBS
+                                Partilha do Simples Nacional - Comércio
 
-CPP
+                                   (Vigência: 1º/1/2032 a 31/12/2032)
 
-ICMS
+                                       Para o ano-calendário 2032
 
-IBS
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ          CSLL             CBS            CPP             ICMS        IBS
 
-1ª Faixa
+1ª Faixa        5,50%         3,50%            15,50%         41,50%          20,40%      13,60%
 
-5,50%
+2ª Faixa        5,50%         3,50%            15,50%         41,50%          20,40%      13,60%
 
-3,50%
+3ª Faixa        5,50%         3,50%            15,50%         42,00%          20,10%      13,40%
 
-15,50%
+4ª Faixa        5,50%         3,50%            15,50%         42,00%          20,10%      13,40%
 
-41,50%
+5ª Faixa        5,50%         3,50%            15,50%         42,00%          20,10%      13,40%
 
-20,40%
+6ª Faixa        13,50%        10,00%           34,40%         42,10%          -           -
 
-13,60%
+Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela
+que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme
+segue, respectivamente:
 
-2ª Faixa
+ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 20,10%
 
-5,50%
+IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 13,40%
 
-3,50%
+                                Partilha do Simples Nacional - Comércio
 
-15,50%
+                                            (Vigência: 1º/1/2033)
 
-41,50%
+                                      A partir do ano-calendário 2033
 
-20,40%
+                  Percentual de Repartição dos Tributos
+Faixas
+                  IRPJ              CSLL                CBS             CPP             IBS
 
-13,60%
+1ª Faixa          5,50%             3,50%               15,50%          41,50%          34,00%
 
-3ª Faixa
+2ª Faixa          5,50%             3,50%               15,50%          41,50%          34,00%
 
-5,50%
+3ª Faixa          5,50%             3,50%            15,50%            42,00%           33,50%
 
-3,50%
+4ª Faixa          5,50%             3,50%            15,50%            42,00%           33,50%
 
-15,50%
+5ª Faixa          5,50%             3,50%            15,50%            42,00%           33,50%
 
-42,00%
+6ª Faixa          13,50%            10,00%           34,40%            42,10%           -
 
-20,10%
+Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não
+ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 
-13,40%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-20,10%
-
-13,40%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-20,10%
-
-13,40%
-
-6ª Faixa
-
-13,50%
-
-10,00%
-
-34,40%
-
-42,10%
-
--
-
--
-
-Com relação ao ICMS e ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, os percentuais efetivos desses impostos serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 20,10% IBS: {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 13,40%
-
-Partilha do Simples Nacional - Comércio (Vigência: 1º/1/2033) A partir do ano-calendário 2033 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-34,00%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-41,50%
-
-34,00%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-33,50%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-33,50%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-15,50%
-
-42,00%
-
-33,50%
-
-6ª Faixa
-
-13,50%
-
-10,00%
-
-34,40%
-
-42,10%
-
--
-
-Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 {[(RBT12 x 14,30%) - R$ 87.300,00]/RBT12} x 33,50%
+```
 
 ## ANEXO II
 
 **[Anexo II.pdf]**
 
-## ANEXO II da Resolução CGSN nº 140, de 22 de maio de 2018 Alíquotas e Partilha do Simples Nacional - Indústria (Vigência: 1º/1/2027 a 31/12/2028) Para os anos-calendário 2027 e 2028
+```text
+                      ANEXO II da Resolução CGSN nº 140, de 22 de maio de 2018
 
-Receita Bruta em 12 Meses (em R$)
+                            Alíquotas e Partilha do Simples Nacional - Indústria
 
-Alíquota Nominal
+                                     (Vigência: 1º/1/2027 a 31/12/2028)
 
-Valor a Deduzir (em R$)
+                                   Para os anos-calendário 2027 e 2028
 
-1ª Faixa
+Receita Bruta em 12 Meses (em R$)                    Alíquota Nominal         Valor a Deduzir (em R$)
 
-Até 180.000,00
+1ª Faixa   Até 180.000,00                            4,50%                    -
 
-4,50%
+2ª Faixa   De 180.000,01 a 360.000,00                7,80%                    5.940,00
 
--
+3ª Faixa   De 360.000,01 a 720.000,00                10,00%                   13.860,00
 
-2ª Faixa
+4ª Faixa   De 720.000,01 a 1.800.000,00              11,20%                   22.500,00
 
-De 180.000,01 a 360.000,00
+5ª Faixa   De 1.800.000,01 a 3.600.000,00            14,70%                   85.500,00
 
-7,80%
+6ª Faixa   De 3.600.000,01 a 4.800.000,00            29,90%                   720.000,00
 
-5.940,00
+              Percentual de Repartição dos Tributos
+Faixas
+              IRPJ        CSLL          CBS           CPP           IPI            ICMS         IBS
 
-3ª Faixa
+1ª Faixa      5,50%       3,50%         13,85%        37,50%        7,50%          32,00%       0,15%
 
-De 360.000,01 a 720.000,00
+2ª Faixa      5,50%       3,50%         13,85%        37,50%        7,50%          32,00%       0,15%
 
-10,00%
+3ª Faixa      5,50%       3,50%         13,85%        37,50%        7,50%          32,00%       0,15%
 
-13.860,00
+4ª Faixa      5,50%       3,50%         13,85%        37,50%        7,50%          32,00%       0,15%
 
-4ª Faixa
+5ª Faixa      5,50%       3,50%         13,85%        37,50%        7,50%          32,00%       0,15%
 
-De 720.000,01 a 1.800.000,00
+6ª Faixa      8,53%       7,53%         25,22%        23,59%        35,13%         -            -
 
-11,20%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
 
-22.500,00
+ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 33,50%
 
-5ª Faixa
+IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 0,15%
 
-De 1.800.000,01 a 3.600.000,00
+                                  Alíquotas do Simples Nacional - Indústria
 
-14,70%
+                                            (Vigência: 1º/1/2029)
 
-85.500,00
+                                        A partir do ano-calendário 2029
 
-6ª Faixa
+Receita Bruta em 12 Meses (em R$)                     Alíquota Nominal         Valor a Deduzir (em R$)
 
-De 3.600.000,01 a 4.800.000,00
+1ª Faixa   Até 180.000,00                             4,50%                    -
 
-29,90%
+2ª Faixa   De 180.000,01 a 360.000,00                 7,80%                    5.940,00
 
-720.000,00
+3ª Faixa   De 360.000,01 a 720.000,00                 10,00%                   13.860,00
 
-Percentual de Repartição dos Tributos Faixas
-IRPJ
+4ª Faixa   De 720.000,01 a 1.800.000,00               11,20%                   22.500,00
 
-CSLL
+5ª Faixa   De 1.800.000,01 a 3.600.000,00             14,70%                   85.500,00
 
-CBS
+6ª Faixa   De 3.600.000,01 a 4.800.000,00             30,00%                   720.000,00
 
-CPP
+                                    Partilha do Simples Nacional - Indústria
 
-IPI
+                                      (Vigência: 1º/1/2029 a 31/12/2029)
 
-ICMS
+                                         Para o ano-calendário 2029
 
-IBS
+               Percentual de Repartição dos Tributos
+Faixas
+               IRPJ         CSLL          CBS           CPP           IPI           ICMS         IBS
 
-1ª Faixa
+1ª Faixa       5,50%        3,50%         14,00%        37,50%        7,50%         28,80%       3,20%
 
-5,50%
+2ª Faixa       5,50%        3,50%         14,00%        37,50%        7,50%         28,80%       3,20%
 
-3,50%
+3ª Faixa       5,50%        3,50%         14,00%        37,50%        7,50%         28,80%       3,20%
 
-13,85%
+4ª Faixa       5,50%        3,50%         14,00%        37,50%        7,50%         28,80%       3,20%
 
-37,50%
+5ª Faixa       5,50%        3,50%         14,00%        37,50%        7,50%         28,80%       3,20%
 
-7,50%
+6ª Faixa       8,50%        7,50%         25,50%        23,50%        35,00%        -            -
 
-32,00%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
 
-0,15%
+ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 30,15%
 
-2ª Faixa
+IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 3,20%
 
-5,50%
+                                      (Vigência: 1º/1/2030 a 31/12/2030)
 
-3,50%
+                                         Para o ano-calendário 2030
 
-13,85%
+               Percentual de Repartição dos Tributos
+Faixas
+               IRPJ        CSLL         CBS            CPP          IPI          ICMS          IBS
 
-37,50%
+1ª Faixa       5,50%       3,50%        14,00%         37,50%       7,50%        25,60%        6,40%
 
-7,50%
+2ª Faixa       5,50%       3,50%        14,00%         37,50%       7,50%        25,60%        6,40%
 
-32,00%
+3ª Faixa       5,50%       3,50%        14,00%         37,50%       7,50%        25,60%        6,40%
 
-0,15%
+4ª Faixa       5,50%       3,50%        14,00%         37,50%       7,50%        25,60%        6,40%
 
-3ª Faixa
+5ª Faixa       5,50%       3,50%        14,00%         37,50%       7,50%        25,60%        6,40%
 
-5,50%
+6ª Faixa       8,50%       7,50%        25,50%         23,50%       35,00%       -             -
 
-3,50%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
 
-13,85%
+ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 26,80%
 
-37,50%
+IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 6,40%
 
-7,50%
+                                    (Vigência: 1º/1/2031 a 31/12/2031)
 
-32,00%
+                                       Para o ano-calendário 2031
 
-0,15%
+              Percentual de Repartição dos Tributos
+Faixas
+              IRPJ        CSLL         CBS             CPP          IPI          ICMS          IBS
 
-4ª Faixa
+1ª Faixa      5,50%       3,50%        14,00%          37,50%       7,50%        22,40%        9,60%
 
-5,50%
+2ª Faixa      5,50%       3,50%        14,00%          37,50%       7,50%        22,40%        9,60%
 
-3,50%
+3ª Faixa      5,50%       3,50%        14,00%          37,50%       7,50%        22,40%        9,60%
 
-13,85%
+4ª Faixa      5,50%       3,50%        14,00%          37,50%       7,50%        22,40%        9,60%
 
-37,50%
+5ª Faixa      5,50%       3,50%        14,00%          37,50%       7,50%        22,40%        9,60%
 
-7,50%
+6ª Faixa      8,50%       7,50%        25,50%          23,50%       35,00%       -             -
 
-32,00%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
 
-0,15%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-13,85%
-
-37,50%
-
-7,50%
-
-32,00%
-
-0,15%
-
-6ª Faixa
-
-8,53%
-
-7,53%
-
-25,22%
-
-23,59%
-
-35,13%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 33,50% IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 0,15%
-
-Alíquotas do Simples Nacional - Indústria (Vigência: 1º/1/2029)
-
-A partir do ano-calendário 2029 Receita Bruta em 12 Meses (em R$)
-
-Alíquota Nominal
-
-Valor a Deduzir (em R$)
-
-1ª Faixa
-
-Até 180.000,00
-
-4,50%
-
--
-
-2ª Faixa
-
-De 180.000,01 a 360.000,00
-
-7,80%
-
-5.940,00
-
-3ª Faixa
-
-De 360.000,01 a 720.000,00
-
-10,00%
-
-13.860,00
-
-4ª Faixa
-
-De 720.000,01 a 1.800.000,00
-
-11,20%
-
-22.500,00
-
-5ª Faixa
-
-De 1.800.000,01 a 3.600.000,00
-
-14,70%
-
-85.500,00
-
-6ª Faixa
-
-De 3.600.000,01 a 4.800.000,00
-
-30,00%
-
-720.000,00
-
-Partilha do Simples Nacional - Indústria (Vigência: 1º/1/2029 a 31/12/2029) Para o ano-calendário 2029 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IPI
-
-ICMS
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-28,80%
-
-3,20%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-28,80%
-
-3,20%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-28,80%
-
-3,20%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-28,80%
-
-3,20%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-28,80%
-
-3,20%
-
-6ª Faixa
-
-8,50%
-
-7,50%
-
-25,50%
-
-23,50%
-
-35,00%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 30,15% IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 3,20%
-
-(Vigência: 1º/1/2030 a 31/12/2030) Para o ano-calendário 2030
-
-Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IPI
-
-ICMS
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-25,60%
-
-6,40%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-25,60%
-
-6,40%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-25,60%
-
-6,40%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-25,60%
-
-6,40%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-25,60%
-
-6,40%
-
-6ª Faixa
-
-8,50%
-
-7,50%
-
-25,50%
-
-23,50%
-
-35,00%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 26,80% IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 6,40%
-
-(Vigência: 1º/1/2031 a 31/12/2031) Para o ano-calendário 2031 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IPI
-
-ICMS
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-22,40%
-
-9,60%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-22,40%
-
-9,60%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-22,40%
-
-9,60%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-22,40%
-
-9,60%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-22,40%
-
-9,60%
-
-6ª Faixa
-
-8,50%
-
-7,50%
-
-25,50%
-
-23,50%
-
-35,00%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
 ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 23,45%
 
 IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 9,60%
 
-(Vigência: 1º/1/2032 a 31/12/2032) Para o ano-calendário 2032 Percentual de Repartição dos Tributos Faixas
-IRPJ
+                                     (Vigência: 1º/1/2032 a 31/12/2032)
 
-CSLL
+                                        Para o ano-calendário 2032
 
-CBS
+              Percentual de Repartição dos Tributos
+Faixas
+              IRPJ        CSLL         CBS            CPP            IPI            ICMS      IBS
 
-CPP
+1ª Faixa      5,50%       3,50%        14,00%         37,50%         7,50%          19,20%    12,80%
 
-IPI
+2ª Faixa      5,50%       3,50%        14,00%         37,50%         7,50%          19,20%    12,80%
 
-ICMS
+3ª Faixa      5,50%       3,50%        14,00%         37,50%         7,50%          19,20%    12,80%
 
-IBS
+4ª Faixa      5,50%       3,50%        14,00%         37,50%         7,50%          19,20%    12,80%
 
-1ª Faixa
+5ª Faixa      5,50%       3,50%        14,00%         37,50%         7,50%          19,20%    12,80%
 
-5,50%
+6ª Faixa      8,50%       7,50%        25,50%         23,50%         35,00%         -         -
 
-3,50%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
 
-14,00%
+ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 20,10%
 
-37,50%
+IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 12,80%
 
-7,50%
+                                           (Vigência: 1º/1/2033)
 
-19,20%
+                                      A partir do ano-calendário 2033
 
-12,80%
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ          CSLL           CBS               CPP            IPI            IBS
 
-2ª Faixa
+1ª Faixa        5,50%         3,50%          14,00%            37,50%         7,50%          32,00%
 
-5,50%
+2ª Faixa        5,50%         3,50%          14,00%            37,50%         7,50%          32,00%
 
-3,50%
+3ª Faixa        5,50%         3,50%          14,00%            37,50%         7,50%          32,00%
 
-14,00%
+4ª Faixa        5,50%         3,50%          14,00%            37,50%         7,50%          32,00%
 
-37,50%
+5ª Faixa        5,50%         3,50%          14,00%            37,50%         7,50%          32,00%
 
-7,50%
+6ª Faixa        8,50%         7,50%         25,50%         23,50%          35,00%         -
 
-19,20%
+Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não
+ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 
-12,80%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-19,20%
-
-12,80%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-19,20%
-
-12,80%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-19,20%
-
-12,80%
-
-6ª Faixa
-
-8,50%
-
-7,50%
-
-25,50%
-
-23,50%
-
-35,00%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ICMS e IBS serão calculados conforme segue, respectivamente:
-ICMS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 20,10% IBS: {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 12,80%
-
-(Vigência: 1º/1/2033) A partir do ano-calendário 2033
-
-Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IPI
-
-IBS
-
-1ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-32,00%
-
-2ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-32,00%
-
-3ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-32,00%
-
-4ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-32,00%
-
-5ª Faixa
-
-5,50%
-
-3,50%
-
-14,00%
-
-37,50%
-
-7,50%
-
-32,00%
-
-6ª Faixa
-
-8,50%
-
-7,50%
-
-25,50%
-
-23,50%
-
-35,00%
-
--
-
-Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 {[(RBT12 x 14,70%) - R$ 85.500,00]/RBT12} x 32,00%
+```
 
 ## ANEXO III
 
 **[Anexo III.pdf]**
 
-ANEXO III da Resolução CGSN nº 140, de 22 de maio de 2018 Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28% (Vigência: 1º/1/2027 a 31/12/2028) Para os anos-calendário 2027 e 2028 Receita Bruta em 12 Meses (em R$)
+```text
+                      ANEXO III da Resolução CGSN nº 140, de 22 de maio de 2018
 
-Alíquota Nominal
+Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços
+   descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou
+                                                  superior a 28%
 
-Valor a Deduzir (em R$)
+                                     (Vigência: 1º/1/2027 a 31/12/2028)
 
-1ª Faixa
+                                    Para os anos-calendário 2027 e 2028
 
-Até 180.000,00
+Receita Bruta em 12 Meses (em R$)                      Alíquota Nominal       Valor a Deduzir (em R$)
 
-6,00%
+1ª Faixa   Até 180.000,00                              6,00%                  -
 
--
+2ª Faixa   De 180.000,01 a 360.000,00                  11,20%                 9.360,00
 
-2ª Faixa
+3ª Faixa   De 360.000,01 a 720.000,00                  13,50%                 17.640,00
 
-De 180.000,01 a 360.000,00
+4ª Faixa   De 720.000,01 a 1.800.000,00                16,00%                 35.640,00
 
-11,20%
+5ª Faixa   De 1.800.000,01 a 3.600.000,00              21,00%                 125.640,00
 
-9.360,00
+6ª Faixa   De 3.600.000,01 a 4.800.000,00              32,90%                 648.000,00
 
-3ª Faixa
+                    Percentual de Repartição dos Tributos
+Faixas
+                    IRPJ     CSLL          CBS            CPP          ISS (*)               IBS
 
-De 360.000,01 a 720.000,00
+1ª Faixa            4,00%    3,50%         15,43%         43,40%       33,50%                0,17%
 
-13,50%
+2ª Faixa            4,00%    3,50%         16,91%         43,40%       32,00%                0,19%
 
-17.640,00
+3ª Faixa            4,00%    3,50%         16,41%         43,40%       32,50%                0,19%
 
-4ª Faixa
+4ª Faixa            4,00%    3,50%         16,41%         43,40%       32,50%                0,19%
 
-De 720.000,01 a 1.800.000,00
+5ª Faixa            4,00%    3,50%         15,43%         43,40%       33,50% (*)            0,17%
 
-16,00%
+6ª Faixa            35,09% 15,04%          19,29%         30,58%       -                     -
 
-35.640,00
+(*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 14,92537%, a repartição será:
 
-5ª Faixa
+                    IRPJ          CSLL           CBS            CPP           ISS            IBS
 
-De 1.800.000,01 a 3.600.000,00
+5ª Faixa, com     (Alíquota     (Alíquota     (Alíquota     (Alíquota     Percentual
+                                                                                             (Alíquota efetiva
+alíquota efetiva  efetiva - 5%) efetiva - 5%) efetiva - 5%) efetiva - 5%) de ISS fixo
+                                                                                             - 5%) x 0,26%
+superior a 14,93% x 6,02%       x 5,26%       x 23,20%      x 65,26%      em 5%
 
-21,00%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-125.640,00
+ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 33,50%
 
-6ª Faixa
+IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 0,17%
 
-De 3.600.000,01 a 4.800.000,00
+Alíquotas do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos
+no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28%
 
-32,90%
+                                             (Vigência: 1º/1/2029)
 
-648.000,00
+                                        A partir do ano-calendário 2029
 
-Percentual de Repartição dos Tributos Faixas
-IRPJ
+Receita Bruta em 12 Meses (em R$)                      Alíquota Nominal         Valor a Deduzir (em R$)
 
-CSLL
+1ª Faixa    Até 180.000,00                             6,00%                    -
 
-CBS
+2ª Faixa    De 180.000,01 a 360.000,00                 11,20%                   9.360,00
 
-CPP
+3ª Faixa    De 360.000,01 a 720.000,00                 13,50%                   17.640,00
 
-ISS (*)
+4ª Faixa    De 720.000,01 a 1.800.000,00               16,00%                   35.640,00
 
-IBS
+5ª Faixa    De 1.800.000,01 a 3.600.000,00             21,00%                   125.640,00
 
-1ª Faixa
+6ª Faixa    De 3.600.000,01 a 4.800.000,00             33,00%                   648.000,00
 
-4,00%
+Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no
+ inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28%
 
-3,50%
+                                       (Vigência: 1º/1/2029 a 31/12/2029)
 
-15,43%
+                                          Para o ano-calendário 2029
 
-43,40%
+                     Percentual de Repartição dos Tributos
+Faixas
+                     IRPJ      CSLL          CBS            CPP           ISS (*)              IBS
 
-33,50%
+1ª Faixa             4,00%     3,50%         15,60%         43,40%        30,15%               3,35%
 
-0,17%
+2ª Faixa             4,00%     3,50%         17,10%         43,40%        28,80%               3,20%
 
-2ª Faixa
+3ª Faixa             4,00%     3,50%         16,60%         43,40%        29,25%               3,25%
 
-4,00%
+4ª Faixa             4,00%     3,50%         16,60%         43,40%        29,25%               3,25%
 
-3,50%
+5ª Faixa             4,00%     3,50%         15,60%         43,40%        30,15% (*)           3,35%
 
-16,91%
+6ª Faixa             35,00% 15,00%           19,50%         30,50%        -                    -
 
-43,40%
+(*) O percentual efetivo máximo devido ao ISS será de 4,5%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 14,92537%, a repartição será:
 
-32,00%
+                    IRPJ           CSLL              CBS           CPP          ISS           IBS
 
-0,19%
+5ª Faixa, com       (Alíquota      (Alíquota         (Alíquota     (Alíquota
+                                                                                Percentual
+alíquota efetiva    efetiva -      efetiva -         efetiva -     efetiva -                  (Alíquota efetiva
+                                                                                de ISS fixo
+superior a          4,5%) x        4,5%) x           4,5%) x       4,5%) x                    - 4,5%) x 4,8%
+                                                                                em 4,5%
+14,92537%           5,73%          5,01%             22,33%        62,13%
 
-3ª Faixa
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-4,00%
+ISS:{[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 30,15%
 
-3,50%
+IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 3,35%
 
-16,41%
+                                             (Vigência: 1º/1/2030)
 
-43,40%
+                                        A partir do ano-calendário 2030
 
-32,50%
+                     Percentual de Repartição dos Tributos
+Faixas
+                     IRPJ       CSLL           CBS           CPP          ISS (*)             IBS
 
-0,19%
+1ª Faixa             4,00%      3,50%          15,60%        43,40%       26,80%              6,70%
 
-4ª Faixa
+2ª Faixa             4,00%      3,50%          17,10%        43,40%       25,60%              6,40%
 
-4,00%
+3ª Faixa             4,00%      3,50%          16,60%        43,40%       26,00%              6,50%
 
-3,50%
+4ª Faixa             4,00%      3,50%          16,60%        43,40%       26,00%              6,50%
 
-16,41%
+5ª Faixa             4,00%      3,50%          15,60%        43,40%       26,80% (*)          6,70%
 
-43,40%
+6ª Faixa             35,00% 15,00%             19,50%        30,50%       -                   -
 
-32,50%
+(*) O percentual efetivo máximo devido ao ISS será de 4%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 14,92537%, a repartição será:
 
-0,19%
+                     IRPJ          CSLL              CBS           CPP          ISS           IBS
 
-5ª Faixa
+5ª Faixa, com
+                     (Alíquota     (Alíquota     (Alíquota     (Alíquota     Percentual
+alíquota efetiva                                                                              (Alíquota efetiva
+                     efetiva - 4%) efetiva - 4%) efetiva - 4%) efetiva - 4%) de ISS fixo
+superior a                                                                                    - 4%) x 9,15%
+                     x 5,46%       x 4,78%       x 21,31%      x 59,29%      em 4,0%
+14,92537%
 
-4,00%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-3,50%
+ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 26,80%
 
-15,43%
+IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 6,70%
 
-43,40%
+                                        (Vigência: 1º/1/2031 a 31/12/2031)
 
-33,50% (*)
+                                           Para o ano-calendário 2031
 
-0,17%
+                    Percentual de Repartição dos Tributos
+Faixas
+                    IRPJ        CSLL          CBS           CPP          ISS (*)             IBS
 
-6ª Faixa
+1ª Faixa            4,00%       3,50%         15,60%        43,40%       23,45%              10,05%
 
-35,09% 15,04%
+2ª Faixa            4,00%       3,50%         17,10%        43,40%       22,40%              9,60%
 
-19,29%
+3ª Faixa            4,00%       3,50%         16,60%        43,40%       22,75%              9,75%
 
-30,58%
+4ª Faixa            4,00%       3,50%         16,60%        43,40%       22,75%              9,75%
 
--
+5ª Faixa            4,00%       3,50%         15,60%        43,40%       23,45% (*)          10,05%
 
--
+6ª Faixa            35,00% 15,00%             19,50%        30,50%       -                   -
 
-(*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será:
-IRPJ
+(*) O percentual efetivo máximo devido ao ISS será de 3,5%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 14,92537%, a repartição será:
 
-CSLL
+                    IRPJ           CSLL             CBS           CPP          ISS           IBS
 
-CBS
+5ª Faixa, com       (Alíquota      (Alíquota        (Alíquota     (Alíquota
+                                                                               Percentual    (Alíquota efetiva
+alíquota efetiva    efetiva -      efetiva -        efetiva -     efetiva -
+                                                                               de ISS fixo   - 3,5%) x
+superior a          3,5%) x        3,5%) x          3,5%) x       3,5%) x
+                                                                               em 3,5%       13,13%
+14,92537%           5,23%          4,57%            20,38%        56,69%
 
-CPP
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-ISS
+ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 23,45%
 
-5ª Faixa, com (Alíquota (Alíquota (Alíquota (Alíquota Percentual alíquota efetiva efetiva - 5%) efetiva - 5%) efetiva - 5%) efetiva - 5%) de ISS fixo superior a 14,93% x 6,02% x 5,26% x 23,20% x 65,26% em 5%
+IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 10,05%
 
-IBS (Alíquota efetiva
+                                        (Vigência: 1º/1/2032 a 31/12/2032)
 
-- 5%) x 0,26%
+                                           Para o ano-calendário 2032
 
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 33,50% IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 0,17%
+                    Percentual de Repartição dos Tributos
+Faixas
+                    IRPJ      CSLL            CBS          CPP           ISS (*)          IBS
 
-Alíquotas do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28% (Vigência: 1º/1/2029) A partir do ano-calendário 2029 Receita Bruta em 12 Meses (em R$)
+1ª Faixa            4,00%     3,50%           15,60%       43,40%        20,10%           13,40%
 
-Alíquota Nominal
+2ª Faixa            4,00%     3,50%           17,10%       43,40%        19,20%           12,80%
 
-Valor a Deduzir (em R$)
+3ª Faixa            4,00%     3,50%           16,60%       43,40%        19,50%           13,00%
 
-1ª Faixa
+4ª Faixa            4,00%     3,50%           16,60%       43,40%        19,50%           13,00%
 
-Até 180.000,00
+5ª Faixa            4,00%     3,50%           15,60%       43,40%        20,10% (*)       13,40%
 
-6,00%
+6ª Faixa            35,00% 15,00%             19,50%       30,50%        -                -
 
--
+(*) O percentual efetivo máximo devido ao ISS será de 3%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 14,92537%, a repartição será:
 
-2ª Faixa
+                    IRPJ          CSLL              CBS          CPP           ISS         IBS
 
-De 180.000,01 a 360.000,00
+5ª Faixa, com
+                    (Alíquota     (Alíquota     (Alíquota     (Alíquota     Percentual
+alíquota efetiva                                                                           (Alíquota efetiva
+                    efetiva - 3%) efetiva - 3%) efetiva - 3%) efetiva - 3%) de ISS fixo
+superior a                                                                                 - 3%) x 16,77%
+                    x 5,01%       x 4,38%       x 19,52%      x 54,32%      em 3,0%
+14,92537%
 
-11,20%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-9.360,00
+ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 20,10%
 
-3ª Faixa
+IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 13,40%
 
-De 360.000,01 a 720.000,00
+                                              (Vigência: 1º/1/2033)
 
-13,50%
+                                       A partir do ano-calendário 2033
 
-17.640,00
+                   Percentual de Repartição dos Tributos
+Faixas
+                   IRPJ               CSLL                CBS                CPP          IBS
 
-4ª Faixa
+1ª Faixa           4,00%              3,50%               15,60%             43,40%       33,50%
 
-De 720.000,01 a 1.800.000,00
+2ª Faixa           4,00%              3,50%               17,10%             43,40%       32,00%
 
-16,00%
+3ª Faixa           4,00%              3,50%               16,60%             43,40%       32,50%
 
-35.640,00
+4ª Faixa           4,00%              3,50%               16,60%             43,40%       32,50%
 
-5ª Faixa
+5ª Faixa          4,00%             3,50%            15,60%            43,40%           33,50%
 
-De 1.800.000,01 a 3.600.000,00
+6ª Faixa          35,00%            15,00%           19,50%            30,50%           -
 
-21,00%
+Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não
+ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 
-125.640,00
-
-6ª Faixa
-
-De 3.600.000,01 a 4.800.000,00
-
-33,00%
-
-648.000,00
-
-Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28% (Vigência: 1º/1/2029 a 31/12/2029) Para o ano-calendário 2029 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-30,15%
-
-3,35%
-
-2ª Faixa
-
-4,00%
-
-3,50%
-
-17,10%
-
-43,40%
-
-28,80%
-
-3,20%
-
-3ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-29,25%
-
-3,25%
-
-4ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-29,25%
-
-3,25%
-
-5ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-30,15% (*)
-
-3,35%
-
-6ª Faixa
-
-35,00% 15,00%
-
-19,50%
-
-30,50%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 4,5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será:
-
-5ª Faixa, com alíquota efetiva superior a 14,92537%
-
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-IBS
-
-(Alíquota efetiva 4,5%) x 5,73%
-
-(Alíquota efetiva 4,5%) x 5,01%
-
-(Alíquota efetiva 4,5%) x 22,33%
-
-(Alíquota efetiva 4,5%) x 62,13%
-
-Percentual de ISS fixo em 4,5%
-
-(Alíquota efetiva
-
-- 4,5%) x 4,8%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS:{[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 30,15% IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 3,35%
-
-(Vigência: 1º/1/2030) A partir do ano-calendário 2030 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-26,80%
-
-6,70%
-
-2ª Faixa
-
-4,00%
-
-3,50%
-
-17,10%
-
-43,40%
-
-25,60%
-
-6,40%
-
-3ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-26,00%
-
-6,50%
-
-4ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-26,00%
-
-6,50%
-
-5ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-26,80% (*)
-
-6,70%
-
-6ª Faixa
-
-35,00% 15,00%
-
-19,50%
-
-30,50%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 4%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 14,92537%
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-(Alíquota (Alíquota (Alíquota (Alíquota Percentual efetiva - 4%) efetiva - 4%) efetiva - 4%) efetiva - 4%) de ISS fixo x 5,46% x 4,78% x 21,31% x 59,29% em 4,0%
-
-IBS
-
-(Alíquota efetiva
-
-- 4%) x 9,15%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 26,80% IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 6,70%
-
-(Vigência: 1º/1/2031 a 31/12/2031) Para o ano-calendário 2031 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-23,45%
-
-10,05%
-
-2ª Faixa
-
-4,00%
-
-3,50%
-
-17,10%
-
-43,40%
-
-22,40%
-
-9,60%
-
-3ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-22,75%
-
-9,75%
-
-4ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-22,75%
-
-9,75%
-
-5ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-23,45% (*)
-
-10,05%
-
-6ª Faixa
-
-35,00% 15,00%
-
-19,50%
-
-30,50%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 3,5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será:
-
-5ª Faixa, com alíquota efetiva superior a 14,92537%
-
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-IBS
-
-(Alíquota efetiva 3,5%) x 5,23%
-
-(Alíquota efetiva 3,5%) x 4,57%
-
-(Alíquota efetiva 3,5%) x 20,38%
-
-(Alíquota efetiva 3,5%) x 56,69%
-
-Percentual de ISS fixo em 3,5%
-
-(Alíquota efetiva
-
-- 3,5%) x 13,13%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 23,45% IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 10,05%
-
-(Vigência: 1º/1/2032 a 31/12/2032) Para o ano-calendário 2032
-
-Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-20,10%
-
-13,40%
-
-2ª Faixa
-
-4,00%
-
-3,50%
-
-17,10%
-
-43,40%
-
-19,20%
-
-12,80%
-
-3ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-19,50%
-
-13,00%
-
-4ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-19,50%
-
-13,00%
-
-5ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-20,10% (*)
-
-13,40%
-
-6ª Faixa
-
-35,00% 15,00%
-
-19,50%
-
-30,50%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 3%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 14,92537%
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-(Alíquota (Alíquota (Alíquota (Alíquota Percentual efetiva - 3%) efetiva - 3%) efetiva - 3%) efetiva - 3%) de ISS fixo x 5,01% x 4,38% x 19,52% x 54,32% em 3,0%
-
-IBS
-
-(Alíquota efetiva
-
-- 3%) x 16,77%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 20,10% IBS: {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 13,40%
-
-(Vigência: 1º/1/2033) A partir do ano-calendário 2033 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IBS
-
-1ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-33,50%
-
-2ª Faixa
-
-4,00%
-
-3,50%
-
-17,10%
-
-43,40%
-
-32,00%
-
-3ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-32,50%
-
-4ª Faixa
-
-4,00%
-
-3,50%
-
-16,60%
-
-43,40%
-
-32,50%
-
-5ª Faixa
-
-4,00%
-
-3,50%
-
-15,60%
-
-43,40%
-
-33,50%
-
-6ª Faixa
-
-35,00%
-
-15,00%
-
-19,50%
-
-30,50%
-
--
-
-Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 {[(RBT12 x 21%) - R$ 125.640,00]/RBT12} x 33,50%
+```
 
 ## ANEXO IV
 
 **[Anexo IV.pdf]**
 
-ANEXO IV da Resolução CGSN nº 140, de 22 de maio de 2018 Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do § 1º do art. 25 (Vigência: 1º/1/2027 a 31/12/2028) Para os anos-calendário 2027 e 2028 Receita Bruta em 12 Meses (em R$)
+```text
+                      ANEXO IV da Resolução CGSN nº 140, de 22 de maio de 2018
 
-Alíquota Nominal
+Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no
+                                       inciso IV do § 1º do art. 25
 
-Valor a Deduzir (em R$)
+                                    (Vigência: 1º/1/2027 a 31/12/2028)
 
-1ª Faixa
+                                   Para os anos-calendário 2027 e 2028
 
-Até 180.000,00
+Receita Bruta em 12 Meses (em R$)                   Alíquota Nominal         Valor a Deduzir (em R$)
 
-4,50%
+1ª Faixa   Até 180.000,00                           4,50%                    -
 
--
+2ª Faixa   De 180.000,01 a 360.000,00               9,00%                    8.100,00
 
-2ª Faixa
+3ª Faixa   De 360.000,01 a 720.000,00               10,20%                   12.420,00
 
-De 180.000,01 a 360.000,00
+4ª Faixa   De 720.000,01 a 1.800.000,00             14,00%                   39.780,00
 
-9,00%
+5ª Faixa   De 1.800.000,01 a 3.600.000,00           22,00%                   183.780,00
 
-8.100,00
+6ª Faixa   De 3.600.000,01 a 4.800.000,00           32,90%                   828.000,00
 
-3ª Faixa
+                    Percentual de Repartição dos Tributos
+Faixas
+                    IRPJ             CSLL              CBS               ISS (*)           IBS
 
-De 360.000,01 a 720.000,00
+1ª Faixa            18,80%           15,20%            21,26%            44,50%            0,24%
 
-10,20%
+2ª Faixa            19,80%           15,20%            24,73%            40,00%            0,27%
 
-12.420,00
+3ª Faixa            20,80%           15,20%            23,74%            40,00%            0,26%
 
-4ª Faixa
+4ª Faixa            17,80%           19,20%            22,75%            40,00%            0,25%
 
-De 720.000,01 a 1.800.000,00
+5ª Faixa            18,80%           19,20%            21,76%            40,00% (*)        0,24%
 
-14,00%
+6ª Faixa            53,71%           21,59%            24,70%            -                 -
 
-39.780,00
+(*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 12,5%, a repartição será:
 
-5ª Faixa
+                    IRPJ             CSLL              CBS               ISS (*)           IBS
 
-De 1.800.000,01 a 3.600.000,00
-
-22,00%
-
-183.780,00
-
-6ª Faixa
-
-De 3.600.000,01 a 4.800.000,00
-
-32,90%
-
-828.000,00
-
-Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-18,80%
-
-15,20%
-
-21,26%
-
-44,50%
-
-0,24%
-
-2ª Faixa
-
-19,80%
-
-15,20%
-
-24,73%
-
-40,00%
-
-0,27%
-
-3ª Faixa
-
-20,80%
-
-15,20%
-
-23,74%
-
-40,00%
-
-0,26%
-
-4ª Faixa
-
-17,80%
-
-19,20%
-
-22,75%
-
-40,00%
-
-0,25%
-
-5ª Faixa
-
-18,80%
-
-19,20%
-
-21,76%
-
-40,00% (*)
-
-0,24%
-
-6ª Faixa
-
-53,71%
-
-21,59%
-
-24,70%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 12,5%
-
-CSLL
-
-CBS
-
-ISS (*)
-
-(Alíquota efetiva (Alíquota efetiva (Alíquota efetiva Percentual de
-
-- 5%) x 31,33% - 5%) x 32,00% - 5%) x 36,27% ISS fixo em 5%
-
-IBS (Alíquota efetiva
-
-- 5%) x 0,40%
+5ª Faixa, com
+                    (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva Percentual de    (Alíquota efetiva
+alíquota efetiva
+                    - 5%) x 31,33% - 5%) x 32,00% - 5%) x 36,27% ISS fixo em 5%            - 5%) x 0,40%
+superior a 12,5%
 
 Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
 
 percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 40,00% IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 0,24%
+
+ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 40,00%
+
+IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 0,24%
 
 Alíquotas do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do
+                                             § 1º do art. 25
 
-§ 1º do art. 25 (Vigência: 1º/1/2029) A partir do ano-calendário 2029 Receita Bruta em 12 Meses (em R$)
+                                            (Vigência: 1º/1/2029)
 
-Alíquota Nominal
+                                      A partir do ano-calendário 2029
 
-Valor a Deduzir (em R$)
+Receita Bruta em 12 Meses (em R$)                    Alíquota Nominal        Valor a Deduzir (em R$)
 
-1ª Faixa
+1ª Faixa   Até 180.000,00                            4,50%                   _
 
-Até 180.000,00
+2ª Faixa   De 180.000,01 a 360.000,00                9,00%                   8.100,00
 
-4,50%
+3ª Faixa   De 360.000,01 a 720.000,00                10,20%                  12.420,00
 
-_
+4ª Faixa   De 720.000,01 a 1.800.000,00              14,00%                  39.780,00
 
-2ª Faixa
+5ª Faixa   De 1.800.000,01 a 3.600.000,00            22,00%                  183.780,00
 
-De 180.000,01 a 360.000,00
+6ª Faixa   De 3.600.000,01 a 4.800.000,00            33,00%                  828.000,00
 
-9,00%
+Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do §
+                                               1º do art. 25
 
-8.100,00
+                                    (Vigência: 1º/1/2029 a 31/12/2029)
 
-3ª Faixa
+                                       Para o ano-calendário 2029
 
-De 360.000,01 a 720.000,00
+                   Percentual de Repartição dos Tributos
+Faixas
+                   IRPJ              CSLL              CBS               ISS (*)          IBS
 
-10,20%
+1ª Faixa           18,80%            15,20%            21,50%            40,05%           4,45%
 
-12.420,00
+2ª Faixa           19,80%            15,20%            25,00%            36,00%           4,00%
 
-4ª Faixa
+3ª Faixa           20,80%            15,20%            24,00%            36,00%           4,00%
 
-De 720.000,01 a 1.800.000,00
+4ª Faixa           17,80%            19,20%            23,00%            36,00%           4,00%
 
-14,00%
+5ª Faixa           18,80%            19,20%            22,00%            36,00% (*)       4,00%
 
-39.780,00
+6ª Faixa           53,50%            21,50%            25,00%            -                -
 
-5ª Faixa
+(*) O percentual efetivo máximo devido ao ISS será de 4,5%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 12,5%, a repartição será:
 
-De 1.800.000,01 a 3.600.000,00
+                   IRPJ              CSLL              CBS               ISS (*)          IBS
 
-22,00%
+5ª Faixa, com      (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva Percentual de
+                                                                                          (Alíquota efetiva
+alíquota efetiva   - 4,5%) x         - 4,5%) x         - 4,5%) x         ISS fixo em
+                                                                                          - 4,5%) x 6,25%
+superior a 12,5%   29,38%            30,00%            34,38%            4,5%
 
-183.780,00
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-6ª Faixa
+ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 36,00%
 
-De 3.600.000,01 a 4.800.000,00
+IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 4,00%
 
-33,00%
+                                            (Vigência: 1º/1/2030)
 
-828.000,00
+                                      A partir do ano-calendário 2030
 
-Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do § 1º do art. 25 (Vigência: 1º/1/2029 a 31/12/2029) Para o ano-calendário 2029 Percentual de Repartição dos Tributos Faixas
-IRPJ
+                   Percentual de Repartição dos Tributos
+Faixas
+                   IRPJ              CSLL              CBS              ISS (*)           IBS
 
-CSLL
+1ª Faixa           18,80%            15,20%            21,50%           35,60%            8,90%
 
-CBS
+2ª Faixa           19,80%            15,20%            25,00%           32,00%            8,00%
 
-ISS (*)
+3ª Faixa           20,80%            15,20%            24,00%           32,00%            8,00%
 
-IBS
+4ª Faixa           17,80%            19,20%            23,00%           32,00%            8,00%
 
-1ª Faixa
+5ª Faixa           18,80%            19,20%            22,00%           32,00% (*)        8,00%
 
-18,80%
+6ª Faixa           53,50%            21,50%            25,00%           -                 -
 
-15,20%
+(*) O percentual efetivo máximo devido ao ISS será de 4%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 12,5%, a repartição será:
 
-21,50%
+                   IRPJ              CSLL              CBS              ISS (*)           IBS
 
-40,05%
+5ª Faixa, com                                                            Percentual de
+                   (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva                  (Alíquota efetiva
+alíquota efetiva                                                         ISS fixo em
+                   - 4%) x 27,65% - 4%) x 28,24% - 4%) x 32,35%                           - 4%) x 11,76%
+superior a 12,5%                                                         4,0%
 
-4,45%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-2ª Faixa
+ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 32,00%
 
-19,80%
+IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 8,00%
 
-15,20%
+                                    (Vigência: 1º/1/2031 a 31/12/2031)
 
-25,00%
+                                        Para o ano-calendário 2031
 
-36,00%
+                   Percentual de Repartição dos Tributos
+Faixas
+                   IRPJ              CSLL              CBS               ISS (*)          IBS
 
-4,00%
+1ª Faixa           18,80%            15,20%            21,50%            31,15%           13,35%
 
-3ª Faixa
+2ª Faixa           19,80%            15,20%            25,00%            28,00%           12,00%
 
-20,80%
+3ª Faixa           20,80%            15,20%            24,00%            28,00%           12,00%
 
-15,20%
+4ª Faixa           17,80%            19,20%            23,00%            28,00%           12,00%
 
-24,00%
+5ª Faixa           18,80%            19,20%            22,00%            28,00% (*)       12,00%
 
-36,00%
+6ª Faixa           53,50%            21,50%            25,00%            -                -
 
-4,00%
+(*) O percentual efetivo máximo devido ao ISS será de 3,5%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 12,5%, a repartição será:
 
-4ª Faixa
+                   IRPJ              CSLL              CBS               ISS (*)          IBS
 
-17,80%
+5ª Faixa, com      (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva Percentual de    (Alíquota efetiva
+alíquota efetiva   - 3,5%) x         - 3,5%) x         - 3,5%) x         ISS fixo em      - 3,5%) x
+superior a 12,5%   26,11%            26,67%            30,56%            3,5%             16,67%
 
-19,20%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-23,00%
+ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 28,00%
 
-36,00%
+IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 12,00%
 
-4,00%
+                                    (Vigência: 1º/1/2032 a 31/12/2032)
 
-5ª Faixa
+                                        Para o ano-calendário 2032
 
-18,80%
+Faixas             Percentual de Repartição dos Tributos
 
-19,20%
+                   IRPJ              CSLL              CBS               ISS (*)          IBS
 
-22,00%
+1ª Faixa           18,80%            15,20%            21,50%            26,70%             17,80%
 
-36,00% (*)
+2ª Faixa           19,80%            15,20%            25,00%            24,00%             16,00%
 
-4,00%
+3ª Faixa           20,80%            15,20%            24,00%            24,00%             16,00%
 
-6ª Faixa
+4ª Faixa           17,80%            19,20%            23,00%            24,00%             16,00%
 
-53,50%
+5ª Faixa           18,80%            19,20%            22,00%            24,00% (*)         16,00%
 
-21,50%
+6ª Faixa           53,50%            21,50%            25,00%            -                  -
 
-25,00%
+(*) O percentual efetivo máximo devido ao ISS será de 3%, transferindo-se a diferença, de forma
+proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa,
+quando a alíquota efetiva for superior a 12,5%, a repartição será:
 
--
+                   IRPJ              CSLL              CBS               ISS (*)            IBS
 
--
+5ª Faixa, com                                                            Percentual de
+                   (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva                    (Alíquota efetiva
+alíquota efetiva                                                         ISS fixo em
+                   - 3%) x 24,74% - 3%) x 25,26% - 3%) x 28,95%                             - 3%) x 21,05%
+superior a 12,5%                                                         3,0%
 
-(*) O percentual efetivo máximo devido ao ISS será de 4,5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 12,5%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-CSLL
+ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 24,00%
 
-CBS
+IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 16,00%
 
-ISS (*)
+                                    (Vigência: 1º/1/2033 a 31/12/2033)
 
-(Alíquota efetiva (Alíquota efetiva (Alíquota efetiva Percentual de
+                                        Para o ano-calendário 2033
 
-- 4,5%) x
+                     Percentual de Repartição dos Tributos
+Faixas
+                     IRPJ                 CSLL                  CBS                   IBS
 
-- 4,5%) x
+1ª Faixa             18,80%               15,20%                21,50%                44,50%
 
-- 4,5%) x ISS fixo em 29,38% 30,00% 34,38% 4,5%
+2ª Faixa             19,80%               15,20%                25,00%                40,00%
 
-IBS (Alíquota efetiva
+3ª Faixa             20,80%               15,20%                24,00%                40,00%
 
-- 4,5%) x 6,25%
+4ª Faixa             17,80%               19,20%                23,00%                40,00%
 
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 36,00% IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 4,00%
+5ª Faixa             18,80%               19,20%                22,00%                40,00%
 
-(Vigência: 1º/1/2030) A partir do ano-calendário 2030 Percentual de Repartição dos Tributos Faixas
-IRPJ
+6ª Faixa             53,50%               21,50%                25,00%                -
 
-CSLL
+Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não
+ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 
-CBS
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-18,80%
-
-15,20%
-
-21,50%
-
-35,60%
-
-8,90%
-
-2ª Faixa
-
-19,80%
-
-15,20%
-
-25,00%
-
-32,00%
-
-8,00%
-
-3ª Faixa
-
-20,80%
-
-15,20%
-
-24,00%
-
-32,00%
-
-8,00%
-
-4ª Faixa
-
-17,80%
-
-19,20%
-
-23,00%
-
-32,00%
-
-8,00%
-
-5ª Faixa
-
-18,80%
-
-19,20%
-
-22,00%
-
-32,00% (*)
-
-8,00%
-
-6ª Faixa
-
-53,50%
-
-21,50%
-
-25,00%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 4%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 12,5%
-
-CSLL
-
-CBS
-
-ISS (*)
-
-Percentual de (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva ISS fixo em
-
-- 4%) x 27,65% - 4%) x 28,24% - 4%) x 32,35% 4,0%
-
-IBS (Alíquota efetiva
-
-- 4%) x 11,76%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-
-ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 32,00% IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 8,00%
-
-(Vigência: 1º/1/2031 a 31/12/2031) Para o ano-calendário 2031 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-18,80%
-
-15,20%
-
-21,50%
-
-31,15%
-
-13,35%
-
-2ª Faixa
-
-19,80%
-
-15,20%
-
-25,00%
-
-28,00%
-
-12,00%
-
-3ª Faixa
-
-20,80%
-
-15,20%
-
-24,00%
-
-28,00%
-
-12,00%
-
-4ª Faixa
-
-17,80%
-
-19,20%
-
-23,00%
-
-28,00%
-
-12,00%
-
-5ª Faixa
-
-18,80%
-
-19,20%
-
-22,00%
-
-28,00% (*)
-
-12,00%
-
-6ª Faixa
-
-53,50%
-
-21,50%
-
-25,00%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 3,5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 12,5%
-
-CSLL
-
-CBS
-
-ISS (*)
-
-(Alíquota efetiva (Alíquota efetiva (Alíquota efetiva Percentual de
-
-- 3,5%) x
-
-- 3,5%) x
-
-- 3,5%) x ISS fixo em 26,11% 26,67% 30,56% 3,5%
-
-IBS (Alíquota efetiva
-
-- 3,5%) x 16,67%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 28,00% IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 12,00%
-
-(Vigência: 1º/1/2032 a 31/12/2032) Para o ano-calendário 2032 Faixas
-
-Percentual de Repartição dos Tributos
-IRPJ
-
-CSLL
-
-CBS
-
-ISS (*)
-
-IBS
-
-1ª Faixa
-
-18,80%
-
-15,20%
-
-21,50%
-
-26,70%
-
-17,80%
-
-2ª Faixa
-
-19,80%
-
-15,20%
-
-25,00%
-
-24,00%
-
-16,00%
-
-3ª Faixa
-
-20,80%
-
-15,20%
-
-24,00%
-
-24,00%
-
-16,00%
-
-4ª Faixa
-
-17,80%
-
-19,20%
-
-23,00%
-
-24,00%
-
-16,00%
-
-5ª Faixa
-
-18,80%
-
-19,20%
-
-22,00%
-
-24,00% (*)
-
-16,00%
-
-6ª Faixa
-
-53,50%
-
-21,50%
-
-25,00%
-
--
-
--
-
-(*) O percentual efetivo máximo devido ao ISS será de 3%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5ª faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será:
-IRPJ
-5ª Faixa, com alíquota efetiva superior a 12,5%
-
-CSLL
-
-CBS
-
-ISS (*)
-
-IBS
-
-Percentual de (Alíquota efetiva (Alíquota efetiva (Alíquota efetiva ISS fixo em
-
-- 3%) x 24,74% - 3%) x 25,26% - 3%) x 28,95% 3,0%
-
-(Alíquota efetiva
-
-- 3%) x 21,05%
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 24,00% IBS: {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 16,00%
-
-(Vigência: 1º/1/2033 a 31/12/2033) Para o ano-calendário 2033 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-IBS
-
-1ª Faixa
-
-18,80%
-
-15,20%
-
-21,50%
-
-44,50%
-
-2ª Faixa
-
-19,80%
-
-15,20%
-
-25,00%
-
-40,00%
-
-3ª Faixa
-
-20,80%
-
-15,20%
-
-24,00%
-
-40,00%
-
-4ª Faixa
-
-17,80%
-
-19,20%
-
-23,00%
-
-40,00%
-
-5ª Faixa
-
-18,80%
-
-19,20%
-
-22,00%
-
-40,00%
-
-6ª Faixa
-
-53,50%
-
-21,50%
-
-25,00%
-
--
-
-Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 {[(RBT12 x 22%) - R$ 183.780,00]/RBT12} x 40,00%
+```
 
 ## ANEXO V
 
 **[Anexo V.pdf]**
 
-ANEXO V da Resolução CGSN nº 140, de 22 de maio de 2018 Alíquotas e Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25, quando o fator "r" for inferior a 28% (Vigência: 1º/1/2027 a 31/12/2028) Para os anos-calendário 2027 e 2028 Receita Bruta em 12 Meses (em R$)
+```text
+                       ANEXO V da Resolução CGSN nº 140, de 22 de maio de 2018
 
-Alíquota Nominal
+Alíquotas e Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º
+                              do art. 25, quando o fator "r" for inferior a 28%
 
-Valor a Deduzir (em R$)
+                                    (Vigência: 1º/1/2027 a 31/12/2028)
 
-1ª Faixa
+                                  Para os anos-calendário 2027 e 2028
 
-Até 180.000,00
+Receita Bruta em 12 Meses (em R$)                   Alíquota Nominal       Valor a Deduzir (em R$)
 
-15,50%
+1ª Faixa   Até 180.000,00                           15,50%                 -
 
--
+2ª Faixa   De 180.000,01 a 360.000,00               18,00%                 4.500,00
 
-2ª Faixa
+3ª Faixa   De 360.000,01 a 720.000,00               19,50%                 9.900,00
 
-De 180.000,01 a 360.000,00
+4ª Faixa   De 720.000,01 a 1.800.000,00             20,50%                 17.100,00
 
-18,00%
+5ª Faixa   De 1.800.000,01 a 3.600.000,00           23,00%                 62.100,00
 
-4.500,00
+6ª Faixa   De 3.600.000,01 a 4.800.000,00           30,40%                 540.000,00
 
-3ª Faixa
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ            CSLL           CBS             CPP             ISS            IBS
 
-De 360.000,01 a 720.000,00
+1ª Faixa        25,00%          15,00%         16,96%          28,85%          14,00%         0,19%
 
-19,50%
+2ª Faixa        23,00%          15,00%         16,96%          27,85%          17,00%         0,19%
 
-9.900,00
+3ª Faixa        24,00%          15,00%         17,95%          23,85%          19,00%         0,20%
 
-4ª Faixa
+4ª Faixa        21,00%          15,00%         18,94%          23,85%          21,00%         0,21%
 
-De 720.000,01 a 1.800.000,00
+5ª Faixa        23,00%          12,50%         16,96%          23,85%          23,50%         0,19%
 
-20,50%
+6ª Faixa        35,10%          15,54%         19,78%          29,58%          -              -
 
-17.100,00
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-5ª Faixa
+ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 23,50%
 
-De 1.800.000,01 a 3.600.000,00
+IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 0,19%
 
-23,00%
+Alíquotas do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25,
+                                  quando o fator "r" for inferior a 28%
 
-62.100,00
+                                            (Vigência: 1º/1/2029)
 
-6ª Faixa
+                                       A partir do ano-calendário 2029
 
-De 3.600.000,01 a 4.800.000,00
+Receita Bruta em 12 Meses (em R$)                    Alíquota Nominal       Valor a Deduzir (em R$)
 
-30,40%
+1ª Faixa   Até 180.000,00                            15,50%                 -
 
-540.000,00
+2ª Faixa   De 180.000,01 a 360.000,00                18,00%                 4.500,00
 
-Percentual de Repartição dos Tributos Faixas
-IRPJ
+3ª Faixa   De 360.000,01 a 720.000,00                19,50%                 9.900,00
 
-CSLL
+4ª Faixa   De 720.000,01 a 1.800.000,00              20,50%                 17.100,00
 
-CBS
+5ª Faixa   De 1.800.000,01 a 3.600.000,00            23,00%                 62.100,00
 
-CPP
+6ª Faixa   De 3.600.000,01 a 4.800.000,00            30,50%                 540.000,00
 
-ISS
+ Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25,
+                                   quando o fator "r" for inferior a 28%
 
-IBS
+                                    (Vigência: 1º/1/2029 a 31/12/2029)
 
-1ª Faixa
+                                        Para o ano-calendário 2029
 
-25,00%
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ            CSLL            CBS             CPP             ISS            IBS
 
-15,00%
+1ª Faixa        25,00%          15,00%          17,15%          28,85%          12,60%         1,40%
 
-16,96%
+2ª Faixa        23,00%          15,00%          17,15%          27,85%          15,30%         1,70%
 
-28,85%
+3ª Faixa        24,00%          15,00%          18,15%          23,85%          17,10%         1,90%
 
-14,00%
+4ª Faixa        21,00%          15,00%          19,15%          23,85%          18,90%         2,10%
 
-0,19%
+5ª Faixa        23,00%          12,50%          17,15%          23,85%          21,15%         2,35%
 
-2ª Faixa
+6ª Faixa        35,00%          15,50%          20,00%          29,50%          -              -
 
-23,00%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-15,00%
+ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 21,15%
 
-16,96%
+IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 2,35%
 
-27,85%
+                                   (Vigência: 1º/1/2030 até 31/12/2030)
 
-17,00%
+                                       A partir do ano-calendário 2030
 
-0,19%
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ            CSLL            CBS             CPP           ISS             IBS
 
-3ª Faixa
+1ª Faixa        25,00%          15,00%          17,15%          28,85%        11,20%          2,80%
 
-24,00%
+2ª Faixa        23,00%          15,00%          17,15%          27,85%        13,60%          3,40%
 
-15,00%
+3ª Faixa        24,00%          15,00%          18,15%          23,85%        15,20%          3,80%
 
-17,95%
+4ª Faixa        21,00%          15,00%          19,15%          23,85%        16,80%          4,20%
 
-23,85%
+5ª Faixa        23,00%          12,50%          17,15%          23,85%        18,80%          4,70%
 
-19,00%
+6ª Faixa        35,00%          15,50%          20,00%          29,50%        -               -
 
-0,20%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-4ª Faixa
+ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 18,80%
 
-21,00%
+IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 4,70%
 
-15,00%
+                                    (Vigência: 1º/1/2031 a 31/12/2031)
 
-18,94%
+                                        Para o ano-calendário 2031
 
-23,85%
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ            CSLL            CBS             CPP           ISS             IBS
 
-21,00%
+1ª Faixa        25,00%          15,00%          17,15%          28,85%        9,80%           4,20%
 
-0,21%
+2ª Faixa        23,00%          15,00%          17,15%          27,85%        11,90%          5,10%
 
-5ª Faixa
+3ª Faixa        24,00%          15,00%          18,15%          23,85%        13,30%          5,70%
 
-23,00%
+4ª Faixa        21,00%          15,00%          19,15%          23,85%        14,70%          6,30%
 
-12,50%
+5ª Faixa        23,00%          12,50%          17,15%          23,85%        16,45%          7,05%
 
-16,96%
+6ª Faixa        35,00%          15,50%          20,00%          29,50%        -               -
 
-23,85%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-23,50%
-
-0,19%
-
-6ª Faixa
-
-35,10%
-
-15,54%
-
-19,78%
-
-29,58%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 23,50% IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 0,19%
-
-Alíquotas do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25, quando o fator "r" for inferior a 28%
-
-(Vigência: 1º/1/2029) A partir do ano-calendário 2029 Receita Bruta em 12 Meses (em R$)
-
-Alíquota Nominal
-
-Valor a Deduzir (em R$)
-
-1ª Faixa
-
-Até 180.000,00
-
-15,50%
-
--
-
-2ª Faixa
-
-De 180.000,01 a 360.000,00
-
-18,00%
-
-4.500,00
-
-3ª Faixa
-
-De 360.000,01 a 720.000,00
-
-19,50%
-
-9.900,00
-
-4ª Faixa
-
-De 720.000,01 a 1.800.000,00
-
-20,50%
-
-17.100,00
-
-5ª Faixa
-
-De 1.800.000,01 a 3.600.000,00
-
-23,00%
-
-62.100,00
-
-6ª Faixa
-
-De 3.600.000,01 a 4.800.000,00
-
-30,50%
-
-540.000,00
-
-Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25, quando o fator "r" for inferior a 28% (Vigência: 1º/1/2029 a 31/12/2029) Para o ano-calendário 2029 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-IBS
-
-1ª Faixa
-
-25,00%
-
-15,00%
-
-17,15%
-
-28,85%
-
-12,60%
-
-1,40%
-
-2ª Faixa
-
-23,00%
-
-15,00%
-
-17,15%
-
-27,85%
-
-15,30%
-
-1,70%
-
-3ª Faixa
-
-24,00%
-
-15,00%
-
-18,15%
-
-23,85%
-
-17,10%
-
-1,90%
-
-4ª Faixa
-
-21,00%
-
-15,00%
-
-19,15%
-
-23,85%
-
-18,90%
-
-2,10%
-
-5ª Faixa
-
-23,00%
-
-12,50%
-
-17,15%
-
-23,85%
-
-21,15%
-
-2,35%
-
-6ª Faixa
-
-35,00%
-
-15,50%
-
-20,00%
-
-29,50%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 21,15% IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 2,35%
-
-(Vigência: 1º/1/2030 até 31/12/2030)
-
-A partir do ano-calendário 2030 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-IBS
-
-1ª Faixa
-
-25,00%
-
-15,00%
-
-17,15%
-
-28,85%
-
-11,20%
-
-2,80%
-
-2ª Faixa
-
-23,00%
-
-15,00%
-
-17,15%
-
-27,85%
-
-13,60%
-
-3,40%
-
-3ª Faixa
-
-24,00%
-
-15,00%
-
-18,15%
-
-23,85%
-
-15,20%
-
-3,80%
-
-4ª Faixa
-
-21,00%
-
-15,00%
-
-19,15%
-
-23,85%
-
-16,80%
-
-4,20%
-
-5ª Faixa
-
-23,00%
-
-12,50%
-
-17,15%
-
-23,85%
-
-18,80%
-
-4,70%
-
-6ª Faixa
-
-35,00%
-
-15,50%
-
-20,00%
-
-29,50%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 18,80% IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 4,70%
-
-(Vigência: 1º/1/2031 a 31/12/2031) Para o ano-calendário 2031 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-ISS
-
-IBS
-
-1ª Faixa
-
-25,00%
-
-15,00%
-
-17,15%
-
-28,85%
-
-9,80%
-
-4,20%
-
-2ª Faixa
-
-23,00%
-
-15,00%
-
-17,15%
-
-27,85%
-
-11,90%
-
-5,10%
-
-3ª Faixa
-
-24,00%
-
-15,00%
-
-18,15%
-
-23,85%
-
-13,30%
-
-5,70%
-
-4ª Faixa
-
-21,00%
-
-15,00%
-
-19,15%
-
-23,85%
-
-14,70%
-
-6,30%
-
-5ª Faixa
-
-23,00%
-
-12,50%
-
-17,15%
-
-23,85%
-
-16,45%
-
-7,05%
-
-6ª Faixa
-
-35,00%
-
-15,50%
-
-20,00%
-
-29,50%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 16,45%
 
 IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 7,05%
 
-(Vigência: 1º/1/2032 a 31/12/2032) Para o ano-calendário 2032 Percentual de Repartição dos Tributos Faixas
-IRPJ
+                                    (Vigência: 1º/1/2032 a 31/12/2032)
 
-CSLL
+                                       Para o ano-calendário 2032
 
-CBS
+                Percentual de Repartição dos Tributos
+Faixas
+                IRPJ            CSLL           CBS             CPP             ISS             IBS
 
-CPP
+1ª Faixa        25,00%          15,00%         17,15%          28,85%          8,40%           5,60%
 
-ISS
+2ª Faixa        23,00%          15,00%         17,15%          27,85%          10,20%          6,80%
 
-IBS
+3ª Faixa        24,00%          15,00%         18,15%          23,85%          11,40%          7,60%
 
-1ª Faixa
+4ª Faixa        21,00%          15,00%         19,15%          23,85%          12,60%          8,40%
 
-25,00%
+5ª Faixa        23,00%          12,50%         17,15%          23,85%          14,10%          9,40%
 
-15,00%
+6ª Faixa        35,00%          15,50%         20,00%          29,50%          -               -
 
-17,15%
+Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os
+percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
 
-28,85%
+ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 14,10%
 
-8,40%
+IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 9,40%
 
-5,60%
+                                    (Vigência: 1º/1/2033 a 31/12/2033)
 
-2ª Faixa
+                                       Para o ano-calendário 2033
 
-23,00%
+                   Percentual de Repartição dos Tributos
+Faixas
+                   IRPJ             CSLL              CBS                CPP             IBS
 
-15,00%
+1ª Faixa           25,00%           15,00%            17,15%             28,85%          14,00%
 
-17,15%
+2ª Faixa           23,00%           15,00%            17,15%             27,85%          17,00%
 
-27,85%
+3ª Faixa           24,00%           15,00%            18,15%             23,85%          19,00%
 
-10,20%
+4ª Faixa           21,00%           15,00%            19,15%             23,85%          21,00%
 
-6,80%
+5ª Faixa           23,00%           12,50%            17,15%             23,85%          23,50%
 
-3ª Faixa
+6ª Faixa           35,00%           15,50%            20,00%             29,50%          -
 
-24,00%
+Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não
+ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 
-15,00%
-
-18,15%
-
-23,85%
-
-11,40%
-
-7,60%
-
-4ª Faixa
-
-21,00%
-
-15,00%
-
-19,15%
-
-23,85%
-
-12,60%
-
-8,40%
-
-5ª Faixa
-
-23,00%
-
-12,50%
-
-17,15%
-
-23,85%
-
-14,10%
-
-9,40%
-
-6ª Faixa
-
-35,00%
-
-15,50%
-
-20,00%
-
-29,50%
-
--
-
--
-
-Quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não exceder o sublimite, os percentuais efetivos de ISS e IBS serão calculados conforme segue, respectivamente:
-ISS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 14,10% IBS: {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 9,40%
-
-(Vigência: 1º/1/2033 a 31/12/2033) Para o ano-calendário 2033 Percentual de Repartição dos Tributos Faixas
-IRPJ
-
-CSLL
-
-CBS
-
-CPP
-
-IBS
-
-1ª Faixa
-
-25,00%
-
-15,00%
-
-17,15%
-
-28,85%
-
-14,00%
-
-2ª Faixa
-
-23,00%
-
-15,00%
-
-17,15%
-
-27,85%
-
-17,00%
-
-3ª Faixa
-
-24,00%
-
-15,00%
-
-18,15%
-
-23,85%
-
-19,00%
-
-4ª Faixa
-
-21,00%
-
-15,00%
-
-19,15%
-
-23,85%
-
-21,00%
-
-5ª Faixa
-
-23,00%
-
-12,50%
-
-17,15%
-
-23,85%
-
-23,50%
-
-6ª Faixa
-
-35,00%
-
-15,50%
-
-20,00%
-
-29,50%
-
--
-
-Com relação ao IBS, quando o valor do RBT12 for superior ao limite da 5ª faixa, para a parcela que não ultrapassar o sublimite, o percentual efetivo desse imposto será calculado conforme segue:
 {[(RBT12 x 23%) - R$ 62.100,00]/RBT12} x 23,50%
+```
 
 Art. 7º A Resolução CGSN nº 140, de 22 de maio de 2018, passa a vigorar acrescida do Anexo XIII, nos termos do Anexo Único desta Resolução.
 
@@ -4470,120 +1923,43 @@ Vice-Presidente do Comitê
 
 **[Anexo Único.pdf]**
 
-## ANEXO ÚNICO
-Valores fixos do Microempreendedor Individual (MEI) (Vigência: 1º/1/2027 a 31/12/2028) Para os anos-calendário 2027 e 2028
-ICMS
+```text
+                                         ANEXO ÚNICO
 
-ISS
+       Valores fixos do Microempreendedor Individual (MEI)
+       (Vigência: 1º/1/2027 a 31/12/2028)
+       Para os anos-calendário 2027 e 2028
 
-CBS
+ICMS             ISS                 CBS               IBS             TOTAL
+R$ 1,00          R$ 5,00             R$ 0,994          R$ 0,006        R$ 7,00
 
-IBS
+       (Vigência: 1º/1/2029 a 31/12/2029)
+       Para o ano-calendário 2029
 
-TOTAL
+ICMS              ISS                   CBS            IBS             TOTAL
+R$ 0,90           R$ 4,50               R$ 1,00        R$ 0,20         R$ 6,60
 
-R$ 1,00
+       (Vigência: 1º/1/2030 até 31/12/2030)
+       A partir do ano-calendário 2030
 
-R$ 5,00
+ICMS              ISS                   CBS            IBS             TOTAL
+R$ 0,80           R$ 4,00               R$ 1,00        R$ 0,40         R$ 6,20
 
-R$ 0,994
+       (Vigência: 1º/1/2031 a 31/12/2031)
+       Para o ano-calendário 2031
 
-R$ 0,006
+ICMS              ISS                   CBS            IBS             TOTAL
+R$ 0,70           R$ 3,50               R$ 1,00        R$ 0,60         R$ 5,80
 
-R$ 7,00
+       (Vigência: 1º/1/2032 a 31/12/2032)
+       Para o ano-calendário 2032
 
-(Vigência: 1º/1/2029 a 31/12/2029) Para o ano-calendário 2029
-ICMS
+ICMS              ISS                   CBS            IBS             TOTAL
+R$ 0,60           R$ 3,00               R$ 1,00        R$ 0,80         R$ 5,40
 
-ISS
+       (Vigência: 1º/1/2033)
+       A partir o ano-calendário 2033
 
-CBS
-
-IBS
-
-TOTAL
-
-R$ 0,90
-
-R$ 4,50
-
-R$ 1,00
-
-R$ 0,20
-
-R$ 6,60
-
-(Vigência: 1º/1/2030 até 31/12/2030) A partir do ano-calendário 2030
-ICMS
-
-ISS
-
-CBS
-
-IBS
-
-TOTAL
-
-R$ 0,80
-
-R$ 4,00
-
-R$ 1,00
-
-R$ 0,40
-
-R$ 6,20
-
-(Vigência: 1º/1/2031 a 31/12/2031) Para o ano-calendário 2031
-ICMS
-
-ISS
-
-CBS
-
-IBS
-
-TOTAL
-
-R$ 0,70
-
-R$ 3,50
-
-R$ 1,00
-
-R$ 0,60
-
-R$ 5,80
-
-(Vigência: 1º/1/2032 a 31/12/2032) Para o ano-calendário 2032
-ICMS
-
-ISS
-
-CBS
-
-IBS
-
-TOTAL
-
-R$ 0,60
-
-R$ 3,00
-
-R$ 1,00
-
-R$ 0,80
-
-R$ 5,40
-
-(Vigência: 1º/1/2033) A partir o ano-calendário 2033 CBS
-
-IBS
-
-TOTAL
-
-R$ 1,00
-
-R$ 2,00
-
-R$ 3,00
+CBS                            IBS                           TOTAL
+R$ 1,00                        R$ 2,00                       R$ 3,00
+```

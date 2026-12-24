@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 21/12/2026, seção 1-A, página 3"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf"
-baixado_em: "2026-12-23"
+baixado_em: "2026-12-24"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 23, de 18 de dezembro de 2026
@@ -21,7 +21,7 @@ baixado_em: "2026-12-23"
 
 O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 319, § 5º, inciso I do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
-Art.1º Este Ato Conjunto estabelece os critérios para determinação da base de cálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS, nas operações de seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, na hipótese prevista nos arts. 319, § 5º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 1º Este Ato Conjunto estabelece os critérios para determinação da base de cálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS, nas operações de seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, na hipótese prevista nos arts. 319, § 5º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
 Art. 2º O valor total das receitas financeiras auferidas em períodos em que os correspondentes ativos financeiros ficaram registrados como garantidores de provisões técnicas será considerado na proporção dos períodos em que o ativo permanecer nessa condição, em relação ao total de períodos de sua detenção pela entidade, a partir de 1º de janeiro de 2027.
 

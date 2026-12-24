@@ -3,6 +3,39 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-24
+
+Rotina diária: 5 normas novas (o catálogo passou de 134 para 139). Também mudaram três textos:
+- AC 4: compilado com o AC 27;
+- Resolução CGSN 196: anotação de alteração pela CGSN 199;
+- Resolução CGSN 199: republicada pela Receita com o Anexo V em PDF.
+
+**Atos Conjuntos RFB/CGIBS nº 24 a 27, de 22/12/2026** (DOU de 23/12/2026, seção 1-C)
+- **nº 27** — altera o **Ato Conjunto nº 4/2026** (início da obrigatoriedade dos documentos fiscais eletrônicos). Passa de 1º/1/2027 para **1º/3/2027**:
+  - alínea "e" do art. 1º, III: bens imateriais fora da lista da LC 116 e não sujeitos ao ICMS;
+  - alínea "f": cobranças de condomínio edilício;
+  - alínea "g": locação de bens móveis e locação, cessão onerosa e arrendamento de imóveis;
+  - **§ 1º**: optantes do Simples Nacional **não optantes do regime regular** da CBS e do IBS.
+  - Atenção: no texto compilado pela Receita, o § 1º recebeu a data única de 1º/3/2027, mas continua seguido dos incisos I e II antigos (1º/1/2027 para as alíneas "d" a "h"; 1º/3/2027 para as demais). Na redação do AC 27, o § 1º termina com a data única. Na dúvida, confira o AC 27.
+- **nº 24** — procedimentos de habilitação (pedido à RFB por processo eletrônico, verificação de requisitos dividida entre RFB e CGIBS, anuência tácita de estado e município em 10 dias úteis) para a suspensão da CBS e do IBS em dois casos:
+  - fornecimento a empresa comercial exportadora;
+  - fornecimento de produtos agropecuários in natura a quem industrializa para exportação.
+- **nº 25** — valor de mercado de imóveis em operações não onerosas ou abaixo do mercado, quando não houver outro critério:
+  - locação, cessão e arrendamento: de 0,35% a 0,80% ao mês do valor de referência (residencial) e de 0,45% a 1,00% (não residencial);
+  - direitos reais: superfície e concessão de uso, 50%; usufruto temporário, 33%; outros percentuais para usufruto vitalício, laje, servidões e nua propriedade.
+- **nº 26** — suspensão da CBS e do IBS na compra de hidrocarbonetos não combustíveis, inclusive nafta, por centrais petroquímicas:
+  - habilitação por ADE conjunto;
+  - uso como insumo em até 6 meses;
+  - balanço de massa mensal.
+
+**Portaria Conjunta STN/RFB nº 18, de 21/12/2026** (DOU de 22/12/2026) — pré-autorização de pagamentos no Siafi, que permite assinar automaticamente as ordens de pagamento integradas aos sistemas da Receita na reforma do consumo. Vigora a partir de 1º/1/2027.
+
+**Conversor (`atualizar.py`)**
+- Os anexos em PDF da Receita que são tabelas passaram a ser guardados com o leiaute preservado (bloco de texto com as colunas), em vez de uma célula por linha.
+  - Motivo: a Receita republicou a Resolução CGSN 199 com o Anexo V em PDF.
+  - Também melhoraram as tabelas do Simples nas Resoluções CGSN 190 e 196 e os quadros do Ato Técnico Conjunto 9.
+- "Art.1º" e "Art. 3ºA" sem espaço (falha da fonte) agora viram "Art. 1º" e "Art. 3º A", para a busca `^Art\. 1º` funcionar. Isso valeu para os ACs 13, 23 e 26 e para o ATC 1.
+
 ## 2026-12-23
 
 Rotina diária: 2 normas novas (o catálogo passou de 132 para 134).

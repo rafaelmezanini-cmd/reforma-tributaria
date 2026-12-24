@@ -39,8 +39,12 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      nº 16 (retorno de bens ao País/consignação), nº 17 (drawback-suspensão), nº 18 (transferência de bens do Reporto),
      nº 19 (taxas que integram a base da CBS/IBS na importação de bens materiais), nº 20 (alocação de créditos na
      incorporação imobiliária e no parcelamento do solo), nº 21 (recálculo quando o redutor de ajuste usou valor
-     estimado), nº 22 (laudo PcD/TEA e redução a zero na compra de automóveis) e nº 23 (seguros: receitas financeiras
-     de ativos garantidores de provisões técnicas na base de cálculo).
+     estimado), nº 22 (laudo PcD/TEA e redução a zero na compra de automóveis), nº 23 (seguros: receitas financeiras
+     de ativos garantidores de provisões técnicas na base de cálculo), nº 24 (habilitação para suspensão: comercial
+     exportadora e agropecuários in natura para industrialização destinada à exportação), nº 25 (percentuais sobre o
+     valor de referência de imóveis para o valor de mercado em locação/cessão/direitos reais), nº 26 (suspensão na nafta
+     e outros hidrocarbonetos para centrais petroquímicas) e **nº 27 (altera o nº 4: condomínios, locações, bens
+     imateriais da alínea "e" e Simples Nacional não optante do regime regular passam a emitir os DF-e em 1º/3/2027)**.
    - **LC 242/2026** (efeitos em 1º/1/2027, art. 8º, II) alterou a LC 214: art. 10-A (alíquota da passagem aérea
      fixada na emissão do bilhete), art. 12, § 8º, e art. 80, § 1º, III (transporte internacional de passageiros),
      art. 170, § 2º (novos percentuais de crédito presumido de resíduos sólidos; CBS 9,5% a partir de 2027),
@@ -85,9 +89,9 @@ legislacao/
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 15/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 23/2026
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 27/2026
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 17/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment)
-  09-ministerio-da-fazenda/   Portarias MF e Portarias Conjuntas MF/CGIBS
+  09-ministerio-da-fazenda/   Portarias MF, Portarias Conjuntas MF/CGIBS e Portaria Conjunta STN/RFB 18/2026 (Siafi)
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
   11-simples-nacional/        Resoluções CGSN 186, 190, 192, 194, 196 e 199/2026 (opção pelo regime regular do IBS/CBS;
                               IBS/CBS no PGDAS-D e na apuração assistida; tabelas de 2027-2028 e de 2029)

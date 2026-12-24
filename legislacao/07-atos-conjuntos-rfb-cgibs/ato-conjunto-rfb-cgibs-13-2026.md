@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 15/12/2026, seção 1, página 85"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
-baixado_em: "2026-12-17"
+baixado_em: "2026-12-24"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 13, de 14 de dezembro de 2026
@@ -21,7 +21,7 @@ baixado_em: "2026-12-17"
 
 O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto no art. 97, § 9º, no art. 239, § 3º, no art. 366, § 3º, inciso III, no art. 370, parágrafo único, no art. 375, §§ 4º e 5º, no art. 376, § 4º, no art. 377, parágrafo único, inciso II, no art. 382, § 4º, e no art. 573, parágrafo único, todos do Decreto nº 12.955, de 29 de abril de 2026, e no art. 97, § 9º, no art. 239, § 3º, no art. 366, § 3º, inciso III, no art. 370, parágrafo único, no art. 375, §§ 4º e 5º, no art. 376, § 4º, no art. 377, parágrafo único, inciso II, no art. 382, § 4º, e no art. 587, parágrafo único, todos da Resolução CGIBS nº 6, de 30 de abril de 2026, e a aprovação deste Ato Conjunto pelo Conselho Superior do CGIBS em sua 22ª Reunião Extraordinária, realizada em 11 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 
-Art.1º Este Ato Conjunto disciplina a aplicação do Índice Nacional de Preços ao Consumidor Amplo - IPCA para fins de atualização monetária dos seguintes valores:
+Art. 1º Este Ato Conjunto disciplina a aplicação do Índice Nacional de Preços ao Consumidor Amplo - IPCA para fins de atualização monetária dos seguintes valores:
 
 I - patrimônio líquido da empresa comercial exportadora, de que tratam os arts. 97, caput, inciso II, e § 9º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, para fins da suspensão do pagamento da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS;
 

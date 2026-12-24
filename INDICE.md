@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-23. Total: 134 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-24. Total: 139 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -122,6 +122,10 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 21, de 18/12/2026 — Recálculo da CBS e do IBS na alienação de unidades de incorporação imobiliária ou parcelamento do solo quando o redutor de ajuste usou valor estimado | [ato-conjunto-rfb-cgibs-21-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-21-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155279) | vigente |
 | Ato Conjunto RFB/CGIBS nº 22, de 18/12/2026 — Laudo de avaliação da deficiência e do TEA e reconhecimento da redução a zero da CBS e do IBS na aquisição de automóveis | [ato-conjunto-rfb-cgibs-22-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-22-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155274) | vigente |
 | Ato Conjunto RFB/CGIBS nº 23, de 18/12/2026 — Base de cálculo da CBS e do IBS nos seguros de ramos elementares e de pessoas sem cobertura por sobrevivência (art. 319, § 5º, I, dos regulamentos) | [ato-conjunto-rfb-cgibs-23-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-23-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155277) | vigente |
+| Ato Conjunto RFB/CGIBS nº 24, de 22/12/2026 — Habilitação para suspensão da CBS e do IBS no fornecimento a empresa comercial exportadora e de produtos agropecuários in natura para industrialização destinada à exportação | [ato-conjunto-rfb-cgibs-24-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-24-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155341) | vigente |
+| Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026 — Limites e parâmetros percentuais sobre o valor de referência de imóveis para o valor de mercado na locação, cessão, arrendamento e direitos reais não onerosos ou abaixo do mercado | [ato-conjunto-rfb-cgibs-25-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-25-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155344) | vigente |
+| Ato Conjunto RFB/CGIBS nº 26, de 22/12/2026 — Suspensão da CBS e do IBS na aquisição de hidrocarbonetos líquidos não combustíveis e gás natural, inclusive nafta, por centrais petroquímicas | [ato-conjunto-rfb-cgibs-26-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-26-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155342) | vigente |
+| Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026 — Altera o Ato Conjunto RFB/CGIBS nº 4/2026 (datas de início da obrigatoriedade dos documentos fiscais eletrônicos) | [ato-conjunto-rfb-cgibs-27-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-27-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155343) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -159,6 +163,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Portaria MF nº 3.543, de 30/11/2026 — Substitui o Anexo da Portaria MF nº 3.074/2026 (alíquotas da CBS sobre combustíveis) | [portaria-mf-3543-2026.md](legislacao/09-ministerio-da-fazenda/portaria-mf-3543-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154804) | vigente |
 | Portaria Conjunta MF/CGIBS nº 16, de 16/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS na contratação de transportador autônomo de carga pessoa física não contribuinte ou MEI | [portaria-conjunta-mf-cgibs-16-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155226) | vigente |
 | Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS nas aquisições de produtor rural ou produtor rural integrado não contribuinte | [portaria-conjunta-mf-cgibs-17-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155225) | vigente |
+| Portaria Conjunta STN/RFB nº 18, de 21/12/2026 — Pré-autorização de pagamentos no Siafi no âmbito da reforma tributária do consumo | [portaria-conjunta-stn-rfb-18-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-stn-rfb-18-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155339) | vigente |
 
 ## Receita Federal (Portarias, INs, ADI)
 

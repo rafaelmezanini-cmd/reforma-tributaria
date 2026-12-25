@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-24. Total: 139 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-25. Total: 140 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
 
@@ -182,6 +182,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | IN RFB nº 2.345/2026 — Adequa o Comprovante de Inscrição do CNPJ às alterações do cadastro | [in-rfb-2345-2026.md](legislacao/10-receita-federal/in-rfb-2345-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153688) | vigente |
 | ADI RFB nº 2/2026 — Aplicação do art. 173 da LC 227/2026 (prazos processuais do Decreto 70.235/1972) | [adi-rfb-02-2026.md](legislacao/10-receita-federal/adi-rfb-02-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149140) | vigente |
 | Portaria Cotec nº 342/2026 — Publicação no GitHub das Calculadoras de Tributos (Regime Regular e Simples) e DANFSe Service | [portaria-cotec-342-2026.md](legislacao/10-receita-federal/portaria-cotec-342-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154581) | vigente |
+| Portaria Cotec nº 350, de 23/12/2026 — Acesso das administrações tributárias estaduais, distrital e municipais aos dados cadastrais da RFB na forma do art. 59 da LC 214/2025 (HOD até 30/6/2027) | [portaria-cotec-350-2026.md](legislacao/10-receita-federal/portaria-cotec-350-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155371) | vigente |
 | Instrução Normativa RFB nº 2.355/2026 — Altera a IN RFB 2.055/2021 (restituição, compensação e ressarcimento) para a CBS | [in-rfb-2355-2026.md](legislacao/10-receita-federal/in-rfb-2355-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155086) | vigente |
 | ADI RFB nº 9, de 10/12/2026 — Habilitações, coabilitações e autorizações de veículos expedidas com base no PIS/Cofins e IPI continuam eficazes a partir de 1º/1/2027 para os benefícios e regimes especiais da CBS e do IS (Reidi, Reporto, Repetro, Padis, RET, Recine, Rehidro; LC 214, arts. 149 e 420) | [adi-rfb-09-2026.md](legislacao/10-receita-federal/adi-rfb-09-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155228) | vigente |
 | ADI RFB nº 10, de 15/12/2026 — Crédito presumido sobre o estoque em 1º/1/2027 (LC 214, art. 381) para optantes do Simples Nacional que recolham a CBS pelo regime regular | [adi-rfb-10-2026.md](legislacao/10-receita-federal/adi-rfb-10-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155151) | vigente |

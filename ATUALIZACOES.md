@@ -3,6 +3,15 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-25
+
+Rotina diária: 1 norma nova (o catálogo passou de 139 para 140). Nenhum texto existente mudou.
+
+**Portaria Cotec nº 350, de 23/12/2026** (DOU de 24/12/2026)
+- Altera a Portaria Cotec 54/2017, que trata do acesso de órgãos convenentes aos dados da Receita.
+- As administrações tributárias estaduais, distrital e municipais passam a acessar os dados cadastrais na forma do **art. 59 da LC 214/2025** (cadastro com identificação única: CPF, CNPJ e CIB).
+- O acesso aos cadastros CPF e CNPJ pela solução HOD continua admitido, excepcionalmente, **até 30/6/2027**.
+
 ## 2026-12-24
 
 Rotina diária: 5 normas novas (o catálogo passou de 134 para 139). Também mudaram três textos:

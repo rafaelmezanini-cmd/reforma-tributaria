@@ -655,5 +655,17 @@
   "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155371",
   "vigente": true,
   "titulo_gerado": "Portaria Cotec nº 350, de 23/12/2026 — Acesso das administrações tributárias estaduais, distrital e municipais aos dados cadastrais da RFB na forma do art. 59 da LC 214/2025 (HOD até 30/6/2027)"
+ },
+ "comunicado-rfb-cgibs-adiamento-2027": {
+  "url_fonte": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+  "titulo_gerado": "Comunicado conjunto Receita Federal/CGIBS (23/12/2026, atualizado em 28/12/2026) — adiamento do início da cobrança da CBS, do IBS e do Imposto Seletivo para 1º/3/2027: documentos fiscais, PNCT, cadastros, sistemas, créditos de PIS/Cofins, importação, cashback (perguntas e respostas)"
+ },
+ "nota-pgfn-decisao-stf-adiamento-2027": {
+  "url_fonte": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+  "titulo_gerado": "Nota da PGFN (23/12/2026, atualizada em 28/12/2026) — cumprimento da decisão do Min. Dias Toffoli nas ADIs 8.053 e 8.071: suspensão, de 1º/1 a 28/2/2027, da eficácia das regras que alterariam a tributação; destaque do Min. Flávio Dino não suspende a decisão"
+ },
+ "nota-agu-homologacao-acordo-adiamento-2027": {
+  "url_fonte": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+  "titulo_gerado": "Nota da AGU (21/12/2026) — Ministro Toffoli homologa acordo e adia para 1º/3/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo (ADIs 8.053 e 8.071)"
  }
 }

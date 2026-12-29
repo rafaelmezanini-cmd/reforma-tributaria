@@ -1013,6 +1013,30 @@
    "url": "https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-norma-pl.html"
   },
   {
+   "id": "comunicado-rfb-cgibs-adiamento-2027",
+   "titulo": "Comunicado conjunto Receita Federal/CGIBS (23/12/2026, atualizado em 28/12/2026) — adiamento do início da cobrança da CBS, do IBS e do Imposto Seletivo para 1º/3/2027: documentos fiscais, PNCT, cadastros, sistemas, créditos de PIS/Cofins, importação, cashback (perguntas e respostas)",
+   "categoria": "14-stf-e-comunicados-oficiais",
+   "fonte": "govbr",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "situacao": "Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário)"
+  },
+  {
+   "id": "nota-pgfn-decisao-stf-adiamento-2027",
+   "titulo": "Nota da PGFN (23/12/2026, atualizada em 28/12/2026) — cumprimento da decisão do Min. Dias Toffoli nas ADIs 8.053 e 8.071: suspensão, de 1º/1 a 28/2/2027, da eficácia das regras que alterariam a tributação; destaque do Min. Flávio Dino não suspende a decisão",
+   "categoria": "14-stf-e-comunicados-oficiais",
+   "fonte": "govbr",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+   "situacao": "Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário)"
+  },
+  {
+   "id": "nota-agu-homologacao-acordo-adiamento-2027",
+   "titulo": "Nota da AGU (21/12/2026) — Ministro Toffoli homologa acordo e adia para 1º/3/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo (ADIs 8.053 e 8.071)",
+   "categoria": "14-stf-e-comunicados-oficiais",
+   "fonte": "govbr",
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+   "situacao": "Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário)"
+  },
+  {
    "id": "lc-123-2006-simples-nacional",
    "titulo": "Lei Complementar nº 123/2006 — Estatuto da ME/EPP e Simples Nacional (consolidada; alterada pela LC 214/2025 para o IBS/CBS)",
    "categoria": "90-correlatas",

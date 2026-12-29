@@ -16,6 +16,8 @@ Fontes:
   receita   -> Sistema de Normas da Receita Federal (texto vigente/compilado via API pública)
   senado    -> Senado Federal (publicação original + anexos + retificações), para normas que a Câmara
                ainda não indexou; trocar por "camara" quando o texto consolidado estiver disponível
+  govbr     -> nota/comunicado oficial publicado em www.gov.br (Fazenda, Receita, PGFN, AGU): extrai o
+               corpo da página (#parent-fieldname-text) com título, subtítulo e datas de publicação/atualização
 
 Requisitos: python3, pandoc, pdftotext (poppler-utils), python3-bs4 e markdownify (opcional).
 """
@@ -572,6 +574,47 @@ def senado_md(item):
     return "\n\n".join(partes) + "\n", extra
 
 
+# ----------------------------------------------------------------------------- gov.br (notas oficiais)
+def govbr_md(url):
+    """Extrai de uma página de notícia/nota do portal gov.br (Plone) o título, o subtítulo, as datas e o corpo."""
+    from bs4 import BeautifulSoup
+    try:
+        from markdownify import markdownify as mdf
+    except Exception:  # noqa: BLE001
+        mdf = None
+    raw = baixar(url)
+    sopa = BeautifulSoup(raw.decode("utf-8", "replace"), "html.parser")
+    corpo = sopa.find(id="parent-fieldname-text")
+    if corpo is None:
+        raise RuntimeError("corpo da nota (#parent-fieldname-text) não encontrado na página do gov.br")
+    def txt(sel):
+        el = sopa.select_one(sel)
+        return " ".join(el.get_text(" ").split()) if el else None
+    titulo = txt("h1.documentFirstHeading")
+    subtitulo = txt(".documentDescription")
+    publicado = txt(".documentPublished")
+    atualizado = txt(".documentModified")
+    for lixo in corpo.select("script, style, iframe, blockquote.instagram-media"):
+        lixo.decompose()
+    if mdf:
+        texto = mdf(str(corpo), heading_style="ATX", bullets="-").strip()
+    else:
+        texto = "\n\n".join(" ".join(p.get_text(" ").split()) for p in corpo.find_all(["p", "li", "h2", "h3"]))
+    texto = re.sub(r"\n{3,}", "\n\n", texto)
+    partes = [f"# {titulo}" if titulo else "", f"> {subtitulo}" if subtitulo else ""]
+    datas = " · ".join(x for x in (publicado, atualizado) if x)
+    if datas:
+        partes.append(f"*{datas}*")
+    partes.append(texto)
+    def data(rotulo):
+        m = re.search(r"(\d{2}/\d{2}/\d{4})", rotulo or "")
+        return m.group(1) if m else None
+    extra = {"url_fonte": url, "subtitulo": subtitulo, "publicado_em": data(publicado),
+             "atualizado_no_portal_em": data(atualizado),
+             "tipo_texto": "nota/comunicado oficial (gov.br) — não é norma; orienta a aplicação da decisão do STF"}
+    return "\n\n".join(x for x in partes if x) + "\n", raw, extra
+
+
 def processar(item):
     cat_dir = os.path.join(DIR_LEG, item["categoria"])
     destino = os.path.join(cat_dir, item["id"] + ".md")
@@ -660,6 +703,9 @@ def processar(item):
             extra["pdf_cgibs"] = item["pdf_cgibs"]
     elif fonte == "senado":
         md, extra = senado_md(item)
+    elif fonte == "govbr":
+        md, raw, extra = govbr_md(item["url"])
+        salvar(os.path.join(DIR_ORIG, "govbr", item["id"] + ".html"), raw)
     else:
         raise RuntimeError(f"fonte desconhecida: {fonte}")
     mudou = salvar_se_mudou(destino, cabecalho(item, extra) + md)
@@ -673,7 +719,7 @@ def gerar_indice(catalogo, resultados):
         "",
         f"Gerado automaticamente por `scripts/atualizar.py` em {HOJE}. Total: {len(catalogo)} normas.",
         "",
-        "Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).",
+        "Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado); **gov.br** = nota/comunicado oficial publicado no portal gov.br (não normativo).",
         "",
     ]
     nomes = {
@@ -691,9 +737,10 @@ def gerar_indice(catalogo, resultados):
         "11-simples-nacional": "Simples Nacional (CGSN) — opção pelo regime regular do IBS/CBS",
         "12-guias-orientativos": "Guias orientativos (não normativos)",
         "13-senado-federal": "Senado Federal (Resoluções — alíquotas de referência)",
+        "14-stf-e-comunicados-oficiais": "STF (acordo que adia o início da cobrança para 1º/3/2027) e comunicados oficiais",
         "90-correlatas": "Legislação correlata",
     }
-    rotulo = {"camara": "Câmara", "url_html": "Câmara", "camara_cf": "Câmara", "cgibs_pdf": "CGIBS", "receita": "Receita", "senado": "Senado"}
+    rotulo = {"camara": "Câmara", "url_html": "Câmara", "camara_cf": "Câmara", "cgibs_pdf": "CGIBS", "receita": "Receita", "senado": "Senado", "govbr": "gov.br"}
     atual = None
     for it in catalogo:
         if it["categoria"] != atual:

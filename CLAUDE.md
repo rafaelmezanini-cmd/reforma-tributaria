@@ -7,6 +7,24 @@ para Markdown e pesquisável. É atualizado por uma rotina diária (ver "Atualiz
 
 ## Regra principal
 
+**ATENÇÃO — início da cobrança adiado para 1º/3/2027 (decisão do STF de 21/12/2026).** O Min. Dias Toffoli
+homologou, *ad referendum* do Plenário (ADIs 8.053 e 8.071; exceto a cláusula 7.2), acordo entre a União, o CGIBS e as
+confederações empresariais: **suspensão, de 1º/1 a 28/2/2027, da eficácia das regras constitucionais e legais que
+alterariam a tributação**; a cobrança da **CBS**, das **novas alíquotas do IBS** e do **Imposto Seletivo** começa em
+**1º/3/2027** (data "excepcional, única e improrrogável", sem reabrir anterioridade). Até 28/2/2027 seguem **PIS/Cofins, IPI
+e IOF-Seguros** (inclusive na importação) e as escriturações atuais; ICMS e ISS seguem normalmente. O cronograma dos
+documentos fiscais (AC 4, alterado pelos AC 7 e 27) foi mantido, mas o destaque de CBS (10,4%) e IBS (0,1%) a partir de
+1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) será
+prorrogado até 28/2/2027; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
+(IN a ajustar); cashback a partir de compras de março de 2027. **Os textos legais deste repositório (LC 214, ADCT, Lei
+15.588 — cujo art. 40, III, previa o IS em 2/2/2027 —, AC 15 etc.) NÃO foram alterados** e ainda trazem as datas
+originais: ao responder sobre datas de início em 2027, aplique o adiamento. Situação: decisão com eficácia imediata; o
+referendo no Plenário Virtual foi interrompido em 22/12/2026 por destaque do Min. Flávio Dino (vai ao plenário físico,
+data a definir), o que segundo a PGFN/AGU não suspende a decisão. Antes do acordo, em 18/12/2026, o Plenário havia mantido
+o início em 1º/1/2027. Fontes na base: `legislacao/14-stf-e-comunicados-oficiais/` (comunicado conjunto RFB/CGIBS com
+perguntas e respostas, nota da PGFN e nota da AGU). O texto da decisão do STF não está na base (portal do STF inacessível
+daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina diária.
+
 **Sempre que o usuário perguntar qualquer coisa sobre a reforma tributária** (IBS, CBS, Imposto
 Seletivo, Comitê Gestor/CGIBS, split payment, créditos/não cumulatividade, alíquotas, reduções,
 regimes diferenciados/específicos, Simples Nacional no novo modelo, cashback/devolução,
@@ -97,6 +115,8 @@ legislacao/
                               IBS/CBS no PGDAS-D e na apuração assistida; tabelas de 2027-2028 e de 2029)
   12-guias-orientativos/      Guia do CGIBS (não normativo)
   13-senado-federal/          Resolução do Senado nº 61/2026 (alíquota de referência da CBS para 2027)
+  14-stf-e-comunicados-oficiais/  adiamento para 1º/3/2027 (STF, ADIs 8.053 e 8.071): comunicado conjunto RFB/CGIBS,
+                              notas da PGFN e da AGU (gov.br; não normativos)
   90-correlatas/              LC 123/2006, LC 225/2026, LC 236/2026, Lei 15.270/2025 (IR)
 originais/                    arquivos baixados (HTML/PDF/JSON) — fonte da conversão
 scripts/catalogo.json         lista de normas (o que baixar e de onde)
@@ -120,11 +140,11 @@ python3 -I scripts/atualizar.py --so lc-214-2025   # só uma norma
 
 Para incluir uma norma nova, acrescente um item em `scripts/catalogo.json` (fontes: `camara`,
 `camara_cf`, `url_html`, `cgibs_pdf`, `receita`, `senado` (texto original do Senado, para normas que a
-Câmara ainda não indexou); atos da Receita aceitam `"retificacoes": [idAto]` e `"pdf_cgibs"` — se o
+Câmara ainda não indexou); `govbr` (nota/comunicado oficial de www.gov.br); atos da Receita aceitam `"retificacoes": [idAto]` e `"pdf_cgibs"` — se o
 visualizador da Receita estiver fora do ar, um ato novo entra provisoriamente com o texto do PDF do DOU publicado
 pelo CGIBS (`tipo_texto: "provisório..."`) e é substituído na próxima execução com a Receita no ar) e
 rode o script. Item analisado e deixado de fora: registre a chave em `scripts/ignorados.json`.
 Registre cada atualização em `ATUALIZACOES.md`. Hosts usados: www2.camara.leg.br,
 www.camara.leg.br, cgibs.gov.br, normas.receita.fazenda.gov.br, normasinternet2.receita.fazenda.gov.br,
-legis.senado.leg.br. (O Planalto e o DOU bloqueiam acesso de fora do Brasil; por isso a fonte
+legis.senado.leg.br, www.gov.br. (O Planalto e o DOU bloqueiam acesso de fora do Brasil; por isso a fonte
 principal das leis e decretos é o texto da Câmara dos Deputados.)

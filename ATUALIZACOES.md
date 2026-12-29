@@ -3,6 +3,38 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-29
+
+Inclusão manual, a partir da pesquisa na web da rotina diária: 3 documentos novos (o catálogo passou de 140 para 143).
+Nenhum texto existente mudou: a rotina conferiu as 140 normas sem falhas.
+
+**Adiamento do início da cobrança para 1º/3/2027 (STF, ADIs 8.053 e 8.071)**
+- Em 21/12/2026, o Min. Dias Toffoli homologou, *ad referendum* do Plenário, o "Instrumento de Acordo e Composição Judicial"
+  entre a União, o CGIBS e as confederações (CNA, CNC, CNT, CNI e CNS), exceto a cláusula 7.2. A decisão tem eficácia imediata.
+- Efeito: suspensão, de 1º/1 a 28/2/2027, da eficácia das disposições constitucionais e legais que alterariam a tributação.
+  A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em **1º/3/2027** (data "excepcional, única e
+  improrrogável"). Até 28/2/2027 seguem PIS/Cofins, IPI e IOF-Seguros (também na importação), com as escriturações atuais.
+- Documentos fiscais: o cronograma do AC 4 (alterado pelos AC 7 e 27) fica mantido; de 1º/1 a 28/2/2027 o destaque de CBS
+  (10,4%) e IBS (0,1%) é teste, sem recolhimento. O Simples Nacional "puro" não precisa destacar até 28/2/2027. O destaque do
+  IS só começa em 1º/3/2027.
+- Anunciados, ainda sem ato publicado: prorrogação do PNCT de 2026 (AC 5) até 28/2/2027; IN para usar na CBS, a partir de
+  março, os créditos de PIS/Cofins de jan./fev. de 2027; demais "ajustes nos atos normativos e técnicos" "nos próximos dias".
+- Situação do referendo: o julgamento no Plenário Virtual (21–22/12) foi interrompido por destaque do Min. Flávio Dino e vai
+  ao plenário físico, em data a definir. Para a PGFN e a AGU, o destaque não suspende a decisão. Antes do acordo, em
+  18/12/2026, o Plenário havia mantido o início em 1º/1/2027.
+- **Os textos da LC 214, do ADCT, da Lei 15.588/2026 (art. 40, III: IS a partir de 2/2/2027), do AC 15 etc. não mudaram**
+  e continuam com as datas originais. O aviso foi posto no topo de CLAUDE.md, da skill e do README.
+- Entraram na nova pasta `legislacao/14-stf-e-comunicados-oficiais/` (fonte nova `govbr` no `atualizar.py`; documentos não
+  normativos):
+  - `comunicado-rfb-cgibs-adiamento-2027` — comunicado conjunto RFB/CGIBS de 23/12/2026, atualizado em 28/12/2026, com
+    perguntas e respostas (DF-e, cadastros, sistemas BETA/PILOTO, apuração assistida, créditos de PIS/Cofins, importação,
+    comerciais exportadoras, cashback).
+  - `nota-pgfn-decisao-stf-adiamento-2027` — nota da PGFN de 23/12/2026, atualizada em 28/12/2026.
+  - `nota-agu-homologacao-acordo-adiamento-2027` — nota da AGU de 21/12/2026.
+- O texto da própria decisão do STF não entrou: o portal do STF não é acessível deste ambiente.
+- Por que só agora: a decisão é judicial e não aparece nas fontes que a rotina monitora (Câmara, CGIBS, Receita e Senado).
+  Ela foi achada na pesquisa na web de 29/12.
+
 ## 2026-12-25
 
 Rotina diária: 1 norma nova (o catálogo passou de 139 para 140). Nenhum texto existente mudou.

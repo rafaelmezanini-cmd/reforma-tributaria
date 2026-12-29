@@ -1,8 +1,8 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-25. Total: 140 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-29. Total: 143 normas.
 
-Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado).
+Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado); **gov.br** = nota/comunicado oficial publicado no portal gov.br (não normativo).
 
 
 ## Constituição e Emenda Constitucional
@@ -210,6 +210,14 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Norma | Arquivo | Fonte | Situação |
 |---|---|---|---|
 | Resolução do Senado Federal nº 61, de 10/12/2026 — Alíquota de referência da CBS para 2027 e redutor nas compras governamentais | [resolucao-senado-61-2026.md](legislacao/13-senado-federal/resolucao-senado-61-2026.md) | [Câmara](https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-norma-pl.html) | Não consta revogação expressa |
+
+## STF (acordo que adia o início da cobrança para 1º/3/2027) e comunicados oficiais
+
+| Norma | Arquivo | Fonte | Situação |
+|---|---|---|---|
+| Comunicado conjunto Receita Federal/CGIBS (23/12/2026, atualizado em 28/12/2026) — adiamento do início da cobrança da CBS, do IBS e do Imposto Seletivo para 1º/3/2027: documentos fiscais, PNCT, cadastros, sistemas, créditos de PIS/Cofins, importação, cashback (perguntas e respostas) | [comunicado-rfb-cgibs-adiamento-2027.md](legislacao/14-stf-e-comunicados-oficiais/comunicado-rfb-cgibs-adiamento-2027.md) | [gov.br](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria) | Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário) |
+| Nota da PGFN (23/12/2026, atualizada em 28/12/2026) — cumprimento da decisão do Min. Dias Toffoli nas ADIs 8.053 e 8.071: suspensão, de 1º/1 a 28/2/2027, da eficácia das regras que alterariam a tributação; destaque do Min. Flávio Dino não suspende a decisão | [nota-pgfn-decisao-stf-adiamento-2027.md](legislacao/14-stf-e-comunicados-oficiais/nota-pgfn-decisao-stf-adiamento-2027.md) | [gov.br](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) | Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário) |
+| Nota da AGU (21/12/2026) — Ministro Toffoli homologa acordo e adia para 1º/3/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo (ADIs 8.053 e 8.071) | [nota-agu-homologacao-acordo-adiamento-2027.md](legislacao/14-stf-e-comunicados-oficiais/nota-agu-homologacao-acordo-adiamento-2027.md) | [gov.br](https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1) | Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário) |
 
 ## Legislação correlata
 

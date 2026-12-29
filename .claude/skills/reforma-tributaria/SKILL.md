@@ -1,12 +1,30 @@
 ---
 name: reforma-tributaria
-description: Consulta a legislação oficial da Reforma Tributária do consumo (EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, LC 235/2026, LC 239/2026, LC 242/2026, Lei 15.588/2026 (Imposto Seletivo 2027), MP 1.399/2026, Regulamento da CBS - Decreto 12.955/2026 consolidado, Regulamento do IBS - Resolução CGIBS 6/2026 e alterações (Res. 13 e 23/2026), resolução do Senado com a alíquota de referência da CBS 2027, resoluções e portarias do Comitê Gestor, atos conjuntos RFB/CGIBS, portarias MF/RFB, resoluções CGSN). Use SEMPRE que o usuário perguntar sobre reforma tributária, IBS, CBS, Imposto Seletivo, Comitê Gestor/CGIBS, split payment, créditos, alíquotas, reduções de alíquota, regimes diferenciados ou específicos, Simples Nacional no IBS/CBS, cashback/devolução personalizada, transição 2026-2033, documentos fiscais (NF-e, NFS-e etc.) com IBS/CBS, obrigações acessórias, compensação de benefícios de ICMS ou qualquer dispositivo dessas normas. As respostas devem ser fundamentadas nos textos e citar artigo e norma.
+description: Consulta a legislação oficial da Reforma Tributária do consumo (EC 132/2023, EC 143/2026, LC 214/2025, LC 227/2026, LC 235/2026, LC 239/2026, LC 242/2026, Lei 15.588/2026 (Imposto Seletivo 2027), MP 1.399/2026, Regulamento da CBS - Decreto 12.955/2026 consolidado, Regulamento do IBS - Resolução CGIBS 6/2026 e alterações (Res. 13 e 23/2026), resolução do Senado com a alíquota de referência da CBS 2027, resoluções e portarias do Comitê Gestor, atos conjuntos RFB/CGIBS, portarias MF/RFB, resoluções CGSN; adiamento do início da cobrança para 1º/3/2027 por decisão do STF). Use SEMPRE que o usuário perguntar sobre reforma tributária, IBS, CBS, Imposto Seletivo, Comitê Gestor/CGIBS, split payment, créditos, alíquotas, reduções de alíquota, regimes diferenciados ou específicos, Simples Nacional no IBS/CBS, cashback/devolução personalizada, transição 2026-2033, documentos fiscais (NF-e, NFS-e etc.) com IBS/CBS, obrigações acessórias, compensação de benefícios de ICMS ou qualquer dispositivo dessas normas. As respostas devem ser fundamentadas nos textos e citar artigo e norma.
 ---
 
 # Consulta à legislação da Reforma Tributária
 
 Os caminhos abaixo são relativos à raiz do repositório `reforma-tributaria` (ou à pasta desta
 skill, quando instalada como pacote): `INDICE.md`, `SUMARIO.md` e a pasta `legislacao/`.
+
+**ATENÇÃO — início da cobrança adiado para 1º/3/2027 (decisão do STF de 21/12/2026).** O Min. Dias Toffoli
+homologou, *ad referendum* do Plenário (ADIs 8.053 e 8.071; exceto a cláusula 7.2), acordo entre a União, o CGIBS e as
+confederações empresariais: **suspensão, de 1º/1 a 28/2/2027, da eficácia das regras constitucionais e legais que
+alterariam a tributação**; a cobrança da **CBS**, das **novas alíquotas do IBS** e do **Imposto Seletivo** começa em
+**1º/3/2027** (data "excepcional, única e improrrogável", sem reabrir anterioridade). Até 28/2/2027 seguem **PIS/Cofins, IPI
+e IOF-Seguros** (inclusive na importação) e as escriturações atuais; ICMS e ISS seguem normalmente. O cronograma dos
+documentos fiscais (AC 4, alterado pelos AC 7 e 27) foi mantido, mas o destaque de CBS (10,4%) e IBS (0,1%) a partir de
+1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) será
+prorrogado até 28/2/2027; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
+(IN a ajustar); cashback a partir de compras de março de 2027. **Os textos legais deste repositório (LC 214, ADCT, Lei
+15.588 — cujo art. 40, III, previa o IS em 2/2/2027 —, AC 15 etc.) NÃO foram alterados** e ainda trazem as datas
+originais: ao responder sobre datas de início em 2027, aplique o adiamento. Situação: decisão com eficácia imediata; o
+referendo no Plenário Virtual foi interrompido em 22/12/2026 por destaque do Min. Flávio Dino (vai ao plenário físico,
+data a definir), o que segundo a PGFN/AGU não suspende a decisão. Antes do acordo, em 18/12/2026, o Plenário havia mantido
+o início em 1º/1/2027. Fontes na base: `legislacao/14-stf-e-comunicados-oficiais/` (comunicado conjunto RFB/CGIBS com
+perguntas e respostas, nota da PGFN e nota da AGU). O texto da decisão do STF não está na base (portal do STF inacessível
+daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina diária.
 
 ## Procedimento obrigatório
 
@@ -45,6 +63,9 @@ skill, quando instalada como pacote): `INDICE.md`, `SUMARIO.md` e a pasta `legis
      a 34, e Anexos I a VI; efeitos a partir de 2/2/2027; incorporou a MP 1.399/2026) e ADCT, arts. 126
      e 126-A (redação da EC 143/2026).
    - Percentuais de crédito presumido em 2027: Portarias Conjuntas MF/CGIBS 16 e 17/2026 (pasta 09).
+   - Adiamento para 1º/3/2027 (STF): `legislacao/14-stf-e-comunicados-oficiais/` — o comunicado conjunto
+     RFB/CGIBS traz perguntas e respostas sobre DF-e, PNCT, cadastros, sistemas, créditos de PIS/Cofins,
+     importação e cashback.
    - Simples Nacional: LC 214 (alterações à LC 123), `legislacao/11-simples-nacional/` e
      `legislacao/90-correlatas/lc-123-2006-simples-nacional.md`.
 5. **Vigência**: observe as anotações "(Redação dada pela ...)", "(Revogado pela ...)",

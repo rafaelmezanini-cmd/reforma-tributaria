@@ -48,6 +48,7 @@ NOMES = {
     "11-simples-nacional": "Simples Nacional (CGSN)",
     "12-guias-orientativos": "Guias orientativos (não normativos)",
     "13-senado-federal": "Senado Federal (alíquotas de referência)",
+    "14-stf-e-comunicados-oficiais": "STF (adiamento para 1º/3/2027) e comunicados oficiais",
     "90-correlatas": "Legislação correlata",
 }
 

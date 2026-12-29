@@ -9,6 +9,12 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 - **Textos:** pasta [`legislacao/`](legislacao/) · **Originais (HTML/PDF/JSON):** pasta [`originais/`](originais/)
 - **Histórico de atualizações:** [`ATUALIZACOES.md`](ATUALIZACOES.md)
 
+> **Atenção — início da cobrança adiado para 1º/3/2027.** Em 21/12/2026 o Min. Dias Toffoli (STF, ADIs 8.053 e 8.071)
+> homologou, *ad referendum* do Plenário, acordo que suspende de 1º/1 a 28/2/2027 a eficácia das regras que alterariam
+> a tributação: CBS, novas alíquotas do IBS e Imposto Seletivo começam em 1º/3/2027; até 28/2/2027 seguem PIS/Cofins,
+> IPI e IOF-Seguros. Os textos legais da base ainda trazem as datas originais. Ver
+> [`legislacao/14-stf-e-comunicados-oficiais/`](legislacao/14-stf-e-comunicados-oficiais/).
+
 ## Principais normas
 
 | Norma | Conteúdo |
@@ -25,6 +31,7 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 | Decreto 12.955/2026 (consolidado) | Regulamento da CBS (alterado pelos Decretos 13.075, 13.133 e 13.194/2026) |
 | Resolução CGIBS 6/2026 | Regulamento do IBS (alterado pelas Resoluções CGIBS 13/2026 e 23/2026) |
 | Resolução do Senado 61/2026 | Alíquota de referência da CBS para 2027 (10,5%) e redutor das compras governamentais |
+| Decisão do STF de 21/12/2026 (ADIs 8.053 e 8.071) — comunicados oficiais | Adiamento do início da cobrança da CBS, das novas alíquotas do IBS e do IS para 1º/3/2027: comunicado conjunto RFB/CGIBS (perguntas e respostas), notas da PGFN e da AGU |
 | Atos Conjuntos RFB/CGIBS 1/2025 a 27/2026 | Obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA, serviços financeiros importados, prazos de recolhimento em 2027, retorno de bens, drawback, Reporto, base na importação, incorporação imobiliária (créditos e recálculo), automóveis PcD/TEA, seguros, suspensões (exportação, petroquímica), valor de mercado de imóveis |
 | Atos Técnicos Conjuntos 1 a 17/2026 | Notas técnicas dos DF-e, split payment, DeRE, Duimp, NFS-e etc. |
 | Portarias MF/CGIBS, MF, RFB; Resoluções CGSN | Metodologia de alíquotas, CBS sobre combustíveis, percentuais de crédito presumido em 2027, piloto RTC-CBS, Simples Nacional |

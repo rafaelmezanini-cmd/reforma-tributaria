@@ -15,8 +15,9 @@ alterariam a tributação**; a cobrança da **CBS**, das **novas alíquotas do I
 **1º/3/2027** (data "excepcional, única e improrrogável", sem reabrir anterioridade). Até 28/2/2027 seguem **PIS/Cofins, IPI
 e IOF-Seguros** (inclusive na importação) e as escriturações atuais; ICMS e ISS seguem normalmente. O cronograma dos
 documentos fiscais (AC 4, alterado pelos AC 7 e 27) foi mantido, mas o destaque de CBS (10,4%) e IBS (0,1%) a partir de
-1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) será
-prorrogado até 28/2/2027; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
+1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) foi
+estendido a 1º/1–28/2/2027 pelo **AC 28/2026**; no Simples Nacional, a **Resolução CGSN 200/2026** suspende de 1º/1 a
+28/2/2027 os dispositivos das Res. CGSN 186, 190, 196 e 199 que mudariam a tributação; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
 (IN a ajustar); cashback a partir de compras de março de 2027. **Os textos legais deste repositório (LC 214, ADCT, Lei
 15.588 — cujo art. 40, III, previa o IS em 2/2/2027 —, AC 15 etc.) NÃO foram alterados** e ainda trazem as datas
 originais: ao responder sobre datas de início em 2027, aplique o adiamento. Situação: decisão com eficácia imediata; o
@@ -52,13 +53,16 @@ daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina d
      AC 20 e 21 = incorporação imobiliária/parcelamento do solo (alocação de créditos e recálculo);
      AC 22 = automóveis PcD/TEA; AC 23 = seguros, receitas de ativos garantidores; AC 24 = habilitação
      para suspensão na exportação indireta; AC 25 = valor de mercado de imóveis; AC 26 = suspensão para
-     centrais petroquímicas; AC 27 = altera o AC 4, datas de emissão dos DF-e em 1º/3/2027)
+     centrais petroquímicas; AC 27 = altera o AC 4, datas de emissão dos DF-e em 1º/3/2027; AC 28 = PNCT estendido
+     a 1º/1–28/2/2027; AC 29 = alíquotas da CBS e do IBS em 2027)
      e `legislacao/08-atos-tecnicos-conjuntos/`.
    - **LC 242/2026** (efeitos em 1º/1/2027) alterou a LC 214 (arts. 10-A, 12 § 8º, 80 § 1º III, 170 § 2º,
      170-A, 283, 284 e 287 — aviação, transporte internacional, resíduos sólidos). Enquanto o texto
      consolidado da LC 214 trouxer só "(Vide Lei Complementar nº 242...)", leia a nova redação em
      `legislacao/02-leis-complementares/lc-242-2026.md` (art. 3º).
-   - Alíquota de referência da CBS 2027: `legislacao/13-senado-federal/resolucao-senado-61-2026.md`.
+   - Alíquota de referência da CBS 2027: `legislacao/13-senado-federal/resolucao-senado-61-2026.md`; alíquotas
+     efetivas da CBS (10,4% sem lei específica) e do IBS (0,05% + 0,05%) em 2027, alíquotas agregadas dos regimes
+     específicos e redutor de compras governamentais (39,7%): `legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-29-2026.md`.
    - Imposto Seletivo 2027: `legislacao/02-leis-ordinarias/lei-15588-2026.md` (Capítulo IV, arts. 17
      a 34, e Anexos I a VI; efeitos a partir de 2/2/2027; incorporou a MP 1.399/2026) e ADCT, arts. 126
      e 126-A (redação da EC 143/2026).
@@ -66,7 +70,8 @@ daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina d
    - Adiamento para 1º/3/2027 (STF): `legislacao/14-stf-e-comunicados-oficiais/` — o comunicado conjunto
      RFB/CGIBS traz perguntas e respostas sobre DF-e, PNCT, cadastros, sistemas, créditos de PIS/Cofins,
      importação e cashback.
-   - Simples Nacional: LC 214 (alterações à LC 123), `legislacao/11-simples-nacional/` e
+   - Simples Nacional: LC 214 (alterações à LC 123), `legislacao/11-simples-nacional/` (a Res. CGSN 200/2026 suspende,
+     de 1º/1 a 28/2/2027, os dispositivos das Res. 186, 190, 196 e 199 que mudariam a tributação) e
      `legislacao/90-correlatas/lc-123-2006-simples-nacional.md`.
 5. **Vigência**: observe as anotações "(Redação dada pela ...)", "(Revogado pela ...)",
    "(Acrescido pela ...)" e as regras de produção de efeitos (LC 214, art. 544; ADCT, arts. 124

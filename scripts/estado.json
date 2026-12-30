@@ -667,5 +667,20 @@
  "nota-agu-homologacao-acordo-adiamento-2027": {
   "url_fonte": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
   "titulo_gerado": "Nota da AGU (21/12/2026) — Ministro Toffoli homologa acordo e adia para 1º/3/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo (ADIs 8.053 e 8.071)"
+ },
+ "ato-conjunto-rfb-cgibs-28-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155524",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 28/2026 — Estende ao período de 1º/1 a 28/2/2027 a aplicação do Ato Conjunto nº 5/2026 (Programa Nacional de Conformidade Tributária — PNCT)"
+ },
+ "ato-conjunto-rfb-cgibs-29-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155521",
+  "vigente": true,
+  "titulo_gerado": "Ato Conjunto RFB/CGIBS nº 29/2026 — Alíquotas da CBS e do IBS aplicáveis no ano-calendário de 2027 para as operações que especifica"
+ },
+ "resolucao-cgsn-200-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155520",
+  "vigente": true,
+  "titulo_gerado": "Resolução CGSN nº 200/2026 — Suspensão temporária da eficácia de dispositivos das Resoluções CGSN relativos à implementação da Reforma Tributária do Consumo"
  }
 }

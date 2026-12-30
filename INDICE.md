@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-29. Total: 143 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-30. Total: 146 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado); **gov.br** = nota/comunicado oficial publicado no portal gov.br (não normativo).
 
@@ -126,6 +126,8 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026 — Limites e parâmetros percentuais sobre o valor de referência de imóveis para o valor de mercado na locação, cessão, arrendamento e direitos reais não onerosos ou abaixo do mercado | [ato-conjunto-rfb-cgibs-25-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-25-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155344) | vigente |
 | Ato Conjunto RFB/CGIBS nº 26, de 22/12/2026 — Suspensão da CBS e do IBS na aquisição de hidrocarbonetos líquidos não combustíveis e gás natural, inclusive nafta, por centrais petroquímicas | [ato-conjunto-rfb-cgibs-26-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-26-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155342) | vigente |
 | Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026 — Altera o Ato Conjunto RFB/CGIBS nº 4/2026 (datas de início da obrigatoriedade dos documentos fiscais eletrônicos) | [ato-conjunto-rfb-cgibs-27-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-27-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155343) | vigente |
+| Ato Conjunto RFB/CGIBS nº 28/2026 — Estende ao período de 1º/1 a 28/2/2027 a aplicação do Ato Conjunto nº 5/2026 (Programa Nacional de Conformidade Tributária — PNCT) | [ato-conjunto-rfb-cgibs-28-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-28-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155524) | vigente |
+| Ato Conjunto RFB/CGIBS nº 29/2026 — Alíquotas da CBS e do IBS aplicáveis no ano-calendário de 2027 para as operações que especifica | [ato-conjunto-rfb-cgibs-29-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-29-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155521) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -198,6 +200,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Resolução CGSN nº 192/2026 — Altera a Resolução CGSN 11/2007 (arrecadação) | [resolucao-cgsn-192-2026.md](legislacao/11-simples-nacional/resolucao-cgsn-192-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152805) | vigente |
 | Resolução CGSN nº 196/2026 — Altera as Resoluções CGSN 140/2018 e 190/2026 | [resolucao-cgsn-196-2026.md](legislacao/11-simples-nacional/resolucao-cgsn-196-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694) | vigente |
 | Resolução CGSN nº 199/2026 — Altera as Resoluções CGSN 140/2018 e 196/2026 | [resolucao-cgsn-199-2026.md](legislacao/11-simples-nacional/resolucao-cgsn-199-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155314) | vigente |
+| Resolução CGSN nº 200/2026 — Suspensão temporária da eficácia de dispositivos das Resoluções CGSN relativos à implementação da Reforma Tributária do Consumo | [resolucao-cgsn-200-2026.md](legislacao/11-simples-nacional/resolucao-cgsn-200-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155520) | vigente |
 
 ## Guias orientativos (não normativos)
 

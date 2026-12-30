@@ -613,6 +613,22 @@
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
   },
   {
+   "id": "ato-conjunto-rfb-cgibs-28-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 28/2026 — Estende ao período de 1º/1 a 28/2/2027 a aplicação do Ato Conjunto nº 5/2026 (Programa Nacional de Conformidade Tributária — PNCT)",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155524,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-29-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 29/2026 — Alíquotas da CBS e do IBS aplicáveis no ano-calendário de 2027 para as operações que especifica",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155521,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
+  },
+  {
    "id": "ato-tecnico-conjunto-01-2026",
    "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 1/2026 — Ratificação das Notas Técnicas dos DF-e",
    "categoria": "08-atos-tecnicos-conjuntos",
@@ -997,6 +1013,13 @@
    "categoria": "11-simples-nacional",
    "fonte": "receita",
    "idAto": 155314
+  },
+  {
+   "id": "resolucao-cgsn-200-2026",
+   "titulo": "Resolução CGSN nº 200/2026 — Suspensão temporária da eficácia de dispositivos das Resoluções CGSN relativos à implementação da Reforma Tributária do Consumo",
+   "categoria": "11-simples-nacional",
+   "fonte": "receita",
+   "idAto": 155520
   },
   {
    "id": "guia-cgibs-impactos-administrativos",

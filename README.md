@@ -12,7 +12,8 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 > **Atenção — início da cobrança adiado para 1º/3/2027.** Em 21/12/2026 o Min. Dias Toffoli (STF, ADIs 8.053 e 8.071)
 > homologou, *ad referendum* do Plenário, acordo que suspende de 1º/1 a 28/2/2027 a eficácia das regras que alterariam
 > a tributação: CBS, novas alíquotas do IBS e Imposto Seletivo começam em 1º/3/2027; até 28/2/2027 seguem PIS/Cofins,
-> IPI e IOF-Seguros. Os textos legais da base ainda trazem as datas originais. Ver
+> IPI e IOF-Seguros. Os textos legais da base ainda trazem as datas originais. Atos de ajuste já publicados: AC 28/2026
+> (PNCT), AC 29/2026 (alíquotas de 2027) e Resolução CGSN 200/2026. Ver
 > [`legislacao/14-stf-e-comunicados-oficiais/`](legislacao/14-stf-e-comunicados-oficiais/).
 
 ## Principais normas
@@ -32,9 +33,9 @@ consulta ao Claude (ver `CLAUDE.md` e a skill em `.claude/skills/reforma-tributa
 | Resolução CGIBS 6/2026 | Regulamento do IBS (alterado pelas Resoluções CGIBS 13/2026 e 23/2026) |
 | Resolução do Senado 61/2026 | Alíquota de referência da CBS para 2027 (10,5%) e redutor das compras governamentais |
 | Decisão do STF de 21/12/2026 (ADIs 8.053 e 8.071) — comunicados oficiais | Adiamento do início da cobrança da CBS, das novas alíquotas do IBS e do IS para 1º/3/2027: comunicado conjunto RFB/CGIBS (perguntas e respostas), notas da PGFN e da AGU |
-| Atos Conjuntos RFB/CGIBS 1/2025 a 27/2026 | Obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA, serviços financeiros importados, prazos de recolhimento em 2027, retorno de bens, drawback, Reporto, base na importação, incorporação imobiliária (créditos e recálculo), automóveis PcD/TEA, seguros, suspensões (exportação, petroquímica), valor de mercado de imóveis |
+| Atos Conjuntos RFB/CGIBS 1/2025 a 29/2026 | Alíquotas da CBS e do IBS em 2027 (AC 29), PNCT estendido até 28/2/2027 (AC 28), obrigações acessórias, cronograma e emissão dos DF-e, cadastro, conformidade (PNCT), RTS, redutor de ajuste, IPCA, serviços financeiros importados, prazos de recolhimento em 2027, retorno de bens, drawback, Reporto, base na importação, incorporação imobiliária (créditos e recálculo), automóveis PcD/TEA, seguros, suspensões (exportação, petroquímica), valor de mercado de imóveis |
 | Atos Técnicos Conjuntos 1 a 17/2026 | Notas técnicas dos DF-e, split payment, DeRE, Duimp, NFS-e etc. |
-| Portarias MF/CGIBS, MF, RFB; Resoluções CGSN | Metodologia de alíquotas, CBS sobre combustíveis, percentuais de crédito presumido em 2027, piloto RTC-CBS, Simples Nacional |
+| Portarias MF/CGIBS, MF, RFB; Resoluções CGSN | Metodologia de alíquotas, CBS sobre combustíveis, percentuais de crédito presumido em 2027, piloto RTC-CBS, Simples Nacional (CGSN 200: suspensão em jan./fev. de 2027) |
 | INs, ADIs e Parecer Cosit da Receita | Restituição/compensação da CBS (IN 2.355), crédito presumido do Simples (ADI 10), compensação só entre débitos e créditos da CBS (Parecer Cosit 23) |
 
 ## Fontes

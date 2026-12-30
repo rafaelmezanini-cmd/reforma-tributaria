@@ -14,8 +14,9 @@ alterariam a tributação**; a cobrança da **CBS**, das **novas alíquotas do I
 **1º/3/2027** (data "excepcional, única e improrrogável", sem reabrir anterioridade). Até 28/2/2027 seguem **PIS/Cofins, IPI
 e IOF-Seguros** (inclusive na importação) e as escriturações atuais; ICMS e ISS seguem normalmente. O cronograma dos
 documentos fiscais (AC 4, alterado pelos AC 7 e 27) foi mantido, mas o destaque de CBS (10,4%) e IBS (0,1%) a partir de
-1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) será
-prorrogado até 28/2/2027; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
+1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) foi
+estendido a 1º/1–28/2/2027 pelo **AC 28/2026**; no Simples Nacional, a **Resolução CGSN 200/2026** suspende de 1º/1 a
+28/2/2027 os dispositivos das Res. CGSN 186, 190, 196 e 199 que mudariam a tributação; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
 (IN a ajustar); cashback a partir de compras de março de 2027. **Os textos legais deste repositório (LC 214, ADCT, Lei
 15.588 — cujo art. 40, III, previa o IS em 2/2/2027 —, AC 15 etc.) NÃO foram alterados** e ainda trazem as datas
 originais: ao responder sobre datas de início em 2027, aplique o adiamento. Situação: decisão com eficácia imediata; o
@@ -62,7 +63,11 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      exportadora e agropecuários in natura para industrialização destinada à exportação), nº 25 (percentuais sobre o
      valor de referência de imóveis para o valor de mercado em locação/cessão/direitos reais), nº 26 (suspensão na nafta
      e outros hidrocarbonetos para centrais petroquímicas) e **nº 27 (altera o nº 4: condomínios, locações, bens
-     imateriais da alínea "e" e Simples Nacional não optante do regime regular passam a emitir os DF-e em 1º/3/2027)**.
+     imateriais da alínea "e" e Simples Nacional não optante do regime regular passam a emitir os DF-e em 1º/3/2027)**,
+     **nº 28 (estende o PNCT do AC 5 a 1º/1–28/2/2027, enquanto durar a decisão do STF; prazo de retificação até
+     28/2/2027)** e **nº 29 (alíquotas da CBS e do IBS em 2027: CBS = alíquota da lei específica ou, sem ela, 10,5% da
+     Res. Senado 61 menos 0,1 p.p. (10,4%); IBS 0,05% estadual + 0,05% municipal; alíquotas agregadas de serviços
+     financeiros, FGTS, incorporação, parcelamento do solo e locação; redutor de 39,7% nas compras governamentais)**.
    - **LC 242/2026** (efeitos em 1º/1/2027, art. 8º, II) alterou a LC 214: art. 10-A (alíquota da passagem aérea
      fixada na emissão do bilhete), art. 12, § 8º, e art. 80, § 1º, III (transporte internacional de passageiros),
      art. 170, § 2º (novos percentuais de crédito presumido de resíduos sólidos; CBS 9,5% a partir de 2027),
@@ -71,7 +76,8 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      nesses pontos, sem a nova redação; leia a redação em `legislacao/02-leis-complementares/lc-242-2026.md` (art. 3º).
    - Compensação e uso de créditos da CBS → LC 214 (arts. 27, 45, 53 e 378), LC 239/2026, IN RFB 2.355/2026 e
      Parecer Cosit nº 23/2026 (pasta 10: débitos e créditos da CBS não se compensam com outros tributos federais).
-   - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13).
+   - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13); alíquotas efetivas
+     da CBS e do IBS em 2027 → Ato Conjunto RFB/CGIBS nº 29/2026 (pasta 07).
    - Imposto Seletivo em 2027 → **Lei 15.588/2026, Capítulo IV (arts. 17 a 34) e Anexos I a VI** (Regime de
      Implementação Gradual; efeitos a partir de 2/2/2027 — art. 40, III), que incorporou a MP 1.399/2026; e
      ADCT, arts. 126 e 126-A (redação da EC 143/2026: o IS só é cobrado quando produzirem efeito essas alíquotas;
@@ -107,12 +113,13 @@ legislacao/
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 15/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 27/2026
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 29/2026
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 17/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment)
   09-ministerio-da-fazenda/   Portarias MF, Portarias Conjuntas MF/CGIBS e Portaria Conjunta STN/RFB 18/2026 (Siafi)
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
-  11-simples-nacional/        Resoluções CGSN 186, 190, 192, 194, 196 e 199/2026 (opção pelo regime regular do IBS/CBS;
-                              IBS/CBS no PGDAS-D e na apuração assistida; tabelas de 2027-2028 e de 2029)
+  11-simples-nacional/        Resoluções CGSN 186, 190, 192, 194, 196, 199 e 200/2026 (opção pelo regime regular do IBS/CBS;
+                              IBS/CBS no PGDAS-D e na apuração assistida; tabelas de 2027-2028 e de 2029; nº 200 =
+                              suspensão de 1º/1 a 28/2/2027 por causa do adiamento)
   12-guias-orientativos/      Guia do CGIBS (não normativo)
   13-senado-federal/          Resolução do Senado nº 61/2026 (alíquota de referência da CBS para 2027)
   14-stf-e-comunicados-oficiais/  adiamento para 1º/3/2027 (STF, ADIs 8.053 e 8.071): comunicado conjunto RFB/CGIBS,

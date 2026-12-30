@@ -5,17 +5,19 @@ categoria: "14-stf-e-comunicados-oficiais"
 fonte: "govbr"
 url_fonte: "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo"
 publicado_em: "23/12/2026"
-atualizado_no_portal_em: "28/12/2026"
+atualizado_no_portal_em: "29/12/2026"
 tipo_texto: "nota/comunicado oficial (gov.br) — não é norma; orienta a aplicação da decisão do STF"
 situacao: "Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário)"
-baixado_em: "2026-12-29"
+baixado_em: "2026-12-30"
 ---
 
 # PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo
 
-*Publicado em 23/12/2026 18h33 · Atualizado em 28/12/2026 14h55*
+*Publicado em 23/12/2026 18h33 · Atualizado em 29/12/2026 15h30*
 
 A Procuradoria-Geral da Fazenda Nacional, com orientação da Advocacia-Geral da União, assegura o cumprimento da decisão proferida pelo Ministro Dias Toffoli, Relator das Ações Diretas de Inconstitucionalidade (ADIs) nº 8.053 e nº 8.071, no Supremo Tribunal Federal (STF), garantindo segurança jurídica e a previsibilidade tributária aos contribuintes.
+
+**[Acesse o site especial da Receita Federal sobre a Reforma Tributária do Consumo](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo)**
 
 Em 21 de dezembro de 2026, o Ministro Relator homologou, *ad referendum* do Plenário da Suprema Corte, o "Instrumento de Acordo e Composição Judicial" (exceto a cláusula 7.2) celebrado no âmbito das referidas ações. A decisão determinou a suspensão temporária e coordenada, no período de **1º de janeiro a 28 de fevereiro de 2027**, da eficácia das disposições constitucionais e legais que alterariam os regimes de tributação no início do próximo ano.
 

@@ -3,6 +3,67 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-30
+
+Rotina diária: 3 normas novas, todas do DOU de 29/12/2026, edição extra (o catálogo passou de 143 para 146). A nota da PGFN
+foi atualizada no portal em 29/12, mas só ganhou um link para o site da Receita; o conteúdo não mudou. As outras normas foram
+conferidas sem falhas.
+
+Os três atos são os primeiros ajustes ao adiamento homologado pelo STF (ADIs 8.053 e 8.071). Os dois atos conjuntos foram
+aprovados pelo Conselho Superior do CGIBS na 26ª Reunião Extraordinária, em 29/12/2026.
+
+**Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026** (pasta 07)
+- Aplica o **AC 5/2026 (PNCT)** ao período de **1º/1 a 28/2/2027**, enquanto durarem os efeitos da decisão que homologou
+  o acordo.
+- O prazo para retificar as inconsistências comunicadas (AC 5, art. 2º, § 1º, III) passa a ser **28/2/2027**.
+
+**Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026** (pasta 07) — alíquotas da CBS e do IBS em 2027
+- Alcança os fatos geradores de 1º/1 a 31/12/2027.
+- CBS:
+  - a alíquota de referência é **10,5%** (Res. Senado 61/2026);
+  - a alíquota aplicável é a da lei específica (art. 466 do Decreto 12.955) menos 0,1 p.p.;
+  - sem essa lei, fica em **10,5% − 0,1 = 10,4%**;
+  - a redução é proporcional nos regimes diferenciados e vem antes das demais reduções;
+  - para os combustíveis (regime monofásico), há regra própria: o IBS recolhido pode ser deduzido da CBS.
+- IBS: **0,05% estadual + 0,05% municipal**. A alíquota distrital é a soma das duas. Essas alíquotas valem como referência do
+  IBS para os arts. 461 a 463 do Regulamento do IBS.
+- Alíquotas agregadas (CBS + IBS estadual + IBS municipal):
+
+  | Operação | Agregada |
+  |---|---|
+  | Serviços financeiros (art. 269) | 10,85% |
+  | Serviços financeiros, se também incidir ISS | 8,85% |
+  | FGTS | 1% |
+  | Incorporação imobiliária no RET, art. 461, I | 2,08% |
+  | Incorporação imobiliária no RET, art. 461, II | 0,53% |
+  | Parcelamento do solo | 3,65% |
+  | Locação, cessão onerosa ou arrendamento de imóvel | 3,65% |
+
+- Redutor de **39,7%** nas compras da administração pública direta, de autarquias e de fundações (Res. Senado 61, art. 2º).
+- Os valores calculados são arredondados ao milésimo de ponto percentual.
+- Com a decisão do STF, a cobrança só começa em 1º/3/2027. Em jan./fev., esses percentuais servem ao destaque em teste.
+
+**Resolução CGSN nº 200, de 28/12/2026** (pasta 11)
+- Suspende, de **1º/1 a 28/2/2027**, a eficácia dos dispositivos das Resoluções CGSN 186, 190, 196 e 199/2026 que mudam
+  os regimes de tributação por causa do IBS/CBS, inclusive os efeitos das revogações.
+- Mantém a sistemática vigente em 31/12/2026 (Anexos I a V da Res. CGSN 140, apuração, recolhimento e repartição).
+- A suspensão alcança, entre outros pontos:
+  - créditos de IBS/CBS;
+  - a ampliação do conceito de receita bruta (art. 2º, § 3º-A);
+  - os Anexos XVIII a XXIII da LC 214;
+  - os novos períodos de RBT12/FS12;
+  - a segregação de receitas;
+  - os efeitos da opção pelo regime regular feita de 1º/9 a 30/10/2026;
+  - as mudanças de IPI e PIS/Cofins.
+- Não alcança:
+  - a extinção do regime de caixa;
+  - a opção pelo Simples feita de 1º/9 a 15/10/2026;
+  - a própria opção pelo regime regular do IBS/CBS (que continua válida; só os efeitos ficam suspensos);
+  - o sublimite único;
+  - as matérias que não dependem da cobrança.
+
+Documentação: CLAUDE.md, a skill e o README trocaram "PNCT será prorrogado" pelo AC 28 e passaram a citar o AC 29 e a CGSN 200.
+
 ## 2026-12-29
 
 Inclusão manual, a partir da pesquisa na web da rotina diária: 3 documentos novos (o catálogo passou de 140 para 143).

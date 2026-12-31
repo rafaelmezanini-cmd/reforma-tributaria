@@ -5,17 +5,17 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155521"
 id_ato_receita: 155521
-epigrafe: "Ato Conjunto RFB nº 29, de 29 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 29/12/2026, seção 1E, página 20"
+epigrafe: "Ato Conjunto RFB / CGIBS nº 29, de 29 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 20"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
-baixado_em: "2026-12-30"
+baixado_em: "2026-12-31"
 ---
 
-# Ato Conjunto RFB nº 29, de 29 de dezembro de 2026
+# Ato Conjunto RFB / CGIBS nº 29, de 29 de dezembro de 2026
 
-*Publicado(a) no DOU de 29/12/2026, seção 1E, página 20*
+*Publicado(a) no DOU de 29/12/2026, seção 1-B, página 20*
 
 > Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica.
 

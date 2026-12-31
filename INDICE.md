@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-30. Total: 146 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2026-12-31. Total: 150 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado); **gov.br** = nota/comunicado oficial publicado no portal gov.br (não normativo).
 
@@ -74,6 +74,8 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Resolução CGIBS nº 22, de 30/11/2026 — Alterações orçamentárias e créditos suplementares (provisória) | [resolucao-cgibs-22-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-22-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf) |  |
 | Resolução CGIBS nº 23, de 02/12/2026 — Altera o Regulamento do IBS (Resolução CGIBS nº 6/2026) | [resolucao-cgibs-23-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-23-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf) |  |
 | Resolução CGIBS nº 24, de 02/12/2026 — Licitações e contratações do CGIBS | [resolucao-cgibs-24-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-24-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf) |  |
+| Resolução CGIBS nº 25, de 30/12/2026 — Vantagens remuneratórias: GEA-CGIBS dos servidores cedidos e retribuição (parcela fixa e jeton) dos membros do Conselho Superior | [resolucao-cgibs-25-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-25-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf) |  |
+| Resolução CGIBS nº 26, de 30/12/2026 — Diárias, passagens e transporte no âmbito do CGIBS | [resolucao-cgibs-26-2026.md](legislacao/05-cgibs-resolucoes/resolucao-cgibs-26-2026.md) | [CGIBS](https://cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf) |  |
 
 ## Portarias do Comitê Gestor do IBS
 
@@ -128,6 +130,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026 — Altera o Ato Conjunto RFB/CGIBS nº 4/2026 (datas de início da obrigatoriedade dos documentos fiscais eletrônicos) | [ato-conjunto-rfb-cgibs-27-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-27-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155343) | vigente |
 | Ato Conjunto RFB/CGIBS nº 28/2026 — Estende ao período de 1º/1 a 28/2/2027 a aplicação do Ato Conjunto nº 5/2026 (Programa Nacional de Conformidade Tributária — PNCT) | [ato-conjunto-rfb-cgibs-28-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-28-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155524) | vigente |
 | Ato Conjunto RFB/CGIBS nº 29/2026 — Alíquotas da CBS e do IBS aplicáveis no ano-calendário de 2027 para as operações que especifica | [ato-conjunto-rfb-cgibs-29-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-29-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155521) | vigente |
+| Resolução CHAT nº 1, de 28/12/2026 — Instala o Comitê de Harmonização das Administrações Tributárias (RFB/CGIBS; LC 214, arts. 319 a 321): composição inicial, Presidência e Regimento Interno | [resolucao-chat-01-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/resolucao-chat-01-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155547) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -150,6 +153,7 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Técnico Conjunto RFB/CGIBS nº 15/2026 (NFS-e) | [ato-tecnico-conjunto-15-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-15-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155075) | vigente |
 | Ato Técnico Conjunto Sufis/CGIBS nº 16, de 15/12/2026 — Documentação técnica da NF-e (modelo 55) e da NFC-e (modelo 65) | [ato-tecnico-conjunto-16-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155223) | vigente |
 | Ato Técnico Conjunto Suara/CGIBS nº 17, de 17/12/2026 — Documentação técnica da Plataforma Pública do Split Payment | [ato-tecnico-conjunto-17-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155256) | vigente |
+| Ato Técnico Conjunto Sufis/CGIBS nº 18, de 23/12/2026 — Documentação técnica da Declaração de Regimes Específicos (DeRE): MOD, leiautes e regras de validação, versão 1.4.1 | [ato-tecnico-conjunto-18-2026.md](legislacao/08-atos-tecnicos-conjuntos/ato-tecnico-conjunto-18-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155550) | vigente |
 
 ## Ministério da Fazenda (Portarias e Portarias Conjuntas MF/CGIBS)
 

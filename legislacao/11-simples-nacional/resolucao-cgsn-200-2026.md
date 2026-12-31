@@ -6,15 +6,15 @@ fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155520"
 id_ato_receita: 155520
 epigrafe: "Resolução CGSN nº 200, de 28 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 29/12/2026, seção 1E, página 19"
+publicacao: "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 19"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-30"
+baixado_em: "2026-12-31"
 ---
 
 # Resolução CGSN nº 200, de 28 de dezembro de 2026
 
-*Publicado(a) no DOU de 29/12/2026, seção 1E, página 19*
+*Publicado(a) no DOU de 29/12/2026, seção 1-B, página 19*
 
 > Dispõe sobre a suspensão temporária da eficácia de dispositivos das Resoluções do Comitê Gestor do Simples Nacional - CGSN relativos à implementação da Reforma Tributária do Consumo.
 

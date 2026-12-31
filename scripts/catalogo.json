@@ -289,6 +289,20 @@
    "url": "https://cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf"
   },
   {
+   "id": "resolucao-cgibs-25-2026",
+   "titulo": "Resolução CGIBS nº 25, de 30/12/2026 — Vantagens remuneratórias: GEA-CGIBS dos servidores cedidos e retribuição (parcela fixa e jeton) dos membros do Conselho Superior",
+   "categoria": "05-cgibs-resolucoes",
+   "fonte": "cgibs_pdf",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf"
+  },
+  {
+   "id": "resolucao-cgibs-26-2026",
+   "titulo": "Resolução CGIBS nº 26, de 30/12/2026 — Diárias, passagens e transporte no âmbito do CGIBS",
+   "categoria": "05-cgibs-resolucoes",
+   "fonte": "cgibs_pdf",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf"
+  },
+  {
    "id": "portaria-cgibs-01-2026",
    "titulo": "Portaria CGIBS nº 1/2026",
    "categoria": "06-cgibs-portarias",
@@ -629,6 +643,14 @@
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
   },
   {
+   "id": "resolucao-chat-01-2026",
+   "titulo": "Resolução CHAT nº 1, de 28/12/2026 — Instala o Comitê de Harmonização das Administrações Tributárias (RFB/CGIBS; LC 214, arts. 319 a 321): composição inicial, Presidência e Regimento Interno",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155547,
+   "nota": "O Sistema de Normas da Receita cataloga este ato como \"Resolução RFB nº 1\"; é ato do CHAT, órgão conjunto RFB/CGIBS que uniformiza a interpretação da legislação comum do IBS e da CBS."
+  },
+  {
    "id": "ato-tecnico-conjunto-01-2026",
    "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 1/2026 — Ratificação das Notas Técnicas dos DF-e",
    "categoria": "08-atos-tecnicos-conjuntos",
@@ -764,6 +786,13 @@
    "idAto": 155256,
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf",
    "nota": "Aprova o Guia Introdutório 1.0.0, o Manual de Integração 1.2.0, o Documento OpenAPI 1.2.0 e os Manuais de Operações, de Segurança e de Tempos 1.1.0 da Plataforma Pública do Split Payment, disponíveis em https://consumo.tributos.gov.br e https://www.cgibs.gov.br."
+  },
+  {
+   "id": "ato-tecnico-conjunto-18-2026",
+   "titulo": "Ato Técnico Conjunto Sufis/CGIBS nº 18, de 23/12/2026 — Documentação técnica da Declaração de Regimes Específicos (DeRE): MOD, leiautes e regras de validação, versão 1.4.1",
+   "categoria": "08-atos-tecnicos-conjuntos",
+   "fonte": "receita",
+   "idAto": 155550
   },
   {
    "id": "portaria-conjunta-mf-cgibs-07-2026",

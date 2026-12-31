@@ -74,6 +74,8 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      art. 170-A (diferimento para coletores incentivados), arts. 283, parágrafo único, 284 e 287 (aviação regional).
      **Atenção:** em 22/12/2026 o texto consolidado da LC 214 na Câmara só trazia "(Vide Lei Complementar nº 242...)"
      nesses pontos, sem a nova redação; leia a redação em `legislacao/02-leis-complementares/lc-242-2026.md` (art. 3º).
+   - Interpretação uniforme da legislação comum do IBS e da CBS → Comitê de Harmonização das Administrações Tributárias
+     (LC 214, arts. 319 a 321; instalado pela Resolução CHAT nº 1/2026, pasta 07, com o Regimento Interno no Anexo Único).
    - Compensação e uso de créditos da CBS → LC 214 (arts. 27, 45, 53 e 378), LC 239/2026, IN RFB 2.355/2026 e
      Parecer Cosit nº 23/2026 (pasta 10: débitos e créditos da CBS não se compensam com outros tributos federais).
    - Alíquota de referência da CBS para 2027 → Resolução do Senado Federal nº 61/2026 (pasta 13); alíquotas efetivas
@@ -111,10 +113,12 @@ legislacao/
   02-leis-ordinarias/         Lei 15.588/2026 (Imposto Seletivo 2027; texto original do Senado, com anexos e retificação)
   03-medidas-provisorias/     MP 1.399/2026 (Imposto Seletivo 2027; incorporada à Lei 15.588/2026)
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
-  05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 24/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
+  05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 26/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 15/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 29/2026
-  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 17/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment)
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 29/2026; Resolução CHAT nº 1/2026 (instala o Comitê de
+                              Harmonização das Administrações Tributárias e aprova o Regimento Interno)
+  08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 18/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment;
+                              nº 18 = DeRE versão 1.4.1)
   09-ministerio-da-fazenda/   Portarias MF, Portarias Conjuntas MF/CGIBS e Portaria Conjunta STN/RFB 18/2026 (Siafi)
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
   11-simples-nacional/        Resoluções CGSN 186, 190, 192, 194, 196, 199 e 200/2026 (opção pelo regime regular do IBS/CBS;

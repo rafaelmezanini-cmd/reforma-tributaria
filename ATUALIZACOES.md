@@ -3,6 +3,31 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2026-12-31
+
+Rotina diária: 4 normas novas (o catálogo passou de 146 para 150) e 7 textos com ajustes formais. Nenhuma falha de download.
+
+**Normas novas**
+- **Resolução CHAT nº 1, de 28/12/2026** (DOU de 30/12/2026; pasta 07)
+  - Instala o **Comitê de Harmonização das Administrações Tributárias**, órgão deliberativo conjunto RFB/CGIBS previsto na
+    LC 214, arts. 319 a 321. Ele uniformiza a interpretação e a aplicação da legislação comum ao IBS e à CBS.
+  - Define a composição inicial: 4 representantes da RFB e 4 do CGIBS (Estados/DF e Municípios/DF), com suplentes.
+  - A primeira Presidência fica com a RFB e a Vice-Presidência com o CGIBS, até 28/12/2027.
+  - Aprova o Regimento Interno (Anexo Único).
+  - O Sistema de Normas da Receita cataloga o ato como "Resolução RFB nº 1".
+- **Ato Técnico Conjunto Sufis/CGIBS nº 18, de 23/12/2026** (DOU de 30/12/2026; pasta 08): aprova a documentação técnica
+  da **DeRE**, versão 1.4.1 (MOD, leiautes dos eventos e regras de validação).
+- **Resolução CGIBS nº 25, de 30/12/2026** (pasta 05; administrativa): GEA-CGIBS dos servidores cedidos e retribuição
+  (parcela fixa e jeton) dos membros do Conselho Superior.
+- **Resolução CGIBS nº 26, de 30/12/2026** (pasta 05; administrativa): diárias, passagens e transporte no CGIBS.
+
+**Textos com ajustes formais** (o conteúdo normativo não mudou)
+- AC 28 e AC 29/2026 e Res. CGSN 200/2026: a Receita corrigiu a epígrafe dos ACs ("Ato Conjunto RFB / CGIBS") e a seção
+  do DOU ("1-B").
+- Res. CGSN 186, 190, 196 e 199/2026: o histórico ganhou "Vide Resolução CGSN nº 200" (a suspensão de jan./fev. de 2027).
+
+Pesquisa na web: ainda não saiu a IN da Receita sobre o uso, na CBS, dos créditos de PIS/Cofins de jan./fev. de 2027.
+
 ## 2026-12-30
 
 Rotina diária: 3 normas novas, todas do DOU de 29/12/2026, edição extra (o catálogo passou de 143 para 146). A nota da PGFN

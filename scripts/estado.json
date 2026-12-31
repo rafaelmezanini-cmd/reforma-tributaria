@@ -682,5 +682,23 @@
   "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155520",
   "vigente": true,
   "titulo_gerado": "Resolução CGSN nº 200/2026 — Suspensão temporária da eficácia de dispositivos das Resoluções CGSN relativos à implementação da Reforma Tributária do Consumo"
+ },
+ "resolucao-cgibs-25-2026": {
+  "url_fonte": "https://cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf",
+  "titulo_gerado": "Resolução CGIBS nº 25, de 30/12/2026 — Vantagens remuneratórias: GEA-CGIBS dos servidores cedidos e retribuição (parcela fixa e jeton) dos membros do Conselho Superior"
+ },
+ "resolucao-cgibs-26-2026": {
+  "url_fonte": "https://cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf",
+  "titulo_gerado": "Resolução CGIBS nº 26, de 30/12/2026 — Diárias, passagens e transporte no âmbito do CGIBS"
+ },
+ "ato-tecnico-conjunto-18-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155550",
+  "vigente": true,
+  "titulo_gerado": "Ato Técnico Conjunto Sufis/CGIBS nº 18, de 23/12/2026 — Documentação técnica da Declaração de Regimes Específicos (DeRE): MOD, leiautes e regras de validação, versão 1.4.1"
+ },
+ "resolucao-chat-01-2026": {
+  "url_fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155547",
+  "vigente": true,
+  "titulo_gerado": "Resolução CHAT nº 1, de 28/12/2026 — Instala o Comitê de Harmonização das Administrações Tributárias (RFB/CGIBS; LC 214, arts. 319 a 321): composição inicial, Presidência e Regimento Interno"
  }
 }

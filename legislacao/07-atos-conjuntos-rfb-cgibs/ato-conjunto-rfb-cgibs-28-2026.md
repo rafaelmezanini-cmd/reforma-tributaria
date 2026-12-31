@@ -5,17 +5,17 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155524"
 id_ato_receita: 155524
-epigrafe: "Ato Conjunto RFB nº 28, de 29 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 29/12/2026, seção 1E, página 20"
+epigrafe: "Ato Conjunto RFB / CGIBS nº 28, de 29 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 20"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf"
-baixado_em: "2026-12-30"
+baixado_em: "2026-12-31"
 ---
 
-# Ato Conjunto RFB nº 28, de 29 de dezembro de 2026
+# Ato Conjunto RFB / CGIBS nº 28, de 29 de dezembro de 2026
 
-*Publicado(a) no DOU de 29/12/2026, seção 1E, página 20*
+*Publicado(a) no DOU de 29/12/2026, seção 1-B, página 20*
 
 > Estende ao período de 1º de janeiro a 28 de fevereiro de 2027 a aplicação do Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026, que regulamenta o Programa Nacional de Conformidade Tributária.
 

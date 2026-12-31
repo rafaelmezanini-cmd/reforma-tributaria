@@ -9,7 +9,7 @@ epigrafe: "Resolução CGSN nº 199, de 18 de dezembro de 2026"
 publicacao: "Publicado(a) no DOU de 22/12/2026, seção 1-C, página 6"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-24"
+baixado_em: "2026-12-31"
 ---
 
 # Resolução CGSN nº 199, de 18 de dezembro de 2026
@@ -17,6 +17,8 @@ baixado_em: "2026-12-24"
 *Publicado(a) no DOU de 22/12/2026, seção 1-C, página 6*
 
 > Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 196, de 16 de novembro de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.
+
+**Histórico:** [Vide o(a) Resolução CGSN nº 200, de 28 de dezembro de 2026]
 
 O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024, resolve:
 

@@ -54,7 +54,8 @@ daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina d
      AC 22 = automóveis PcD/TEA; AC 23 = seguros, receitas de ativos garantidores; AC 24 = habilitação
      para suspensão na exportação indireta; AC 25 = valor de mercado de imóveis; AC 26 = suspensão para
      centrais petroquímicas; AC 27 = altera o AC 4, datas de emissão dos DF-e em 1º/3/2027; AC 28 = PNCT estendido
-     a 1º/1–28/2/2027; AC 29 = alíquotas da CBS e do IBS em 2027)
+     a 1º/1–28/2/2027; AC 29 = alíquotas da CBS e do IBS em 2027; na mesma pasta, a Resolução CHAT nº 1/2026, que
+     instala o Comitê de Harmonização das Administrações Tributárias)
      e `legislacao/08-atos-tecnicos-conjuntos/`.
    - **LC 242/2026** (efeitos em 1º/1/2027) alterou a LC 214 (arts. 10-A, 12 § 8º, 80 § 1º III, 170 § 2º,
      170-A, 283, 284 e 287 — aviação, transporte internacional, resíduos sólidos). Enquanto o texto

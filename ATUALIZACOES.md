@@ -3,6 +3,51 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2027-01-01
+
+Rotina diária: 4 normas novas, publicadas no DOU de 30/12/2026 (o catálogo passou de 150 para 154), e ajustes em textos já
+existentes. Nenhuma falha de download.
+
+**Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026 — efeitos da decisão do STF** (ADIs 8.053 e 8.071). Vale enquanto durarem os
+efeitos da homologação.
+- Nos **AC 11, 21, 22 e 23/2026**, as referências a 31/12/2026 e 1º/1/2027 passam a valer como **28/2/2027 e 1º/3/2027**.
+  Há exceções no AC 11: o art. 8º, I, "a", e o § 1º não mudam.
+- No AC 11 (valor de mercado de imóveis), a comprovação por transações equivalentes passa a abranger o período de
+  **1º/9/2026 a 28/2/2027**.
+- Os marcos temporais das **obrigações acessórias** ficam preservados.
+- A **inscrição obrigatória no CNPJ da pessoa física** contribuinte ou responsável (Decreto 12.955, art. 105, § 4º-A, I;
+  Res. CGIBS 6, art. 617, IV) só começa em **1º/3/2027**.
+- No Decreto 12.955 (art. 465) e no Regulamento do IBS (art. 466), as datas também passam a 28/2 e 1º/3/2027. O saldo a
+  recuperar em **28/2/2027** da apuração de teste (art. 44), inclusive de créditos presumidos, é desconsiderado a partir de
+  1º/3/2027 e **não é ressarcido**.
+
+**Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026**
+- Regula a conversão, à temperatura de 20 °C, do volume dos combustíveis líquidos vendidos por litro, para a base de cálculo
+  e para o volume informado nos documentos fiscais (gasolina A, EAC, diesel A, B100, EHC, QAV e outros).
+- Define os conceitos usados e as tabelas do coeficiente de correção de volume.
+
+**Ato Conjunto RFB/CGIBS nº 32, de 30/12/2026**
+- Permite ao importador certificado no **Programa OEA** pagar a CBS e o IBS da importação depois da entrega dos bens.
+- Vale para importação definitiva e aquisição em entreposto, exige DUIMP e o enquadramento próprio.
+- O pagamento vence no dia 20 do mês seguinte à entrega ou à liberação. Quem não pagar no prazo fica impedido de usar a
+  postergação até se regularizar.
+
+**Ato Conjunto RFB/CGIBS nº 33, de 30/12/2026**
+- Trata do pagamento da CBS e do IBS nas **remessas internacionais** com despacho por DIR, feito pelo destinatário à empresa
+  pública de serviço postal ou à empresa de courier.
+- Essas empresas devem entregar ao destinatário um demonstrativo com a CBS e o IBS separados dos demais valores e um
+  comprovante do que recebeu a título de CBS e IBS.
+
+**Textos existentes com ajustes**
+- AC 11, 21, 22 e 23/2026: o histórico passou a remeter ao AC 30.
+- Res. CGSN 196/2026: a Receita atualizou o texto compilado para refletir a revogação feita pela Res. CGSN 199/2026, art. 4º.
+  - O parágrafo único do art. 45-B da Res. CGSN 140, na redação da Res. 196, agora aparece vazio. A matéria virou o § 1º do
+    art. 45-B, na redação da Res. 199.
+  - A tabela do Anexo I "a partir de 2029" também foi tratada como revogada.
+- Resolução CHAT nº 1/2026: a epígrafe foi corrigida de "Resolução RFB" para "Resolução CHAT", e o Anexo Único ganhou título.
+- ATC 18/2026: epígrafe "Sufis / CGIBS". Passou a ter também o PDF publicado pelo CGIBS.
+- Comunicado conjunto RFB/CGIBS: a data de atualização no portal mudou para 31/12/2026; o texto é o mesmo.
+
 ## 2026-12-31
 
 Rotina diária: 4 normas novas (o catálogo passou de 146 para 150) e 7 textos com ajustes formais. Nenhuma falha de download.

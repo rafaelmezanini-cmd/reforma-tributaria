@@ -10,7 +10,7 @@ publicacao: "Publicado(a) no DOU de 11/12/2026, seção 1, página 117"
 vigente: true
 visao: "vigente"
 pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
-baixado_em: "2026-12-17"
+baixado_em: "2027-01-01"
 ---
 
 # Ato Conjunto RFB / CGIBS nº 11, de 9 de dezembro de 2026
@@ -19,7 +19,7 @@ baixado_em: "2026-12-17"
 
 > Dispõe sobre o procedimento específico para estimar o valor de mercado do bem imóvel na hipótese prevista nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
-**Histórico:** [Retificado(a) em 14 de dezembro de 2026]
+**Histórico:** [Retificado(a) em 14 de dezembro de 2026] [Vide o(a) Ato Conjunto RFB / CGIBS nº 30, de 30 de dezembro de 2026]
 
 O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e a aprovação deste Ato Conjunto pelo Conselho Superior do CGIBS em sua 21ª Reunião Extraordinária, realizada em 09 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem:
 

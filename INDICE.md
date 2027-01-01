@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2026-12-31. Total: 150 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2027-01-01. Total: 154 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado); **gov.br** = nota/comunicado oficial publicado no portal gov.br (não normativo).
 
@@ -130,6 +130,10 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026 — Altera o Ato Conjunto RFB/CGIBS nº 4/2026 (datas de início da obrigatoriedade dos documentos fiscais eletrônicos) | [ato-conjunto-rfb-cgibs-27-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-27-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155343) | vigente |
 | Ato Conjunto RFB/CGIBS nº 28/2026 — Estende ao período de 1º/1 a 28/2/2027 a aplicação do Ato Conjunto nº 5/2026 (Programa Nacional de Conformidade Tributária — PNCT) | [ato-conjunto-rfb-cgibs-28-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-28-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155524) | vigente |
 | Ato Conjunto RFB/CGIBS nº 29/2026 — Alíquotas da CBS e do IBS aplicáveis no ano-calendário de 2027 para as operações que especifica | [ato-conjunto-rfb-cgibs-29-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-29-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155521) | vigente |
+| Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026 — Efeitos da decisão do STF nas ADIs 8.053 e 8.071 (adiamento para 1º/3/2027) | [ato-conjunto-rfb-cgibs-30-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-30-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155568) | vigente |
+| Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026 — Conversão à temperatura de 20 °C do volume dos combustíveis líquidos para a base de cálculo do IBS e da CBS | [ato-conjunto-rfb-cgibs-31-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-31-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155572) | vigente |
+| Ato Conjunto RFB/CGIBS nº 32, de 30/12/2026 — Pagamento da CBS e do IBS na importação de bens materiais por sujeito passivo certificado no Programa Brasileiro de OEA | [ato-conjunto-rfb-cgibs-32-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-32-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155570) | vigente |
+| Ato Conjunto RFB/CGIBS nº 33, de 30/12/2026 — Pagamento da CBS e do IBS na importação por remessas internacionais (DIR) por meio da empresa pública de serviço postal ou de empresa de courier; demonstrativo e comprovante ao destinatário | [ato-conjunto-rfb-cgibs-33-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/ato-conjunto-rfb-cgibs-33-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155573) | vigente |
 | Resolução CHAT nº 1, de 28/12/2026 — Instala o Comitê de Harmonização das Administrações Tributárias (RFB/CGIBS; LC 214, arts. 319 a 321): composição inicial, Presidência e Regimento Interno | [resolucao-chat-01-2026.md](legislacao/07-atos-conjuntos-rfb-cgibs/resolucao-chat-01-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155547) | vigente |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS

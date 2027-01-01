@@ -16,7 +16,11 @@ e IOF-Seguros** (inclusive na importação) e as escriturações atuais; ICMS e 
 documentos fiscais (AC 4, alterado pelos AC 7 e 27) foi mantido, mas o destaque de CBS (10,4%) e IBS (0,1%) a partir de
 1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) foi
 estendido a 1º/1–28/2/2027 pelo **AC 28/2026**; no Simples Nacional, a **Resolução CGSN 200/2026** suspende de 1º/1 a
-28/2/2027 os dispositivos das Res. CGSN 186, 190, 196 e 199 que mudariam a tributação; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
+28/2/2027 os dispositivos das Res. CGSN 186, 190, 196 e 199 que mudariam a tributação; o **AC 30/2026** manda ler
+31/12/2026 e 1º/1/2027 como 28/2/2027 e 1º/3/2027 nos AC 11, 21, 22 e 23 (com exceções no AC 11) e no art. 465 do
+Regulamento da CBS / art. 466 do Regulamento do IBS (o saldo a recuperar da fase de teste em 28/2/2027 é desconsiderado
+e não é ressarcido), adia para 1º/3/2027 a inscrição obrigatória no CNPJ da pessoa física contribuinte e preserva os
+marcos das obrigações acessórias; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
 (IN a ajustar); cashback a partir de compras de março de 2027. **Os textos legais deste repositório (LC 214, ADCT, Lei
 15.588 — cujo art. 40, III, previa o IS em 2/2/2027 —, AC 15 etc.) NÃO foram alterados** e ainda trazem as datas
 originais: ao responder sobre datas de início em 2027, aplique o adiamento. Situação: decisão com eficácia imediata; o
@@ -67,7 +71,9 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      **nº 28 (estende o PNCT do AC 5 a 1º/1–28/2/2027, enquanto durar a decisão do STF; prazo de retificação até
      28/2/2027)** e **nº 29 (alíquotas da CBS e do IBS em 2027: CBS = alíquota da lei específica ou, sem ela, 10,5% da
      Res. Senado 61 menos 0,1 p.p. (10,4%); IBS 0,05% estadual + 0,05% municipal; alíquotas agregadas de serviços
-     financeiros, FGTS, incorporação, parcelamento do solo e locação; redutor de 39,7% nas compras governamentais)**.
+     financeiros, FGTS, incorporação, parcelamento do solo e locação; redutor de 39,7% nas compras governamentais)**, **nº 30 (efeitos da decisão do STF: datas e prazos deslocados para
+     28/2 e 1º/3/2027)**, nº 31 (conversão do volume de combustíveis líquidos a 20 °C), nº 32 (pagamento postergado da
+     CBS/IBS na importação por OEA) e nº 33 (pagamento da CBS/IBS em remessas internacionais via Correios/courier).
    - **LC 242/2026** (efeitos em 1º/1/2027, art. 8º, II) alterou a LC 214: art. 10-A (alíquota da passagem aérea
      fixada na emissão do bilhete), art. 12, § 8º, e art. 80, § 1º, III (transporte internacional de passageiros),
      art. 170, § 2º (novos percentuais de crédito presumido de resíduos sólidos; CBS 9,5% a partir de 2027),
@@ -115,7 +121,7 @@ legislacao/
   04-decretos/                Decreto 12.955/2026 (Regulamento da CBS, consolidado), 13.075, 13.133, 13.140, 13.194
   05-cgibs-resolucoes/        Resoluções CGIBS nº 1 a 26/2026 (nº 6 = Regulamento do IBS; nº 13 e 23 o alteram)
   06-cgibs-portarias/         Portarias CGIBS nº 1 a 15/2026
-  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 29/2026; Resolução CHAT nº 1/2026 (instala o Comitê de
+  07-atos-conjuntos-rfb-cgibs/  Atos Conjuntos nº 1/2025 e 2 a 33/2026; Resolução CHAT nº 1/2026 (instala o Comitê de
                               Harmonização das Administrações Tributárias e aprova o Regimento Interno)
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 18/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment;
                               nº 18 = DeRE versão 1.4.1)

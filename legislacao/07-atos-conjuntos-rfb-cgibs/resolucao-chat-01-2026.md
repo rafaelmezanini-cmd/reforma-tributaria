@@ -5,17 +5,17 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155547"
 id_ato_receita: 155547
-epigrafe: "Resolução RFB nº 1, de 28 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 30/12/2026, seção 1E, página 20"
+epigrafe: "Resolução CHAT nº 1, de 28 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 20"
 vigente: true
 visao: "vigente"
 nota: "O Sistema de Normas da Receita cataloga este ato como \"Resolução RFB nº 1\"; é ato do CHAT, órgão conjunto RFB/CGIBS que uniformiza a interpretação da legislação comum do IBS e da CBS."
-baixado_em: "2026-12-31"
+baixado_em: "2027-01-01"
 ---
 
-# Resolução RFB nº 1, de 28 de dezembro de 2026
+# Resolução CHAT nº 1, de 28 de dezembro de 2026
 
-*Publicado(a) no DOU de 30/12/2026, seção 1E, página 20*
+*Publicado(a) no DOU de 30/12/2026, seção 1-C, página 20*
 
 > Instala o Comitê de Harmonização das Administrações Tributárias (CHAT), estabelece sua composição inicial, designa sua primeira Presidência e Vice-Presidência e aprova o seu Regimento Interno, nos termos dos arts. 319 a 321 da Lei Complementar nº 214, de 16 de janeiro de 2025.
 
@@ -77,7 +77,9 @@ ADRIANA GOMES REGO
 
 Presidente do Comitê
 
-ANEXO ÚNICOREGIMENTO INTERNO DO COMITÊ DE HARMONIZAÇÃO DAS ADMINISTRAÇÕES TRIBUTÁRIAS
+## ANEXO ÚNICO
+
+REGIMENTO INTERNO DO COMITÊ DE HARMONIZAÇÃO DAS ADMINISTRAÇÕES TRIBUTÁRIAS
 
 #### CAPÍTULO I
 

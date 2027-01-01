@@ -17,7 +17,11 @@ e IOF-Seguros** (inclusive na importação) e as escriturações atuais; ICMS e 
 documentos fiscais (AC 4, alterado pelos AC 7 e 27) foi mantido, mas o destaque de CBS (10,4%) e IBS (0,1%) a partir de
 1º/1/2027 é **teste**, sem recolhimento, até 28/2/2027; o destaque do IS só a partir de 1º/3/2027; o PNCT (AC 5/2026) foi
 estendido a 1º/1–28/2/2027 pelo **AC 28/2026**; no Simples Nacional, a **Resolução CGSN 200/2026** suspende de 1º/1 a
-28/2/2027 os dispositivos das Res. CGSN 186, 190, 196 e 199 que mudariam a tributação; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
+28/2/2027 os dispositivos das Res. CGSN 186, 190, 196 e 199 que mudariam a tributação; o **AC 30/2026** manda ler
+31/12/2026 e 1º/1/2027 como 28/2/2027 e 1º/3/2027 nos AC 11, 21, 22 e 23 (com exceções no AC 11) e no art. 465 do
+Regulamento da CBS / art. 466 do Regulamento do IBS (o saldo a recuperar da fase de teste em 28/2/2027 é desconsiderado
+e não é ressarcido), adia para 1º/3/2027 a inscrição obrigatória no CNPJ da pessoa física contribuinte e preserva os
+marcos das obrigações acessórias; créditos de PIS/Cofins de jan./fev. de 2027 poderão ser usados na CBS devida a partir de março
 (IN a ajustar); cashback a partir de compras de março de 2027. **Os textos legais deste repositório (LC 214, ADCT, Lei
 15.588 — cujo art. 40, III, previa o IS em 2/2/2027 —, AC 15 etc.) NÃO foram alterados** e ainda trazem as datas
 originais: ao responder sobre datas de início em 2027, aplique o adiamento. Situação: decisão com eficácia imediata; o
@@ -54,7 +58,9 @@ daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina d
      AC 22 = automóveis PcD/TEA; AC 23 = seguros, receitas de ativos garantidores; AC 24 = habilitação
      para suspensão na exportação indireta; AC 25 = valor de mercado de imóveis; AC 26 = suspensão para
      centrais petroquímicas; AC 27 = altera o AC 4, datas de emissão dos DF-e em 1º/3/2027; AC 28 = PNCT estendido
-     a 1º/1–28/2/2027; AC 29 = alíquotas da CBS e do IBS em 2027; na mesma pasta, a Resolução CHAT nº 1/2026, que
+     a 1º/1–28/2/2027; AC 29 = alíquotas da CBS e do IBS em 2027; AC 30 = efeitos da decisão do STF
+     (datas deslocadas para 28/2 e 1º/3/2027); AC 31 = combustíveis a 20 °C; AC 32 = OEA na importação; AC 33 = remessas
+     internacionais via Correios/courier; na mesma pasta, a Resolução CHAT nº 1/2026, que
      instala o Comitê de Harmonização das Administrações Tributárias)
      e `legislacao/08-atos-tecnicos-conjuntos/`.
    - **LC 242/2026** (efeitos em 1º/1/2027) alterou a LC 214 (arts. 10-A, 12 § 8º, 80 § 1º III, 170 § 2º,

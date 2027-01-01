@@ -5,16 +5,17 @@ categoria: "08-atos-tecnicos-conjuntos"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155550"
 id_ato_receita: 155550
-epigrafe: "Ato Técnico Conjunto Sufis nº 18, de 23 de dezembro de 2026"
-publicacao: "Publicado(a) no DOU de 30/12/2026, seção 1E, página 21"
+epigrafe: "Ato Técnico Conjunto Sufis / CGIBS nº 18, de 23 de dezembro de 2026"
+publicacao: "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 21"
 vigente: true
 visao: "vigente"
-baixado_em: "2026-12-31"
+pdf_cgibs: "https://cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf"
+baixado_em: "2027-01-01"
 ---
 
-# Ato Técnico Conjunto Sufis nº 18, de 23 de dezembro de 2026
+# Ato Técnico Conjunto Sufis / CGIBS nº 18, de 23 de dezembro de 2026
 
-*Publicado(a) no DOU de 30/12/2026, seção 1E, página 21*
+*Publicado(a) no DOU de 30/12/2026, seção 1-C, página 21*
 
 > Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil - RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, da documentação técnica da Declaração de Regimes Específicos - DeRE.
 
@@ -28,21 +29,17 @@ II - Leiautes da DeRE - Especificação Técnica dos Eventos - versão 1.4.1; e
 
 III - Leiautes da DeRE - Anexo II - Regras de Validação - versão 1.4.1.
 
-Parágrafo único. A documentação técnica a que se refere o caput será disponibilizada nos
+Parágrafo único. A documentação técnica a que se refere o caput será disponibilizada nos sítios eletrônicos https://www.gov.br/sped e https://www.cgibs.gov.br, neste último também em formato eletrônico interativo.
 
-sítios eletrônicos https://www.gov.br/sped e https://www.cgibs.gov.br, neste último também em formato eletrônico interativo.
-
-Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação
-
-no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
+Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
 
 VANDRÉIA MOTA ROCHA
 
-Subsecretária de Fiscalização da RFB
+ Subsecretária de Fiscalização da RFB
 
 JULIANO CARDOSO DE SOUZA LAPA
 
-Coordenador-Geral de Fiscalização da RFB
+ Coordenador-Geral de Fiscalização da RFB
 
 MIQUEAS LIBÓRIO DE JESUS
 

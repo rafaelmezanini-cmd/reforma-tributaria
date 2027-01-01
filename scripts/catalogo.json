@@ -643,6 +643,38 @@
    "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
   },
   {
+   "id": "ato-conjunto-rfb-cgibs-30-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026 — Efeitos da decisão do STF nas ADIs 8.053 e 8.071 (adiamento para 1º/3/2027)",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155568,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-31-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026 — Conversão à temperatura de 20 °C do volume dos combustíveis líquidos para a base de cálculo do IBS e da CBS",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155572,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-32-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 32, de 30/12/2026 — Pagamento da CBS e do IBS na importação de bens materiais por sujeito passivo certificado no Programa Brasileiro de OEA",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155570,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/31111009-ato-conjunto-rfb-cgibs-32-30-12-doupdf-261231-110511.pdf"
+  },
+  {
+   "id": "ato-conjunto-rfb-cgibs-33-2026",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 33, de 30/12/2026 — Pagamento da CBS e do IBS na importação por remessas internacionais (DIR) por meio da empresa pública de serviço postal ou de empresa de courier; demonstrativo e comprovante ao destinatário",
+   "categoria": "07-atos-conjuntos-rfb-cgibs",
+   "fonte": "receita",
+   "idAto": 155573,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/31111013-ato-conjunto-rfb-cgibs-33-30-12-261231-110456.pdf"
+  },
+  {
    "id": "resolucao-chat-01-2026",
    "titulo": "Resolução CHAT nº 1, de 28/12/2026 — Instala o Comitê de Harmonização das Administrações Tributárias (RFB/CGIBS; LC 214, arts. 319 a 321): composição inicial, Presidência e Regimento Interno",
    "categoria": "07-atos-conjuntos-rfb-cgibs",
@@ -792,7 +824,8 @@
    "titulo": "Ato Técnico Conjunto Sufis/CGIBS nº 18, de 23/12/2026 — Documentação técnica da Declaração de Regimes Específicos (DeRE): MOD, leiautes e regras de validação, versão 1.4.1",
    "categoria": "08-atos-tecnicos-conjuntos",
    "fonte": "receita",
-   "idAto": 155550
+   "idAto": 155550,
+   "pdf_cgibs": "https://cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf"
   },
   {
    "id": "portaria-conjunta-mf-cgibs-07-2026",

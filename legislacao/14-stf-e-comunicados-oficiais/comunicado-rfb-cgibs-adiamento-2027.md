@@ -6,17 +6,17 @@ fonte: "govbr"
 url_fonte: "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
 subtitulo: "Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores"
 publicado_em: "23/12/2026"
-atualizado_no_portal_em: "28/12/2026"
+atualizado_no_portal_em: "31/12/2026"
 tipo_texto: "nota/comunicado oficial (gov.br) — não é norma; orienta a aplicação da decisão do STF"
 situacao: "Não normativo — orienta o cumprimento da decisão do STF de 21/12/2026 (sujeita a referendo do Plenário)"
-baixado_em: "2026-12-29"
+baixado_em: "2027-01-01"
 ---
 
 # Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária
 
 > Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores
 
-*Publicado em 23/12/2026 18h24 · Atualizado em 28/12/2026 14h26*
+*Publicado em 23/12/2026 18h24 · Atualizado em 31/12/2026 12h30*
 
 Em cumprimento ao Acordo de Composição Judicial entre a União, o Comitê Gestor do IBS e as Confederações Nacionais representativas dos setores econômicos, no âmbito das Ações Diretas de Inconstitucionalidade relativas ao início da vigência da Reforma Tributária do Consumo, homologado pelo Ministro Relator, com eficácia imediata, submetido a referendo do Plenário do Supremo Tribunal Federal, a Receita Federal do Brasil e o Comitê Gestor do IBS trazem os seguintes informes, apresentando ao final respostas objetivas para orientação dos contribuintes e consumidores:
 

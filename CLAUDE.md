@@ -92,6 +92,11 @@ de ICMS etc.), **responda com base nos textos deste repositório**, não de mem�
      até lá continua o IPI sobre esses produtos).
    - Crédito presumido em 2027 (percentuais) → Portarias Conjuntas MF/CGIBS nº 16/2026 (transportador autônomo de
      carga) e nº 17/2026 (produtor rural e produtor rural integrado), pasta 09.
+   - Listas que dão direito a alíquota reduzida ou zero → Portaria Conjunta MF/CGIBS nº 19/2026 (revisão da lista de
+     insumos para defensivos agropecuários, redução de 60%, Anexo IX da LC 214; Decreto 12.955/Res. CGIBS 6, art. 213,
+     § 2º, II) e nº 20/2026 (lista de 875 medicamentos com alíquota zero, por princípio ativo, destinação, NCM e
+     registro na Anvisa; Decreto 12.955/Res. CGIBS 6, art. 222), pasta 09. Confira nelas o item antes de afirmar o
+     benefício.
 5. **Verifique vigência e alterações**: os textos consolidados da Câmara trazem anotações como
    "(Redação dada pela Lei Complementar nº 227, de 13/1/2026)", "(Revogado pela ...)",
    "(Parágrafo acrescido pela ...)". Atente para datas de produção de efeitos
@@ -125,7 +130,8 @@ legislacao/
                               Harmonização das Administrações Tributárias e aprova o Regimento Interno)
   08-atos-tecnicos-conjuntos/   Atos Técnicos Conjuntos nº 1 a 18/2026 (nº 17 = documentação técnica da Plataforma Pública do Split Payment;
                               nº 18 = DeRE versão 1.4.1)
-  09-ministerio-da-fazenda/   Portarias MF, Portarias Conjuntas MF/CGIBS e Portaria Conjunta STN/RFB 18/2026 (Siafi)
+  09-ministerio-da-fazenda/   Portarias MF, Portarias Conjuntas MF/CGIBS (nº 19 = defensivos; nº 20 = medicamentos com
+                              alíquota zero) e Portaria Conjunta STN/RFB 18/2026 (Siafi)
   10-receita-federal/         Portarias RFB, INs, ADIs e Parecer Cosit ligados à reforma
   11-simples-nacional/        Resoluções CGSN 186, 190, 192, 194, 196, 199 e 200/2026 (opção pelo regime regular do IBS/CBS;
                               IBS/CBS no PGDAS-D e na apuração assistida; tabelas de 2027-2028 e de 2029; nº 200 =

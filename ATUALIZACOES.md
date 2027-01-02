@@ -3,6 +3,26 @@
 Registro do que entrou ou mudou no repositório em cada atualização (a mais recente primeiro).
 A rotina diária acrescenta uma entrada sempre que algo muda; dias sem novidade não geram entrada.
 
+## 2027-01-02
+
+Rotina diária: 2 normas novas, publicadas no DOU de 31/12/2026 (o catálogo passou de 154 para 156). Nenhuma falha de
+download.
+
+- **Portaria Conjunta MF/CGIBS nº 19, de 31/12/2026** (pasta 09)
+  - Divulga a revisão da lista de insumos para fabricação de defensivos agropecuários, incluindo novos produtos, com
+    **redução de 60%** das alíquotas da CBS e do IBS.
+  - Revisa o Anexo IX da LC 214, com base no Decreto 12.955 e na Res. CGIBS 6 (art. 213, § 2º, II).
+  - São 116 itens, com NCM, descrição e número de registro no MAPA.
+- **Portaria Conjunta MF/CGIBS nº 20, de 31/12/2026** (pasta 09)
+  - Divulga a **lista dos medicamentos com alíquota zero** da CBS e do IBS (Decreto 12.955 e Res. CGIBS 6, art. 222,
+    caput, § 1º, III, e § 3º).
+  - São 875 itens, cada um com princípio ativo ou associação, destinação (oncologia, doenças raras, soros e vacinas,
+    HIV/aids etc.), NCM/SH e registro.
+
+Ajuste formal: a Receita mudou a epígrafe da Resolução CHAT nº 1/2026 para "Resolução Chat nº 1"; o texto é o mesmo.
+
+Pesquisa na web: nenhum outro ato novo confirmado desde 30/12/2026.
+
 ## 2027-01-01
 
 Rotina diária: 4 normas novas, publicadas no DOU de 30/12/2026 (o catálogo passou de 150 para 154), e ajustes em textos já

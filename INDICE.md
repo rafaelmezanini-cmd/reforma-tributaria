@@ -1,6 +1,6 @@
 # Índice da legislação da Reforma Tributária
 
-Gerado automaticamente por `scripts/atualizar.py` em 2027-01-01. Total: 154 normas.
+Gerado automaticamente por `scripts/atualizar.py` em 2027-01-02. Total: 156 normas.
 
 Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (LegIn); **CGIBS** = PDF oficial do Comitê Gestor do IBS; **Receita** = Sistema de Normas da RFB (texto vigente/compilado); **gov.br** = nota/comunicado oficial publicado no portal gov.br (não normativo).
 
@@ -174,6 +174,8 @@ Legenda de fontes: **Câmara** = texto consolidado da Câmara dos Deputados (Leg
 | Portaria Conjunta MF/CGIBS nº 16, de 16/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS na contratação de transportador autônomo de carga pessoa física não contribuinte ou MEI | [portaria-conjunta-mf-cgibs-16-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-16-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155226) | vigente |
 | Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026 — Percentuais de 2027 do crédito presumido da CBS e do IBS nas aquisições de produtor rural ou produtor rural integrado não contribuinte | [portaria-conjunta-mf-cgibs-17-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-17-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155225) | vigente |
 | Portaria Conjunta STN/RFB nº 18, de 21/12/2026 — Pré-autorização de pagamentos no Siafi no âmbito da reforma tributária do consumo | [portaria-conjunta-stn-rfb-18-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-stn-rfb-18-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155339) | vigente |
+| Portaria Conjunta MF/CGIBS nº 19, de 31/12/2026 — Revisão da lista de insumos para fabricação de defensivos agropecuários (Decreto 12.955 e Res. CGIBS 6, art. 213, § 2º, II) | [portaria-conjunta-mf-cgibs-19-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-19-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155581) | vigente |
+| Portaria Conjunta MF/CGIBS nº 20, de 31/12/2026 — Lista dos medicamentos sujeitos à redução a zero das alíquotas da CBS e do IBS | [portaria-conjunta-mf-cgibs-20-2026.md](legislacao/09-ministerio-da-fazenda/portaria-conjunta-mf-cgibs-20-2026.md) | [Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155582) | vigente |
 
 ## Receita Federal (Portarias, INs, ADI)
 

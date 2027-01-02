@@ -74,6 +74,8 @@ daqui). Os atos de ajuste anunciados ("nos próximos dias") entram pela rotina d
      a 34, e Anexos I a VI; efeitos a partir de 2/2/2027; incorporou a MP 1.399/2026) e ADCT, arts. 126
      e 126-A (redação da EC 143/2026).
    - Percentuais de crédito presumido em 2027: Portarias Conjuntas MF/CGIBS 16 e 17/2026 (pasta 09).
+   - Medicamentos com alíquota zero (lista de 875 itens): Portaria Conjunta MF/CGIBS 20/2026; insumos para defensivos
+     agropecuários com redução de 60% (revisão da lista): Portaria Conjunta MF/CGIBS 19/2026 (pasta 09).
    - Adiamento para 1º/3/2027 (STF): `legislacao/14-stf-e-comunicados-oficiais/` — o comunicado conjunto
      RFB/CGIBS traz perguntas e respostas sobre DF-e, PNCT, cadastros, sistemas, créditos de PIS/Cofins,
      importação e cashback.

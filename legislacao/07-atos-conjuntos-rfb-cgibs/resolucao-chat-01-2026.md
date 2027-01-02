@@ -5,15 +5,15 @@ categoria: "07-atos-conjuntos-rfb-cgibs"
 fonte: "receita"
 url_fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155547"
 id_ato_receita: 155547
-epigrafe: "Resolução CHAT nº 1, de 28 de dezembro de 2026"
+epigrafe: "Resolução Chat nº 1, de 28 de dezembro de 2026"
 publicacao: "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 20"
 vigente: true
 visao: "vigente"
 nota: "O Sistema de Normas da Receita cataloga este ato como \"Resolução RFB nº 1\"; é ato do CHAT, órgão conjunto RFB/CGIBS que uniformiza a interpretação da legislação comum do IBS e da CBS."
-baixado_em: "2027-01-01"
+baixado_em: "2027-01-02"
 ---
 
-# Resolução CHAT nº 1, de 28 de dezembro de 2026
+# Resolução Chat nº 1, de 28 de dezembro de 2026
 
 *Publicado(a) no DOU de 30/12/2026, seção 1-C, página 20*
 
